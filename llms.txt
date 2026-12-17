@@ -1,0 +1,63 @@
+# Boulebanor Sverige
+
+> Karta och katalog över 982 gratis, allmänna boulebanor utomhus i Sverige. 749 banor ligger i 73 kommuner. 233 banor saknar angiven kommun.
+
+Startsidan är en interaktiv karta: https://boulebanor.se/
+Där går det att söka på bana, ort eller adress. Kommuner med minst 5 banor har egna sidor med namn, adress när den finns, koordinater (WGS84), belysning, underlag och källa. Uppgifterna kommer från kommuner och OpenStreetMap och kan vara ofullständiga.
+
+## Kommuner
+
+- [Boulebanor i Ale](https://boulebanor.se/boulebanor/ale/): 11 gratis boulebanor i Ale
+- [Boulebanor i Borlänge](https://boulebanor.se/boulebanor/borlange/): 7 gratis boulebanor i Borlänge
+- [Boulebanor i Borås](https://boulebanor.se/boulebanor/boras/): 6 gratis boulebanor i Borås
+- [Boulebanor i Danderyd](https://boulebanor.se/boulebanor/danderyd/): 17 gratis boulebanor i Danderyd
+- [Boulebanor i Enköping](https://boulebanor.se/boulebanor/enkoping/): 7 gratis boulebanor i Enköping
+- [Boulebanor i Eskilstuna](https://boulebanor.se/boulebanor/eskilstuna/): 9 gratis boulebanor i Eskilstuna
+- [Boulebanor i Falkenberg](https://boulebanor.se/boulebanor/falkenberg/): 8 gratis boulebanor i Falkenberg
+- [Boulebanor i Falun](https://boulebanor.se/boulebanor/falun/): 9 gratis boulebanor i Falun
+- [Boulebanor i Gnesta](https://boulebanor.se/boulebanor/gnesta/): 5 gratis boulebanor i Gnesta
+- [Boulebanor i Gävle](https://boulebanor.se/boulebanor/gavle/): 18 gratis boulebanor i Gävle
+- [Boulebanor i Göteborg](https://boulebanor.se/boulebanor/goteborg/): 38 gratis boulebanor i Göteborg
+- [Boulebanor i Halmstad](https://boulebanor.se/boulebanor/halmstad/): 15 gratis boulebanor i Halmstad
+- [Boulebanor i Haninge](https://boulebanor.se/boulebanor/haninge/): 19 gratis boulebanor i Haninge
+- [Boulebanor i Helsingborg](https://boulebanor.se/boulebanor/helsingborg/): 12 gratis boulebanor i Helsingborg
+- [Boulebanor i Hörby](https://boulebanor.se/boulebanor/horby/): 6 gratis boulebanor i Hörby
+- [Boulebanor i Jönköping](https://boulebanor.se/boulebanor/jonkoping/): 17 gratis boulebanor i Jönköping
+- [Boulebanor i Kalix](https://boulebanor.se/boulebanor/kalix/): 6 gratis boulebanor i Kalix
+- [Boulebanor i Kalmar](https://boulebanor.se/boulebanor/kalmar/): 23 gratis boulebanor i Kalmar
+- [Boulebanor i Karlshamn](https://boulebanor.se/boulebanor/karlshamn/): 7 gratis boulebanor i Karlshamn
+- [Boulebanor i Lerum](https://boulebanor.se/boulebanor/lerum/): 8 gratis boulebanor i Lerum
+- [Boulebanor i Linköping](https://boulebanor.se/boulebanor/linkoping/): 22 gratis boulebanor i Linköping
+- [Boulebanor i Lomma](https://boulebanor.se/boulebanor/lomma/): 21 gratis boulebanor i Lomma
+- [Boulebanor i Ludvika](https://boulebanor.se/boulebanor/ludvika/): 6 gratis boulebanor i Ludvika
+- [Boulebanor i Malmö](https://boulebanor.se/boulebanor/malmo/): 51 gratis boulebanor i Malmö
+- [Boulebanor i Mjölby](https://boulebanor.se/boulebanor/mjolby/): 5 gratis boulebanor i Mjölby
+- [Boulebanor i Motala](https://boulebanor.se/boulebanor/motala/): 7 gratis boulebanor i Motala
+- [Boulebanor i Mölndal](https://boulebanor.se/boulebanor/molndal/): 22 gratis boulebanor i Mölndal
+- [Boulebanor i Nacka](https://boulebanor.se/boulebanor/nacka/): 44 gratis boulebanor i Nacka
+- [Boulebanor i Norrköping](https://boulebanor.se/boulebanor/norrkoping/): 8 gratis boulebanor i Norrköping
+- [Boulebanor i Norrtälje](https://boulebanor.se/boulebanor/norrtalje/): 17 gratis boulebanor i Norrtälje
+- [Boulebanor i Piteå](https://boulebanor.se/boulebanor/pitea/): 5 gratis boulebanor i Piteå
+- [Boulebanor i Salem](https://boulebanor.se/boulebanor/salem/): 13 gratis boulebanor i Salem
+- [Boulebanor i Skellefteå](https://boulebanor.se/boulebanor/skelleftea/): 6 gratis boulebanor i Skellefteå
+- [Boulebanor i Sollentuna](https://boulebanor.se/boulebanor/sollentuna/): 24 gratis boulebanor i Sollentuna
+- [Boulebanor i Solna](https://boulebanor.se/boulebanor/solna/): 19 gratis boulebanor i Solna
+- [Boulebanor i Stockholm](https://boulebanor.se/boulebanor/stockholm/): 45 gratis boulebanor i Stockholm
+- [Boulebanor i Strängnäs](https://boulebanor.se/boulebanor/strangnas/): 6 gratis boulebanor i Strängnäs
+- [Boulebanor i Sundsvall](https://boulebanor.se/boulebanor/sundsvall/): 5 gratis boulebanor i Sundsvall
+- [Boulebanor i Svalöv](https://boulebanor.se/boulebanor/svalov/): 9 gratis boulebanor i Svalöv
+- [Boulebanor i Timrå](https://boulebanor.se/boulebanor/timra/): 6 gratis boulebanor i Timrå
+- [Boulebanor i Trelleborg](https://boulebanor.se/boulebanor/trelleborg/): 11 gratis boulebanor i Trelleborg
+- [Boulebanor i Tyresö](https://boulebanor.se/boulebanor/tyreso/): 13 gratis boulebanor i Tyresö
+- [Boulebanor i Umeå](https://boulebanor.se/boulebanor/umea/): 11 gratis boulebanor i Umeå
+- [Boulebanor i Upplands-Bro](https://boulebanor.se/boulebanor/upplands-bro/): 11 gratis boulebanor i Upplands-Bro
+- [Boulebanor i Uppsala](https://boulebanor.se/boulebanor/uppsala/): 17 gratis boulebanor i Uppsala
+- [Boulebanor i Vimmerby](https://boulebanor.se/boulebanor/vimmerby/): 5 gratis boulebanor i Vimmerby
+- [Boulebanor i Västerås](https://boulebanor.se/boulebanor/vasteras/): 9 gratis boulebanor i Västerås
+- [Boulebanor i Växjö](https://boulebanor.se/boulebanor/vaxjo/): 5 gratis boulebanor i Växjö
+- [Boulebanor i Ystad](https://boulebanor.se/boulebanor/ystad/): 5 gratis boulebanor i Ystad
+- [Boulebanor i Örebro](https://boulebanor.se/boulebanor/orebro/): 13 gratis boulebanor i Örebro
+
+## Karta
+
+- [Karta över alla boulebanor](https://boulebanor.se/): alla 982 banor, sökbara på namn, ort och adress
