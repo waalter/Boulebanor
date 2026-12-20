@@ -97,16 +97,32 @@
 
   // Föreslå ändring
   var sheet=document.getElementById('sheet'),ff=document.getElementById('fform'),fwrap=document.getElementById('fwrap'),thanks=document.getElementById('thanks'),ferr=document.getElementById('ferr'),fsend=document.getElementById('fsend');
-  function openFix(i){var p=P[i]; ff.reset(); ff.bana_id.value=p[14]||''; ff.bana_namn.value=visningsnamn(p); ff.lat.value=p[1]; ff.lng.value=p[2];
+  function openFix(i){var p=P[i]; ff.reset(); fsend.disabled=false; fsend.textContent='Skicka'; ff.bana_id.value=p[14]||''; ff.bana_namn.value=visningsnamn(p); ff.lat.value=p[1]; ff.lng.value=p[2];
     var visat=visningsnamn(p); document.getElementById('fname').textContent=visat+(p[5] && visat.indexOf(p[5])<0?' · '+p[5]:''); fwrap.style.display='block'; thanks.style.display='none'; ferr.style.display='none'; sheet.classList.add('open');}
   function closeFix(){sheet.classList.remove('open');}
   document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('button.fix'); if(b){e.preventDefault(); openFix(+b.dataset.fix);}});
   document.getElementById('fcancel').onclick=closeFix; document.getElementById('fclose').onclick=closeFix;
   sheet.addEventListener('click',function(e){if(e.target===sheet) closeFix();});
-  ff.addEventListener('submit',function(e){e.preventDefault(); fsend.disabled=true; ferr.style.display='none';
-    fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams(new FormData(ff)).toString()})
-      .then(function(r){if(!r.ok) throw new Error(r.status); fwrap.style.display='none'; thanks.style.display='block';})
-      .catch(function(){ferr.style.display='block';}).then(function(){fsend.disabled=false;});
+  ff.addEventListener('submit',function(e){e.preventDefault();
+    if(!ff.fel.value){ferr.textContent='Välj vad som inte stämmer.'; ferr.style.display='block'; return;}
+    fsend.disabled=true; fsend.textContent='Skickar…'; ferr.style.display='none';
+    var payload={
+      bana_id: ff.bana_id.value,
+      bana_namn: ff.bana_namn.value,
+      bana: ff.bana_namn.value,
+      lat: ff.lat.value,
+      lng: ff.lng.value,
+      fel: ff.fel.value,
+      beskrivning: ff.beskrivning.value,
+      meddelande: ff.beskrivning.value,
+      epost: ff.epost.value,
+      'bot-field': ff['bot-field'].value
+    };
+    fetch('/api/andring',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)})
+      .then(function(r){return r.json().catch(function(){return {};}).then(function(data){if(!r.ok || !data.ok) throw new Error(data.error||'Det gick inte att skicka just nu. Försök igen om en stund.');});})
+      .then(function(){fwrap.style.display='none'; thanks.style.display='block';})
+      .catch(function(err){ferr.textContent=err.message||'Det gick inte att skicka just nu. Försök igen om en stund.'; ferr.style.display='block';})
+      .then(function(){fsend.disabled=false; fsend.textContent='Skicka';});
   });
 
   // Min plats

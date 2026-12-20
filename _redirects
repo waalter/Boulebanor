@@ -1,7 +1,7 @@
-# Tidigare mjuka meta-refresh-sidor. Tvingad 301 så att en fil inte kan skugga regeln.
-/stockholm        /  301!
-/stockholm/       /  301!
-/stockholm.html   /  301!
-/stad             /  301!
-/stad/            /  301!
-/stad.html        /  301!
+# Tidigare genvägar. Cloudflare Pages använder vanlig 301, utan Netlifys !-syntax.
+/stockholm        /  301
+/stockholm/       /  301
+/stockholm.html   /  301
+/stad             /  301
+/stad/            /  301
+/stad.html        /  301

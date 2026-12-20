@@ -121,6 +121,8 @@
   #kommuner nav a:hover{background:var(--lavl)}
   #kommuner .k-links{margin:12px 0 0}
   #kommuner .k-links a{color:var(--ink);font-weight:700}
+  #klotguide{display:inline-flex;align-items:center;margin:8px 4px 0;background:var(--pink);color:var(--ink);text-decoration:none;font-weight:700;font-size:14px;padding:8px 14px;border-radius:999px;box-shadow:var(--sh)}
+  #klotguide:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
   @media (min-width:700px){#kommuner{left:72px}}
 </style>
 </head>
@@ -134,6 +136,7 @@
     <button id="clear" aria-label="Rensa">✕</button>
   </div>
   <div id="res"></div>
+  <a id="klotguide" href="/guide/valja-bouleklot/">Klotguide</a>
 </div>
 <!-- BUILD:KOMMUNER -->
 <details id="kommuner">
@@ -205,8 +208,7 @@
     <div id="fwrap">
       <h2 id="fh">Föreslå ändring</h2>
       <p class="sub" id="fname"></p>
-      <form name="andring" id="fform" method="POST" action="/" data-netlify="true" netlify-honeypot="bot-field">
-        <input type="hidden" name="form-name" value="andring">
+      <form name="andring" id="fform" method="POST" action="/api/andring">
         <input type="hidden" name="bana_id">
         <input type="hidden" name="bana_namn">
         <input type="hidden" name="lat">
