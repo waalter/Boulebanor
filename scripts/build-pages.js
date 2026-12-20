@@ -12,6 +12,7 @@ const {
   MIN_PLACES,
   loadStats,
   escapeHtml,
+  displayName,
   coord,
   surfaceLabel,
   sourceLabel,
@@ -20,6 +21,8 @@ const {
   placeLine,
   jsonLdScript,
 } = require('./site-data');
+const { GUIDE, renderGuide, GUIDE_JS } = require('./guide-klot');
+const { ABOUT, renderAbout } = require('./about-page');
 
 const root = path.join(__dirname, '..');
 const CITY_CSS = `
@@ -32,7 +35,8 @@ body{padding:28px 16px 72px}
 .brand{display:inline-flex;align-items:center;gap:8px;font-weight:700;letter-spacing:-.01em;text-decoration:none;color:inherit}
 .dot{width:18px;height:18px;border-radius:50%;background:var(--ink);position:relative;flex:none}
 .dot:after{content:"";position:absolute;width:5px;height:5px;border-radius:50%;background:var(--pink);top:4px;left:4px}
-.top nav a{font-weight:700;font-size:14px;text-decoration:none;background:var(--pink);color:var(--ink);padding:8px 14px;border-radius:999px}
+.top nav{display:flex;flex-wrap:wrap;gap:8px 12px;justify-content:flex-end}
+.top nav a{font-weight:700;font-size:14px;text-decoration:none;color:var(--ink)}
 .crumb{font-size:13.5px;color:var(--muted);margin:0 0 14px}
 .crumb a{color:var(--muted);text-decoration:none}
 .crumb a:hover{text-decoration:underline}
@@ -40,9 +44,14 @@ h1{font-size:clamp(30px,5vw,42px);line-height:1.08;letter-spacing:-.03em;margin:
 .lead{font-size:17.5px;line-height:1.45;margin:0 0 8px;max-width:40em}
 .note{color:var(--muted);font-size:14.5px;line-height:1.45;margin:0 0 22px}
 .lead a,.note a{color:inherit}
-ol{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:10px}
-li{background:var(--card);border-radius:18px;padding:16px 16px 14px;box-shadow:var(--sh)}
-li h2{font-size:18px;line-height:1.3;letter-spacing:-.015em;margin:0 0 6px;font-weight:700}
+h2{font-size:24px;line-height:1.2;margin:40px 0 14px}
+.aeo{font-size:17.5px;line-height:1.55;margin:0 0 18px;max-width:42em}
+.near{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 8px}
+.near a{background:#fff;border-radius:999px;padding:8px 12px;text-decoration:none;color:var(--ink);font-weight:700;font-size:14px;box-shadow:var(--sh)}
+ol{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:16px}
+li{background:var(--card);border-radius:18px;padding:18px 16px 16px;box-shadow:var(--sh)}
+li h3{font-size:18px;line-height:1.3;letter-spacing:-.015em;margin:0 0 6px;font-weight:700}
+@media (max-width:700px){body{padding:22px 16px 80px}ol{gap:20px}h2{margin-top:48px}}
 .addr{margin:0 0 10px;color:#3b3632;font-size:14.5px;line-height:1.4}
 dl{display:grid;grid-template-columns:max-content 1fr;gap:4px 14px;margin:0 0 12px;font-size:14px}
 dt{color:var(--muted)}
@@ -99,7 +108,7 @@ function placeJson(place, city) {
   const pageUrl = SITE + '/boulebanor/' + city.slug + '/';
   const item = {
     '@type': 'SportsActivityLocation',
-    name: place[0],
+    name: displayName(place),
     description: placeDescription(place, city.name),
     url: pageUrl + '#' + anchor,
     isAccessibleForFree: true,
@@ -177,7 +186,7 @@ function renderCourt(place, city) {
   const href = '/?bana=' + encodeURIComponent(place[14]);
   return [
     '<li id="' + escapeHtml(anchor) + '">',
-    '<h2>' + escapeHtml(place[0]) + '</h2>',
+    '<h3>' + escapeHtml(displayName(place)) + '</h3>',
     address,
     '<dl>' + dl + '</dl>',
     '<a class="map" href="' + escapeHtml(href) + '">Visa på kartan</a>',
@@ -185,12 +194,74 @@ function renderCourt(place, city) {
   ].filter(Boolean).join('\n');
 }
 
-function renderCity(city) {
+function cityCentroid(city) {
+  const lat = city.places.reduce((sum, place) => sum + place[1], 0) / city.places.length;
+  const lng = city.places.reduce((sum, place) => sum + place[2], 0) / city.places.length;
+  return { lat, lng };
+}
+
+function nearbyCities(city, listed) {
+  const origin = cityCentroid(city);
+  return listed
+    .filter((other) => other.slug !== city.slug)
+    .map((other) => {
+      const point = cityCentroid(other);
+      const dLat = point.lat - origin.lat;
+      const dLng = (point.lng - origin.lng) * Math.cos(origin.lat * Math.PI / 180);
+      return { city: other, dist: dLat * dLat + dLng * dLng };
+    })
+    .sort((a, b) => a.dist - b.dist)
+    .slice(0, 4)
+    .map((item) => item.city);
+}
+
+function citySummary(city) {
+  const n = city.places.length;
+  const areas = [];
+  const seen = new Set();
+  city.places.forEach((place) => {
+    const area = String(place[4] || '').trim();
+    if (area && area !== city.name && !seen.has(area)) {
+      seen.add(area);
+      areas.push(area);
+    }
+  });
+  const surfaces = {};
+  let lit = 0;
+  let gravel = 0;
+  city.places.forEach((place) => {
+    if (place[13]) surfaces[surfaceLabel(place[13])] = (surfaces[surfaceLabel(place[13])] || 0) + 1;
+    if (place[13] === 'grus') gravel += 1;
+    if (place[11]) lit += 1;
+  });
+  const sentences = ['I ' + city.name + ' finns ' + n + ' gratis, allmänna boulebanor utomhus.'];
+  if (areas.length) sentences.push('Banor finns bland annat i ' + areas.slice(0, 3).join(', ') + '.');
+  else {
+    const named = city.places.map(displayName).filter((name) => name.indexOf('Boulebana') !== 0).slice(0, 3);
+    if (named.length) sentences.push('Bland banorna finns ' + named.join(', ') + '.');
+  }
+  if (gravel) sentences.push(gravel + ' av ' + n + ' har grusunderlag.');
+  else if (Object.keys(surfaces).length) sentences.push('Underlaget är angivet för ' + Object.values(surfaces).reduce((a, b) => a + b, 0) + ' banor.');
+  if (lit) sentences.push(lit === 1 ? '1 bana är belyst.' : lit + ' banor är belysta.');
+  return sentences.slice(0, 4).join(' ');
+}
+
+function cityDescription(city) {
+  const n = city.places.length;
+  const area = city.places.map((place) => String(place[4] || '').trim()).find((value) => value && value !== city.name);
+  if (area) return 'Hitta ' + n + ' gratis boulebanor i ' + city.name + ', bland annat i ' + area + '. Se underlag och öppna kartan.';
+  return 'Hitta ' + n + ' gratis boulebanor i ' + city.name + '. Se adress, underlag och öppna kartan innan du åker.';
+}
+
+function renderCity(city, listed) {
   const n = city.places.length;
   const url = SITE + '/boulebanor/' + city.slug + '/';
   const title = 'Boulebanor i ' + city.name + ' – ' + n + ' gratis banor';
-  const description = n + ' gratis, allmänna boulebanor utomhus i ' + city.name + '. Adress, koordinater, underlag och källa.';
+  const description = cityDescription(city);
+  const summary = citySummary(city);
+  const nearby = nearbyCities(city, listed);
   const courts = city.places.map((place) => renderCourt(place, city)).join('\n');
+  const nearLinks = nearby.map((other) => '<a href="/boulebanor/' + other.slug + '/">' + escapeHtml(other.name) + '</a>').join('');
   return `<!doctype html>
 <html lang="sv">
 <head>
@@ -224,20 +295,26 @@ ${CITY_CSS}
 <div class="wrap">
 <header class="top">
 <a class="brand" href="/"><span class="dot" aria-hidden="true"></span>Boulebanor</a>
-<nav aria-label="Karta"><a href="/#map">Karta</a></nav>
+<nav aria-label="Sidnavigering"><a href="/#map">Karta</a> <a href="/guide/valja-bouleklot/">Klotguide</a> <a href="/om/">Om</a></nav>
 </header>
 <nav class="crumb" aria-label="Brödsmulor"><a href="/">Start</a> / <span aria-current="page">${escapeHtml(city.name)}</span></nav>
 <main>
 <h1>Boulebanor i ${escapeHtml(city.name)}</h1>
-<p class="lead">${n} gratis, allmänna boulebanor utomhus i ${escapeHtml(city.name)}, med adress, koordinater och källa.</p>
+<p class="aeo">${escapeHtml(summary)}</p>
 <p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
+<h2>Banorna i ${escapeHtml(city.name)}</h2>
 <ol>
 ${courts}
 </ol>
+<h2>Närliggande kommuner</h2>
+<p class="near">${nearLinks}</p>
+<h2>Välja bouleklot</h2>
+<p>Ska du köpa klot? Läs <a href="/guide/valja-bouleklot/">guiden om vilka bouleklot du ska välja</a>.</p>
 </main>
 <footer class="foot">
 <a href="/">Till startsidan</a>
 <a href="/#map">Öppna kartan</a>
+<a href="/om/">Om sajten</a>
 </footer>
 </div>
 </body>
@@ -246,7 +323,7 @@ ${courts}
 }
 
 function renderSitemap(listed, lastmod) {
-  const urls = [SITE + '/'].concat(listed.map((city) => SITE + '/boulebanor/' + city.slug + '/'));
+  const urls = [SITE + '/', SITE + GUIDE.path, SITE + ABOUT.path].concat(listed.map((city) => SITE + '/boulebanor/' + city.slug + '/'));
   const body = urls.map((loc) => '  <url>\n    <loc>' + loc + '</loc>\n    <lastmod>' + lastmod + '</lastmod>\n  </url>').join('\n');
   return '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + body + '\n</urlset>\n';
 }
@@ -271,6 +348,11 @@ function renderLlms(stats) {
     '## Karta',
     '',
     '- [Karta över alla boulebanor](' + SITE + '/): alla ' + stats.total + ' banor, sökbara på namn, ort och adress',
+    '',
+    '## Guider',
+    '',
+    '- [' + GUIDE.title + '](' + SITE + GUIDE.path + '): storlek, vikt och skillnaden mellan fritidsset och tävlingsklot',
+    '- [Om boulebanor.se](' + SITE + ABOUT.path + '): syfte, källor och kontakt',
     ''
   );
   return lines.join('\n');
@@ -293,6 +375,7 @@ function kommunerBlock(stats, copy) {
     <nav aria-label="Kommuner med minst fem boulebanor">
 ${links}
     </nav>
+    <p class="k-links"><a href="/guide/valja-bouleklot/">Välj bouleklot</a> · <a href="/om/">Om sajten</a></p>
   </div>
 </details>`;
 }
@@ -308,6 +391,14 @@ function homeJsonLd(stats, description) {
         url: SITE + '/',
         inLanguage: 'sv',
         description,
+        publisher: { '@id': SITE + '/#organization' },
+      },
+      {
+        '@type': 'Organization',
+        '@id': SITE + '/#organization',
+        name: 'Boulebanor Sverige',
+        url: SITE + '/',
+        email: 'hej@mitis.se',
       },
       {
         '@type': 'ItemList',
@@ -351,8 +442,18 @@ function writeCities(listed) {
   listed.forEach((city) => {
     const cityDir = path.join(dir, city.slug);
     fs.mkdirSync(cityDir, { recursive: true });
-    fs.writeFileSync(path.join(cityDir, 'index.html'), renderCity(city));
+    fs.writeFileSync(path.join(cityDir, 'index.html'), renderCity(city, listed));
   });
+}
+
+function writeGuides() {
+  const dir = path.join(root, 'guide', GUIDE.slug);
+  fs.mkdirSync(dir, { recursive: true });
+  fs.writeFileSync(path.join(dir, 'index.html'), renderGuide(SITE, jsonLdScript));
+  fs.writeFileSync(path.join(dir, 'guide.js'), GUIDE_JS);
+  const aboutDir = path.join(root, 'om');
+  fs.mkdirSync(aboutDir, { recursive: true });
+  fs.writeFileSync(path.join(aboutDir, 'index.html'), renderAbout(SITE, jsonLdScript));
 }
 
 function main() {
@@ -360,11 +461,13 @@ function main() {
   const copy = homeCopy(stats);
   const lastmod = new Date().toISOString().slice(0, 10);
   writeCities(stats.listed);
+  writeGuides();
   fs.writeFileSync(path.join(root, 'sitemap.xml'), renderSitemap(stats.listed, lastmod));
   fs.writeFileSync(path.join(root, 'llms.txt'), renderLlms(stats));
   updateHome(stats, copy);
   const courts = stats.listed.reduce((sum, city) => sum + city.places.length, 0);
   console.log('Skrev ' + stats.listed.length + ' kommunsidor (' + courts + ' banor av ' + stats.total + ').');
+  console.log('Skrev guiden ' + GUIDE.path + ' och ' + ABOUT.path + '.');
   console.log('Uppdaterade index.html, sitemap.xml och llms.txt.');
 }
 

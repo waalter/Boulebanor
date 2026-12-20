@@ -9,4 +9,4 @@ node scripts/build-pages.js
 node scripts/verify-seo.js
 ```
 
-Kommuner med minst fem banor publiceras under `/boulebanor/<kommun>/`.
+Kommuner med minst fem banor publiceras under `/boulebanor/<kommun>/`. Guider ligger under `/guide/`. Amazon-taggen sätts på ett ställe, `AMAZON_TAG` i `scripts/affiliate.js`.

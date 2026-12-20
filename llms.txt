@@ -61,3 +61,8 @@ Där går det att söka på bana, ort eller adress. Kommuner med minst 5 banor h
 ## Karta
 
 - [Karta över alla boulebanor](https://boulebanor.se/): alla 982 banor, sökbara på namn, ort och adress
+
+## Guider
+
+- [Vilka bouleklot ska man välja? Guide för nybörjare och tävling (2027)](https://boulebanor.se/guide/valja-bouleklot/): storlek, vikt och skillnaden mellan fritidsset och tävlingsklot
+- [Om boulebanor.se](https://boulebanor.se/om/): syfte, källor och kontakt

@@ -11,6 +11,7 @@ const {
   loadStats,
   slugify,
   escapeHtml,
+  displayName,
   coord,
   surfaceLabel,
   sourceLabel,
@@ -137,6 +138,10 @@ function checkRobots() {
   if (!/^Allow:\s*\/\s*$/m.test(text)) fail('robots.txt tillåter inte crawl');
   if (/^Disallow:/m.test(text)) fail('robots.txt innehåller Disallow');
   if (!/^Sitemap:\s+https:\/\/boulebanor\.se\/sitemap\.xml\s*$/m.test(text)) fail('robots.txt pekar inte på sitemapen');
+  ['GPTBot', 'ClaudeBot', 'PerplexityBot', 'Google-Extended', 'CCBot'].forEach((bot) => {
+    const block = new RegExp('User-agent:\\s*' + bot + '[\\s\\S]*?Allow:\\s*/', 'i');
+    if (!block.test(text)) fail('robots.txt tillåter inte ' + bot);
+  });
 }
 
 function checkSitemap(stats) {
@@ -145,7 +150,7 @@ function checkSitemap(stats) {
   if (!xml.includes('<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">')) fail('sitemap.xml saknar urlset');
   if ((xml.match(/<url>/g) || []).length !== (xml.match(/<\/url>/g) || []).length) fail('sitemap.xml har obalanserade url-taggar');
   const locs = [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map((match) => match[1]);
-  const expected = [SITE + '/'].concat(stats.listed.map((city) => SITE + '/boulebanor/' + city.slug + '/'));
+  const expected = [SITE + '/', SITE + '/guide/valja-bouleklot/', SITE + '/om/'].concat(stats.listed.map((city) => SITE + '/boulebanor/' + city.slug + '/'));
   sameMultiset(locs, expected, 'sitemap.xml');
   locs.forEach((loc) => {
     if (!loc.startsWith('https://boulebanor.se/')) fail('Relativ eller fel sajt i sitemap: ' + loc);
@@ -167,6 +172,8 @@ function checkLlms(stats) {
     if (!text.includes('(' + url + ')')) fail('llms.txt saknar ' + url);
   });
   if (!text.includes(SITE + '/')) fail('llms.txt saknar startsidan');
+  if (!text.includes(SITE + '/guide/valja-bouleklot/')) fail('llms.txt saknar klotguiden');
+  if (!text.includes(SITE + '/om/')) fail('llms.txt saknar om-sidan');
 }
 
 function checkHome(stats) {
@@ -177,6 +184,8 @@ function checkHome(stats) {
     if (!html.includes(String(value))) fail('Startsidan saknar talet ' + value + ' i rå HTML');
   });
   if (!html.includes('<div id="count">' + stats.total + ' banor</div>')) fail('Räknaren på startsidan stämmer inte');
+  if (!html.includes('href="/guide/valja-bouleklot/"')) fail('Startsidan länkar inte till klotguiden');
+  if (!html.includes('href="/om/"')) fail('Startsidan länkar inte till om-sidan');
   stats.listed.forEach((city) => {
     const href = 'href="/boulebanor/' + city.slug + '/"';
     if (!html.includes(href)) fail('Startsidan länkar inte till ' + city.slug);
@@ -204,7 +213,7 @@ function checkHome(stats) {
 
   const nodes = parseLd(html, 'Startsidan');
   const { types, typed } = collect(nodes);
-  requireTypes(types, 'Startsidan', ['WebSite', 'ItemList']);
+  requireTypes(types, 'Startsidan', ['WebSite', 'ItemList', 'Organization']);
   const website = typed.find((node) => typesOf(node).includes('WebSite'));
   if (!website || website.url !== SITE + '/' || website.name !== 'Boulebanor Sverige') fail('WebSite-objektet är ofullständigt');
   const list = typed.find((node) => typesOf(node).includes('ItemList') && node['@id'] === SITE + '/#kommuner');
@@ -224,6 +233,12 @@ function checkCity(city) {
   if (!html.includes('<h1>Boulebanor i ' + escapeHtml(city.name) + '</h1>')) fail(label + ' saknar h1');
   if (!html.includes('rel="canonical" href="' + canonical + '"')) fail(label + ' saknar canonical');
   if (!html.includes('href="/"') || !html.includes('href="/#map"')) fail(label + ' saknar länk till start eller karta');
+  if ((html.match(/<h1[\s>]/g) || []).length !== 1) fail(label + ' har inte exakt en h1');
+  if (!html.includes('class="aeo"')) fail(label + ' saknar AEO-sammanfattning');
+  if (!html.includes('href="/guide/valja-bouleklot/"')) fail(label + ' länkar inte till klotguiden');
+  if (!html.includes('Närliggande kommuner')) fail(label + ' saknar närliggande kommuner');
+  const meta = html.match(/<meta name="description" content="([^"]+)"/);
+  if (!meta || !meta[1].includes(city.name) || !meta[1].includes(String(city.places.length))) fail(label + ' har ingen unik metabeskrivning');
   if (/http-equiv=["']refresh["']/i.test(html)) fail(label + ' har meta-refresh');
 
   const stripped = html.replace(/<script type="application\/ld\+json">[\s\S]*?<\/script>/g, '');
@@ -240,7 +255,8 @@ function checkCity(city) {
       fail(label + ' saknar ' + place[0] + ' (' + anchor + ')');
       return;
     }
-    if (!section.includes(escapeHtml(place[0]))) fail(label + ' visar inte namnet ' + place[0]);
+    if (!section.includes('<h3>' + escapeHtml(displayName(place)) + '</h3>')) fail(label + ' visar inte namnet ' + displayName(place));
+    if (/\(OSM \d+\)/.test(section)) fail(label + ' visar OSM-id för ' + place[14]);
     if (!section.includes(coord(place[1]) + ', ' + coord(place[2]))) fail(label + ' saknar koordinater för ' + place[0]);
     placeLine(place).forEach((part) => {
       if (!section.includes(escapeHtml(part))) fail(label + ' saknar adressdel för ' + place[0] + ': ' + part);
@@ -263,7 +279,7 @@ function checkCity(city) {
   }
   const locations = typed.filter((node) => typesOf(node).includes('SportsActivityLocation'));
   if (locations.length !== city.places.length) fail(label + ' har ' + locations.length + ' SportsActivityLocation');
-  sameMultiset(locations.map((node) => node.name), city.places.map((place) => place[0]), label + ' namn i JSON-LD');
+  sameMultiset(locations.map((node) => node.name), city.places.map((place) => displayName(place)), label + ' namn i JSON-LD');
   const geos = typed.filter((node) => typesOf(node).includes('GeoCoordinates'));
   geos.forEach((geo) => {
     if (typeof geo.latitude !== 'number' || typeof geo.longitude !== 'number') fail(label + ' har ogiltiga koordinater i JSON-LD');
@@ -278,6 +294,52 @@ function checkCity(city) {
   if (crumbItems.length !== 2 || crumbItems[0].item !== SITE + '/' || crumbItems[1].name !== city.name || crumbItems[1].item !== canonical) {
     fail(label + ' har fel BreadcrumbList');
   }
+}
+
+function checkGuide() {
+  const html = read('guide/valja-bouleklot/index.html');
+  const title = 'Vilka bouleklot ska man välja? Guide för nybörjare och tävling (2027)';
+  if (!html.includes('<title>' + title + '</title>')) fail('Guiden har fel titel');
+  if (!html.includes('rel="canonical" href="https://boulebanor.se/guide/valja-bouleklot/"')) fail('Guiden saknar canonical');
+  if ((html.match(/<h1[\s>]/g) || []).length !== 1) fail('Guiden har inte exakt en h1');
+  if (!html.includes('class="aeo"')) fail('Guiden saknar AEO-sammanfattning');
+  if (!html.includes('650–800') || !html.includes('70,5–80')) fail('Guiden saknar tävlingsspannet i sammanfattningen');
+  if (!html.includes('Annons: Sidan innehåller affiliatelänkar')) fail('Guiden saknar annonsmärkning');
+  if (!html.includes('Se aktuellt pris på Amazon.se')) fail('Guiden saknar pristexten');
+  if (/(\d[\d\s]*kr|SEK|pris:\s*\d)/i.test(html.replace(/<script[\s\S]*?<\/script>/g, ''))) fail('Guiden innehåller ett hårdkodat pris');
+  ['B0CV4M6733', 'B07QVQGNSJ', 'B0034OLYHW', 'B000OZ44V2', 'B072LWQQ4Y', 'B00ZQL6138'].forEach((asin) => {
+    if (!html.includes('https://www.amazon.se/dp/' + asin)) fail('Guiden saknar ' + asin);
+  });
+  const buys = [...html.matchAll(/<a class="buy"[^>]*>/g)].map((match) => match[0]);
+  if (buys.length !== 6) fail('Guiden har ' + buys.length + ' köpknappar');
+  buys.forEach((tag) => {
+    if (!tag.includes('rel="sponsored nofollow noopener"') || !tag.includes('target="_blank"')) fail('Köplänk saknar sponsored nofollow');
+    if (tag.includes('?tag=') && /tag=&quot;|tag="/.test(tag)) fail('Tom tagg ska inte ge ?tag=');
+  });
+  if (!html.includes('Hitta en gratis boulebana nära dig')) fail('Guiden saknar CTA till kartan');
+  if (!html.includes('id="hand"') || !html.includes('id="style"')) fail('Guiden saknar storleksguiden');
+  const nodes = parseLd(html, 'Guiden');
+  const { types, typed } = collect(nodes);
+  requireTypes(types, 'Guiden', ['Article', 'FAQPage', 'BreadcrumbList']);
+  const faq = typed.find((node) => typesOf(node).includes('FAQPage'));
+  const questions = faq && faq.mainEntity || [];
+  if (questions.length < 4) fail('FAQPage har för få frågor');
+  questions.forEach((question) => {
+    if (!html.includes(question.name)) fail('FAQ-frågan saknas i HTML: ' + question.name);
+    const answer = question.acceptedAnswer && question.acceptedAnswer.text;
+    if (!answer || !html.includes(answer)) fail('FAQ-svaret matchar inte HTML: ' + question.name);
+  });
+}
+
+function checkAbout() {
+  const html = read('om/index.html');
+  if ((html.match(/<h1[\s>]/g) || []).length !== 1) fail('Om-sidan har inte exakt en h1');
+  if (!html.includes('rel="canonical" href="https://boulebanor.se/om/"')) fail('Om-sidan saknar canonical');
+  if (!html.includes('hej@mitis.se')) fail('Om-sidan saknar kontakt');
+  if (!html.includes('OpenStreetMap')) fail('Om-sidan saknar datakälla');
+  const nodes = parseLd(html, 'Om-sidan');
+  const { types } = collect(nodes);
+  requireTypes(types, 'Om-sidan', ['Organization', 'BreadcrumbList']);
 }
 
 function checkDirectories(stats) {
@@ -302,6 +364,8 @@ function main() {
   checkSitemap(stats);
   checkRobots();
   checkLlms(stats);
+  checkGuide();
+  checkAbout();
   checkRedirects();
 
   const htmlFiles = [];
