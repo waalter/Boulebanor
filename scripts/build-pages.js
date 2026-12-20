@@ -12,6 +12,7 @@ const {
   MIN_PLACES,
   loadStats,
   escapeHtml,
+  displayName,
   coord,
   surfaceLabel,
   sourceLabel,
@@ -99,7 +100,7 @@ function placeJson(place, city) {
   const pageUrl = SITE + '/boulebanor/' + city.slug + '/';
   const item = {
     '@type': 'SportsActivityLocation',
-    name: place[0],
+    name: displayName(place),
     description: placeDescription(place, city.name),
     url: pageUrl + '#' + anchor,
     isAccessibleForFree: true,
@@ -177,7 +178,7 @@ function renderCourt(place, city) {
   const href = '/?bana=' + encodeURIComponent(place[14]);
   return [
     '<li id="' + escapeHtml(anchor) + '">',
-    '<h2>' + escapeHtml(place[0]) + '</h2>',
+    '<h2>' + escapeHtml(displayName(place)) + '</h2>',
     address,
     '<dl>' + dl + '</dl>',
     '<a class="map" href="' + escapeHtml(href) + '">Visa på kartan</a>',

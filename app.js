@@ -14,13 +14,23 @@
   else map.fitBounds(L.latLngBounds([55.2, 10.9], [69.1, 24.2]));
 
   function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
+  function visningsnamn(p){
+    var t=String(p&&p[0]!=null?p[0]:'').replace(/\s*\(OSM \d+\)\s*/g,' ').replace(/\s+/g,' ').trim();
+    if(t && t.toLowerCase()!=='boulebana') return t;
+    var addr=String(p&&p[3]||'').trim(), area=String(p&&p[4]||'').trim(), city=String(p&&p[5]||'').trim();
+    if(addr && addr!==city) return 'Boulebana vid '+addr;
+    if(city) return 'Boulebana i '+city;
+    if(area && area!=='Övriga Sverige') return 'Boulebana i '+area;
+    return 'Boulebana';
+  }
+  function anteckning(s){var t=String(s==null?'':s).trim(); if(/^OpenStreetMap sport=boules \(\d+ nod(?:er)?\)\.$/i.test(t)) return ''; return t;}
   function popup(i){var p=P[i];
-    var h='<div class="pop"><h3>'+esc(p[0])+'</h3>';
+    var h='<div class="pop"><h3>'+esc(visningsnamn(p))+'</h3>';
     var addr=[p[3], p[4], p[5]].filter(function(x,i,a){return x && a.indexOf(x)===i;}).join(', ');
     if(addr) h+='<div class="ln">📍 '+esc(addr)+'</div>';
     var ex=[]; if(p[12]>1) ex.push(p[12]+' banor'); if(p[11]) ex.push('belyst'); if(p[13]) ex.push(p[13]);
     if(ex.length) h+='<div class="ln">'+esc(ex.join(' · '))+'</div>';
-    var nt=String(p[9]||''); if(nt && !/OSM|OSÄKER|osäker|kandidat|verifier|bekräft/i.test(nt)) h+='<div class="nt">'+esc(nt)+'</div>';
+    var nt=anteckning(p[9]); if(nt && !/OSM|OSÄKER|osäker|kandidat|verifier|bekräft/i.test(nt)) h+='<div class="nt">'+esc(nt)+'</div>';
     h+='<a class="dir" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination='+p[1]+','+p[2]+'">Vägbeskrivning</a><button class="fix" data-fix="'+i+'">Föreslå ändring</button></div>';
     return h;
   }
@@ -30,7 +40,7 @@
     iconCreateFunction:function(c){var n=c.getChildCount(),s=n<10?34:n<100?40:48;
       return L.divIcon({html:'<div style="width:'+(s-8)+'px;height:'+(s-8)+'px;margin:4px;border-radius:50%;display:flex;align-items:center;justify-content:center"><span style="line-height:1">'+n+'</span></div>',className:'marker-cluster',iconSize:[s,s]});}});
   var markers=P.map(function(p,i){
-    var m=L.marker([p[1],p[2]],{icon:icon,title:p[0]});
+    var m=L.marker([p[1],p[2]],{icon:icon,title:visningsnamn(p)});
     m.bindPopup(function(){return popup(i);},{maxWidth:290,minWidth:230,autoPanPaddingTopLeft:[10,150]});
     return m;
   });
@@ -41,7 +51,7 @@
   // Sök
   var q=document.getElementById('q'),res=document.getElementById('res'),clr=document.getElementById('clear');
   function norm(s){return String(s).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');}
-  var idx=P.map(function(p){return norm([p[0],p[3],p[4],p[5]].join(' '));});
+  var idx=P.map(function(p){return norm([visningsnamn(p),p[3],p[4],p[5],p[14]].join(' '));});
   var timer,nomCtl;
   function hide(){res.style.display='none';res.innerHTML='';}
   function goTo(i){hide();q.blur();
@@ -50,7 +60,7 @@
     var h='';
     if(places.length){h+='<div class="h">Platser</div>';places.forEach(function(pl,k){h+='<div class="r place" data-p="'+k+'"><b>'+esc(pl.name)+'</b><span>'+esc(pl.desc)+'</span></div>';});}
     if(local.length){h+='<div class="h">Boulebanor</div>';local.forEach(function(i){var p=P[i];
-      h+='<div class="r" data-i="'+i+'"><b>'+esc(p[0])+'</b><span>'+esc([p[3]||p[4],p[5]].filter(Boolean).join(' · '))+'</span></div>';});}
+      h+='<div class="r" data-i="'+i+'"><b>'+esc(visningsnamn(p))+'</b><span>'+esc([p[3]||p[4],p[5]].filter(Boolean).join(' · '))+'</span></div>';});}
     if(!h) h='<div class="r"><span>Inga träffar än…</span></div>';
     res.innerHTML=h;res.style.display='block';
     Array.prototype.forEach.call(res.querySelectorAll('.r'),function(el){el.onclick=function(){
@@ -87,8 +97,8 @@
 
   // Föreslå ändring
   var sheet=document.getElementById('sheet'),ff=document.getElementById('fform'),fwrap=document.getElementById('fwrap'),thanks=document.getElementById('thanks'),ferr=document.getElementById('ferr'),fsend=document.getElementById('fsend');
-  function openFix(i){var p=P[i]; ff.reset(); ff.bana_id.value=p[14]||''; ff.bana_namn.value=p[0]; ff.lat.value=p[1]; ff.lng.value=p[2];
-    document.getElementById('fname').textContent=p[0]+(p[5]?' · '+p[5]:''); fwrap.style.display='block'; thanks.style.display='none'; ferr.style.display='none'; sheet.classList.add('open');}
+  function openFix(i){var p=P[i]; ff.reset(); ff.bana_id.value=p[14]||''; ff.bana_namn.value=visningsnamn(p); ff.lat.value=p[1]; ff.lng.value=p[2];
+    var visat=visningsnamn(p); document.getElementById('fname').textContent=visat+(p[5] && visat.indexOf(p[5])<0?' · '+p[5]:''); fwrap.style.display='block'; thanks.style.display='none'; ferr.style.display='none'; sheet.classList.add('open');}
   function closeFix(){sheet.classList.remove('open');}
   document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('button.fix'); if(b){e.preventDefault(); openFix(+b.dataset.fix);}});
   document.getElementById('fcancel').onclick=closeFix; document.getElementById('fclose').onclick=closeFix;

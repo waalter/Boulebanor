@@ -11,6 +11,7 @@ const {
   loadStats,
   slugify,
   escapeHtml,
+  displayName,
   coord,
   surfaceLabel,
   sourceLabel,
@@ -240,7 +241,8 @@ function checkCity(city) {
       fail(label + ' saknar ' + place[0] + ' (' + anchor + ')');
       return;
     }
-    if (!section.includes(escapeHtml(place[0]))) fail(label + ' visar inte namnet ' + place[0]);
+    if (!section.includes('<h2>' + escapeHtml(displayName(place)) + '</h2>')) fail(label + ' visar inte namnet ' + displayName(place));
+    if (/\(OSM \d+\)/.test(section) || /sport=boules/i.test(section) || /\b\d+ noder?\b/i.test(section)) fail(label + ' visar OSM-text för ' + place[14]);
     if (!section.includes(coord(place[1]) + ', ' + coord(place[2]))) fail(label + ' saknar koordinater för ' + place[0]);
     placeLine(place).forEach((part) => {
       if (!section.includes(escapeHtml(part))) fail(label + ' saknar adressdel för ' + place[0] + ': ' + part);
@@ -263,7 +265,12 @@ function checkCity(city) {
   }
   const locations = typed.filter((node) => typesOf(node).includes('SportsActivityLocation'));
   if (locations.length !== city.places.length) fail(label + ' har ' + locations.length + ' SportsActivityLocation');
-  sameMultiset(locations.map((node) => node.name), city.places.map((place) => place[0]), label + ' namn i JSON-LD');
+  sameMultiset(locations.map((node) => node.name), city.places.map((place) => displayName(place)), label + ' namn i JSON-LD');
+  locations.forEach((node) => {
+    if (/\(OSM \d+\)/.test(String(node.name || '')) || /sport=boules/i.test(String(node.description || ''))) {
+      fail(label + ' JSON-LD visar OSM-text för ' + node.name);
+    }
+  });
   const geos = typed.filter((node) => typesOf(node).includes('GeoCoordinates'));
   geos.forEach((geo) => {
     if (typeof geo.latitude !== 'number' || typeof geo.longitude !== 'number') fail(label + ' har ogiltiga koordinater i JSON-LD');

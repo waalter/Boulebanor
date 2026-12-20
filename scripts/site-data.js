@@ -19,6 +19,30 @@ function loadPlaces(root) {
   return places;
 }
 
+function displayName(place) {
+  const rawName = Array.isArray(place) ? place[0] : place;
+  const cleaned = String(rawName || '')
+    .replace(/\s*\(OSM \d+\)\s*/g, ' ')
+    .replace(/\s+/g, ' ')
+    .trim();
+  if (cleaned && cleaned.toLowerCase() !== 'boulebana') return cleaned;
+  if (!Array.isArray(place)) return cleaned || 'Boulebana';
+
+  const address = String(place[3] || '').trim();
+  const area = String(place[4] || '').trim();
+  const city = String(place[5] || '').trim();
+  if (address && address !== city) return 'Boulebana vid ' + address;
+  if (city) return 'Boulebana i ' + city;
+  if (area && area !== 'Övriga Sverige') return 'Boulebana i ' + area;
+  return 'Boulebana';
+}
+
+function publicNote(note) {
+  const text = String(note || '').trim();
+  if (/^OpenStreetMap sport=boules \(\d+ nod(?:er)?\)\.$/i.test(text)) return '';
+  return text;
+}
+
 function slugify(name) {
   return String(name)
     .trim()
@@ -107,7 +131,7 @@ function loadStats(root) {
   const all = [...byCity.entries()].map(([name, list]) => ({
     name,
     slug: slugify(name),
-    places: list.sort((a, b) => a[0].localeCompare(b[0], 'sv') || String(a[14]).localeCompare(String(b[14]), 'sv')),
+    places: list.sort((a, b) => displayName(a).localeCompare(displayName(b), 'sv') || String(a[14]).localeCompare(String(b[14]), 'sv')),
   }));
   all.sort((a, b) => a.name.localeCompare(b.name, 'sv') || a.slug.localeCompare(b.slug));
 
@@ -149,6 +173,8 @@ module.exports = {
   loadPlaces,
   loadStats,
   slugify,
+  displayName,
+  publicNote,
   escapeHtml,
   coord,
   surfaceLabel,
