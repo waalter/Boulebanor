@@ -307,14 +307,17 @@ function checkGuide() {
   if (!html.includes('Annons: Sidan innehåller affiliatelänkar')) fail('Guiden saknar annonsmärkning');
   if (!html.includes('Se aktuellt pris på Amazon.se')) fail('Guiden saknar pristexten');
   if (/(\d[\d\s]*kr|SEK|pris:\s*\d)/i.test(html.replace(/<script[\s\S]*?<\/script>/g, ''))) fail('Guiden innehåller ett hårdkodat pris');
+  const { AMAZON_TAG } = require('./affiliate');
   ['B0CV4M6733', 'B07QVQGNSJ', 'B0034OLYHW', 'B000OZ44V2', 'B072LWQQ4Y', 'B00ZQL6138'].forEach((asin) => {
-    if (!html.includes('https://www.amazon.se/dp/' + asin)) fail('Guiden saknar ' + asin);
+    const expected = 'https://www.amazon.se/dp/' + asin + (AMAZON_TAG ? '?tag=' + AMAZON_TAG : '');
+    if (!html.includes(expected)) fail('Guiden saknar ' + expected);
   });
   const buys = [...html.matchAll(/<a class="buy"[^>]*>/g)].map((match) => match[0]);
   if (buys.length !== 6) fail('Guiden har ' + buys.length + ' köpknappar');
   buys.forEach((tag) => {
     if (!tag.includes('rel="sponsored nofollow noopener"') || !tag.includes('target="_blank"')) fail('Köplänk saknar sponsored nofollow');
-    if (tag.includes('?tag=') && /tag=&quot;|tag="/.test(tag)) fail('Tom tagg ska inte ge ?tag=');
+    if (AMAZON_TAG && !tag.includes('?tag=' + AMAZON_TAG)) fail('Köplänk saknar taggen ' + AMAZON_TAG);
+    if (!AMAZON_TAG && tag.includes('?tag=')) fail('Tom tagg ska inte ge ?tag=');
   });
   if (!html.includes('Hitta en gratis boulebana nära dig')) fail('Guiden saknar CTA till kartan');
   if (!html.includes('id="hand"') || !html.includes('id="style"')) fail('Guiden saknar storleksguiden');
