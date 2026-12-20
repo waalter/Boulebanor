@@ -1,0 +1,21 @@
+name: Deploy Cloudflare Pages
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Copy static files
+        run: rsync -a --exclude='.git' --exclude='.github' --exclude='functions' --exclude='README.md' ./ /tmp/dist/
+      - name: Deploy
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: "01e626954a6bfdf7f0789952a42235cd"
+          command: pages deploy /tmp/dist --project-name=boulebanor --branch=main

@@ -125,7 +125,7 @@ function checkRedirects() {
     const rule = rules.get(from);
     if (!rule) fail('_redirects saknar ' + from);
     else if (rule.to !== '/') fail(from + ' pekar på ' + rule.to + ' i stället för /');
-    else if (!/^301!?$/.test(rule.status)) fail(from + ' är inte en 301');
+    else if (rule.status !== '301') fail(from + ' är inte en 301');
   });
   ['stockholm.html', 'stad.html'].forEach((file) => {
     if (fs.existsSync(path.join(root, file))) fail(file + ' finns kvar som mjuk omdirigering');
@@ -194,9 +194,13 @@ function checkHome(stats) {
     if (html.includes('/boulebanor/' + city.slug + '/')) fail('Startsidan länkar till kommun under tröskeln: ' + city.name);
   });
 
-  ['rel="canonical" href="https://boulebanor.se/"', 'href="/favicon.svg"', 'https://boulebanor.se/og-image.png', 'name="twitter:card" content="summary_large_image"', 'data-netlify="true"', 'netlify-honeypot="bot-field"', 'name="form-name" value="andring"'].forEach((needle) => {
+  ['rel="canonical" href="https://boulebanor.se/"', 'href="/favicon.svg"', 'https://boulebanor.se/og-image.png', 'name="twitter:card" content="summary_large_image"', 'id="klotguide"', 'href="/guide/valja-bouleklot/"', 'action="/api/andring"', 'name="bot-field"'].forEach((needle) => {
     if (!html.includes(needle)) fail('Startsidan saknar ' + needle);
   });
+  if (/data-netlify|netlify-honeypot|name="form-name"/.test(html)) fail('Startsidan har kvar Netlify-formulärattribut');
+  const app = read('app.js');
+  if (!app.includes('fetch(\'/api/andring\'') && !app.includes('fetch("/api/andring"')) fail('Formuläret skickar inte till /api/andring');
+  if (!fs.existsSync(path.join(root, 'functions/api/andring.js'))) fail('Saknar functions/api/andring.js');
   if (/http-equiv=["']refresh["']/i.test(html)) fail('Startsidan har meta-refresh');
 
   const scripts = [...html.matchAll(/<script\b([^>]*)>/gi)];
