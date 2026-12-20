@@ -1,8 +1,8 @@
 /**
- * Centrala Amazon-länkar. Sätt AMAZON_TAG när partnerkontot finns.
+ * Centrala Amazon-länkar. AMAZON_TAG är Store ID för boulebanor.se.
  * Tom tagg ger en ren produktlänk utan ?tag=.
  */
-const AMAZON_TAG = '';
+const AMAZON_TAG = 'boulebanor-21';
 
 const PRODUCTS = [
   { asin: 'B0CV4M6733', name: 'KRUZZEL lekset med 8 metallklot, träkula och måttband i väska', audience: 'Nybörjare och familj' },
