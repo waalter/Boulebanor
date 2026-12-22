@@ -1,10 +1,16 @@
-# Boulebanor Sverige — karta och katalog över allmänna boulebanor
+# Boulebanor Sverige: karta och katalog över allmänna boulebanor
 # Katalog för språkmodeller: https://boulebanor.se/llms.txt
 
 User-agent: *
 Allow: /
 
+User-agent: Googlebot
+Allow: /
+
 User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
 Allow: /
 
 User-agent: ClaudeBot

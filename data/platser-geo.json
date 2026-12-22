@@ -1,0 +1,6876 @@
+{
+  "ale/osm-1078513851": {
+    "kommun": "Tjörn",
+    "kommunKod": "1419",
+    "lan": "Västra Götalands län",
+    "ort": "Höviksnäs",
+    "tatortKod": "1419TB107"
+  },
+  "ale/osm-10893420327": {
+    "kommun": "Kungälv",
+    "kommunKod": "1482",
+    "lan": "Västra Götalands län",
+    "ort": "Kungälv",
+    "tatortKod": "1482TC106"
+  },
+  "ale/osm-1172438828": {
+    "kommun": "Kungälv",
+    "kommunKod": "1482",
+    "lan": "Västra Götalands län",
+    "ort": "Kungälv",
+    "tatortKod": "1482TC106"
+  },
+  "ale/osm-1172438829": {
+    "kommun": "Kungälv",
+    "kommunKod": "1482",
+    "lan": "Västra Götalands län",
+    "ort": "Kungälv",
+    "tatortKod": "1482TC106"
+  },
+  "ale/osm-1172438834": {
+    "kommun": "Kungälv",
+    "kommunKod": "1482",
+    "lan": "Västra Götalands län",
+    "ort": "Kungälv",
+    "tatortKod": "1482TC106"
+  },
+  "ale/osm-137267383": {
+    "kommun": "Kungälv",
+    "kommunKod": "1482",
+    "lan": "Västra Götalands län",
+    "ort": "Kungälv",
+    "tatortKod": "1482TC106"
+  },
+  "ale/osm-1447716112": {
+    "kommun": "Kungälv",
+    "kommunKod": "1482",
+    "lan": "Västra Götalands län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "ale/osm-1511278517": {
+    "kommun": "Ale",
+    "kommunKod": "1440",
+    "lan": "Västra Götalands län",
+    "ort": "Nödinge-Nol",
+    "tatortKod": "1440TC102"
+  },
+  "ale/osm-577229228": {
+    "kommun": "Kungälv",
+    "kommunKod": "1482",
+    "lan": "Västra Götalands län",
+    "ort": "Kungälv",
+    "tatortKod": "1482TC106"
+  },
+  "ale/osm-701082985": {
+    "kommun": "Stenungsund",
+    "kommunKod": "1415",
+    "lan": "Västra Götalands län",
+    "ort": "Ucklum",
+    "tatortKod": "1415TB110"
+  },
+  "ale/surte-aktivitetspark-boulebana": {
+    "kommun": "Ale",
+    "kommunKod": "1440",
+    "lan": "Västra Götalands län",
+    "ort": "Surte",
+    "tatortKod": "1440TB105"
+  },
+  "amal/hanebols-friluftsomrade-boulebanor": {
+    "kommun": "Åmål",
+    "kommunKod": "1492",
+    "lan": "Västra Götalands län",
+    "ort": "Åmål",
+    "tatortKod": "1492TC103"
+  },
+  "amal/osm-11069196783": {
+    "kommun": "Åmål",
+    "kommunKod": "1492",
+    "lan": "Västra Götalands län",
+    "ort": "Fengersfors",
+    "tatortKod": "1492TB101"
+  },
+  "boras/kransmossen-boulebana": {
+    "kommun": "Borås",
+    "kommunKod": "1490",
+    "lan": "Västra Götalands län",
+    "ort": "Borås",
+    "tatortKod": "1490TC104"
+  },
+  "boras/kypegarden-boulebana": {
+    "kommun": "Borås",
+    "kommunKod": "1490",
+    "lan": "Västra Götalands län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "boras/osm-1557270451": {
+    "kommun": "Borås",
+    "kommunKod": "1490",
+    "lan": "Västra Götalands län",
+    "ort": "Rydboholm",
+    "tatortKod": "1490TB114"
+  },
+  "boras/osm-167718009": {
+    "kommun": "Borås",
+    "kommunKod": "1490",
+    "lan": "Västra Götalands län",
+    "ort": "Borås",
+    "tatortKod": "1490TC104"
+  },
+  "boras/osm-488088853": {
+    "kommun": "Borås",
+    "kommunKod": "1490",
+    "lan": "Västra Götalands län",
+    "ort": "",
+    "tatortKod": "1490TB137"
+  },
+  "boras/ymergarden-boulebana": {
+    "kommun": "Borås",
+    "kommunKod": "1490",
+    "lan": "Västra Götalands län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "borlange/foreningsparken": {
+    "kommun": "Borlänge",
+    "kommunKod": "2081",
+    "lan": "Dalarnas län",
+    "ort": "Borlänge",
+    "tatortKod": "2081TC101"
+  },
+  "borlange/osm-10905245455": {
+    "kommun": "Borlänge",
+    "kommunKod": "2081",
+    "lan": "Dalarnas län",
+    "ort": "Borlänge",
+    "tatortKod": "2081TC101"
+  },
+  "borlange/osm-1315160346": {
+    "kommun": "Säter",
+    "kommunKod": "2082",
+    "lan": "Dalarnas län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "borlange/osm-206226018": {
+    "kommun": "Borlänge",
+    "kommunKod": "2081",
+    "lan": "Dalarnas län",
+    "ort": "Borlänge",
+    "tatortKod": "2081TC101"
+  },
+  "borlange/osm-303904539": {
+    "kommun": "Säter",
+    "kommunKod": "2082",
+    "lan": "Dalarnas län",
+    "ort": "",
+    "tatortKod": "2082TB101"
+  },
+  "borlange/osm-591911988": {
+    "kommun": "Säter",
+    "kommunKod": "2082",
+    "lan": "Dalarnas län",
+    "ort": "",
+    "tatortKod": "2082TB101"
+  },
+  "borlange/paradisparken": {
+    "kommun": "Borlänge",
+    "kommunKod": "2081",
+    "lan": "Dalarnas län",
+    "ort": "Borlänge",
+    "tatortKod": "2081TC101"
+  },
+  "danderyd/osm-117245051": {
+    "kommun": "Täby",
+    "kommunKod": "0160",
+    "lan": "Stockholms län",
+    "ort": "",
+    "tatortKod": "0180TC101"
+  },
+  "danderyd/osm-1208446155": {
+    "kommun": "Danderyd",
+    "kommunKod": "0162",
+    "lan": "Stockholms län",
+    "ort": "",
+    "tatortKod": "0163TC103"
+  },
+  "danderyd/osm-127775834": {
+    "kommun": "Täby",
+    "kommunKod": "0160",
+    "lan": "Stockholms län",
+    "ort": "",
+    "tatortKod": "0180TC101"
+  },
+  "danderyd/osm-127789336": {
+    "kommun": "Täby",
+    "kommunKod": "0160",
+    "lan": "Stockholms län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "danderyd/osm-128284413": {
+    "kommun": "Danderyd",
+    "kommunKod": "0162",
+    "lan": "Stockholms län",
+    "ort": "",
+    "tatortKod": "0180TC101"
+  },
+  "danderyd/osm-145299164": {
+    "kommun": "Danderyd",
+    "kommunKod": "0162",
+    "lan": "Stockholms län",
+    "ort": "",
+    "tatortKod": "0180TC101"
+  },
+  "danderyd/osm-1524393688": {
+    "kommun": "Solna",
+    "kommunKod": "0184",
+    "lan": "Stockholms län",
+    "ort": "",
+    "tatortKod": "0180TC101"
+  },
+  "danderyd/osm-21892417": {
+    "kommun": "Danderyd",
+    "kommunKod": "0162",
+    "lan": "Stockholms län",
+    "ort": "",
+    "tatortKod": "0180TC101"
+  },
+  "danderyd/osm-227758946": {
+    "kommun": "Österåker",
+    "kommunKod": "0117",
+    "lan": "Stockholms län",
+    "ort": "Åkersberga",
+    "tatortKod": "0117TC112"
+  },
+  "danderyd/osm-232043959": {
+    "kommun": "Vallentuna",
+    "kommunKod": "0115",
+    "lan": "Stockholms län",
+    "ort": "Karby",
+    "tatortKod": "0115TB105"
+  },
+  "danderyd/osm-321343066": {
+    "kommun": "Österåker",
+    "kommunKod": "0117",
+    "lan": "Stockholms län",
+    "ort": "Åkersberga",
+    "tatortKod": "0117TC112"
+  },
+  "danderyd/osm-376036677": {
+    "kommun": "Österåker",
+    "kommunKod": "0117",
+    "lan": "Stockholms län",
+    "ort": "Åkersberga",
+    "tatortKod": "0117TC112"
+  },
+  "danderyd/osm-474122850": {
+    "kommun": "Lidingö",
+    "kommunKod": "0186",
+    "lan": "Stockholms län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "danderyd/osm-5757799923": {
+    "kommun": "Täby",
+    "kommunKod": "0160",
+    "lan": "Stockholms län",
+    "ort": "",
+    "tatortKod": "0180TC101"
+  },
+  "danderyd/osm-6713117512": {
+    "kommun": "Täby",
+    "kommunKod": "0160",
+    "lan": "Stockholms län",
+    "ort": "",
+    "tatortKod": "0180TC101"
+  },
+  "danderyd/osm-8291579016": {
+    "kommun": "Täby",
+    "kommunKod": "0160",
+    "lan": "Stockholms län",
+    "ort": "",
+    "tatortKod": "0180TC101"
+  },
+  "danderyd/stockhagens-ip-boulebanor": {
+    "kommun": "Danderyd",
+    "kommunKod": "0162",
+    "lan": "Stockholms län",
+    "ort": "",
+    "tatortKod": "0180TC101"
+  },
+  "enkoping/lillsidans-naridrottsplats-boule": {
+    "kommun": "Enköping",
+    "kommunKod": "0381",
+    "lan": "Uppsala län",
+    "ort": "Enköping",
+    "tatortKod": "0381TC101"
+  },
+  "enkoping/osm-1223722579": {
+    "kommun": "Enköping",
+    "kommunKod": "0381",
+    "lan": "Uppsala län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "enkoping/osm-1373677469": {
+    "kommun": "Enköping",
+    "kommunKod": "0381",
+    "lan": "Uppsala län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "enkoping/osm-633817519": {
+    "kommun": "Enköping",
+    "kommunKod": "0381",
+    "lan": "Uppsala län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "enkoping/osm-9126339878": {
+    "kommun": "Enköping",
+    "kommunKod": "0381",
+    "lan": "Uppsala län",
+    "ort": "Enköping",
+    "tatortKod": "0381TC101"
+  },
+  "enkoping/osm-925875177": {
+    "kommun": "Enköping",
+    "kommunKod": "0381",
+    "lan": "Uppsala län",
+    "ort": "Fjärdhundra",
+    "tatortKod": "0381TB102"
+  },
+  "enkoping/romberga-bouleplan": {
+    "kommun": "Enköping",
+    "kommunKod": "0381",
+    "lan": "Uppsala län",
+    "ort": "Enköping",
+    "tatortKod": "0381TC101"
+  },
+  "eskilstuna/langbergsparken-boulebanor": {
+    "kommun": "Eskilstuna",
+    "kommunKod": "0484",
+    "lan": "Södermanlands län",
+    "ort": "Skiftinge",
+    "tatortKod": "0484TB111"
+  },
+  "eskilstuna/munktellarenan-boulebana": {
+    "kommun": "Eskilstuna",
+    "kommunKod": "0484",
+    "lan": "Södermanlands län",
+    "ort": "Eskilstuna",
+    "tatortKod": "0484TC104"
+  },
+  "eskilstuna/osm-218415412": {
+    "kommun": "Eskilstuna",
+    "kommunKod": "0484",
+    "lan": "Södermanlands län",
+    "ort": "Torshälla",
+    "tatortKod": "0484TB113"
+  },
+  "eskilstuna/osm-487656874": {
+    "kommun": "Eskilstuna",
+    "kommunKod": "0484",
+    "lan": "Södermanlands län",
+    "ort": "Eskilstuna",
+    "tatortKod": "0484TC104"
+  },
+  "eskilstuna/osm-597313455": {
+    "kommun": "Eskilstuna",
+    "kommunKod": "0484",
+    "lan": "Södermanlands län",
+    "ort": "Torshälla",
+    "tatortKod": "0484TB113"
+  },
+  "eskilstuna/osm-598413764": {
+    "kommun": "Eskilstuna",
+    "kommunKod": "0484",
+    "lan": "Södermanlands län",
+    "ort": "Udden",
+    "tatortKod": "0484TB116"
+  },
+  "eskilstuna/osm-600467418": {
+    "kommun": "Eskilstuna",
+    "kommunKod": "0484",
+    "lan": "Södermanlands län",
+    "ort": "Eskilstuna",
+    "tatortKod": "0484TC104"
+  },
+  "eskilstuna/osm-606295581": {
+    "kommun": "Eskilstuna",
+    "kommunKod": "0484",
+    "lan": "Södermanlands län",
+    "ort": "Eskilstuna",
+    "tatortKod": "0484TC104"
+  },
+  "eskilstuna/osm-9467330678": {
+    "kommun": "Eskilstuna",
+    "kommunKod": "0484",
+    "lan": "Södermanlands län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "falkenberg/boulecenter-vallarna": {
+    "kommun": "Falkenberg",
+    "kommunKod": "1382",
+    "lan": "Hallands län",
+    "ort": "Falkenberg",
+    "tatortKod": "1382TC102"
+  },
+  "falkenberg/gurkbanken-boulebanor": {
+    "kommun": "Falkenberg",
+    "kommunKod": "1382",
+    "lan": "Hallands län",
+    "ort": "Vessigebro",
+    "tatortKod": "1382TB116"
+  },
+  "falkenberg/osm-1331693644": {
+    "kommun": "Varberg",
+    "kommunKod": "1383",
+    "lan": "Hallands län",
+    "ort": "Varberg",
+    "tatortKod": "1383TC119"
+  },
+  "falkenberg/osm-1359908667": {
+    "kommun": "Falkenberg",
+    "kommunKod": "1382",
+    "lan": "Hallands län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "falkenberg/osm-553191684": {
+    "kommun": "Falkenberg",
+    "kommunKod": "1382",
+    "lan": "Hallands län",
+    "ort": "Vessigebro",
+    "tatortKod": "1382TB116"
+  },
+  "falkenberg/osm-685000861": {
+    "kommun": "Falkenberg",
+    "kommunKod": "1382",
+    "lan": "Hallands län",
+    "ort": "Falkenberg",
+    "tatortKod": "1382TC102"
+  },
+  "falkenberg/osm-722881598": {
+    "kommun": "Falkenberg",
+    "kommunKod": "1382",
+    "lan": "Hallands län",
+    "ort": "Falkenberg",
+    "tatortKod": "1382TC102"
+  },
+  "falkenberg/osm-738256447": {
+    "kommun": "Falkenberg",
+    "kommunKod": "1382",
+    "lan": "Hallands län",
+    "ort": "Falkenberg",
+    "tatortKod": "1382TC102"
+  },
+  "falun/kalgarden-boulebanor": {
+    "kommun": "Falun",
+    "kommunKod": "2080",
+    "lan": "Dalarnas län",
+    "ort": "Falun",
+    "tatortKod": "2080TC108"
+  },
+  "falun/nybroparken-bouleplan": {
+    "kommun": "Falun",
+    "kommunKod": "2080",
+    "lan": "Dalarnas län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "falun/osm-1304160245": {
+    "kommun": "Falun",
+    "kommunKod": "2080",
+    "lan": "Dalarnas län",
+    "ort": "Falun",
+    "tatortKod": "2080TC108"
+  },
+  "falun/osm-2451271530": {
+    "kommun": "Falun",
+    "kommunKod": "2080",
+    "lan": "Dalarnas län",
+    "ort": "Falun",
+    "tatortKod": "2080TC108"
+  },
+  "falun/osm-7084861049": {
+    "kommun": "Falun",
+    "kommunKod": "2080",
+    "lan": "Dalarnas län",
+    "ort": "Vika",
+    "tatortKod": "2080TB118"
+  },
+  "falun/osm-897506649": {
+    "kommun": "Falun",
+    "kommunKod": "2080",
+    "lan": "Dalarnas län",
+    "ort": "Falun",
+    "tatortKod": "2080TC108"
+  },
+  "falun/osm-914685248": {
+    "kommun": "Falun",
+    "kommunKod": "2080",
+    "lan": "Dalarnas län",
+    "ort": "Falun",
+    "tatortKod": "2080TC108"
+  },
+  "falun/osm-945571569": {
+    "kommun": "Falun",
+    "kommunKod": "2080",
+    "lan": "Dalarnas län",
+    "ort": "Falun",
+    "tatortKod": "2080TC108"
+  },
+  "falun/vasaparken-bouleplan": {
+    "kommun": "Falun",
+    "kommunKod": "2080",
+    "lan": "Dalarnas län",
+    "ort": "Falun",
+    "tatortKod": "2080TC108"
+  },
+  "gallivare/koskullskulle-boulebanor": {
+    "kommun": "Gällivare",
+    "kommunKod": "2523",
+    "lan": "Norrbottens län",
+    "ort": "Koskullskulle",
+    "tatortKod": "2523TB103"
+  },
+  "gallivare/osm-1099987860": {
+    "kommun": "Gällivare",
+    "kommunKod": "2523",
+    "lan": "Norrbottens län",
+    "ort": "Gällivare",
+    "tatortKod": "2523TC101"
+  },
+  "gallivare/osm-1178477493": {
+    "kommun": "Gällivare",
+    "kommunKod": "2523",
+    "lan": "Norrbottens län",
+    "ort": "Gällivare",
+    "tatortKod": "2523TC101"
+  },
+  "gallivare/sjoparken-boulebanor": {
+    "kommun": "Gällivare",
+    "kommunKod": "2523",
+    "lan": "Norrbottens län",
+    "ort": "Gällivare",
+    "tatortKod": "2523TC101"
+  },
+  "gavle/arentvagen": {
+    "kommun": "Gävle",
+    "kommunKod": "2180",
+    "lan": "Gävleborgs län",
+    "ort": "Gävle",
+    "tatortKod": "2180TC108"
+  },
+  "gavle/klockgjutareparken": {
+    "kommun": "Gävle",
+    "kommunKod": "2180",
+    "lan": "Gävleborgs län",
+    "ort": "Gävle",
+    "tatortKod": "2180TC108"
+  },
+  "gavle/nobelparken": {
+    "kommun": "Gävle",
+    "kommunKod": "2180",
+    "lan": "Gävleborgs län",
+    "ort": "Gävle",
+    "tatortKod": "2180TC108"
+  },
+  "gavle/osm-11012583226": {
+    "kommun": "Älvkarleby",
+    "kommunKod": "0319",
+    "lan": "Uppsala län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "gavle/osm-11098086210": {
+    "kommun": "Gävle",
+    "kommunKod": "2180",
+    "lan": "Gävleborgs län",
+    "ort": "Gävle",
+    "tatortKod": "2180TC108"
+  },
+  "gavle/osm-11098086212": {
+    "kommun": "Gävle",
+    "kommunKod": "2180",
+    "lan": "Gävleborgs län",
+    "ort": "Gävle",
+    "tatortKod": "2180TC108"
+  },
+  "gavle/osm-11098086226": {
+    "kommun": "Gävle",
+    "kommunKod": "2180",
+    "lan": "Gävleborgs län",
+    "ort": "Gävle",
+    "tatortKod": "2180TC108"
+  },
+  "gavle/osm-11098086242": {
+    "kommun": "Gävle",
+    "kommunKod": "2180",
+    "lan": "Gävleborgs län",
+    "ort": "Gävle",
+    "tatortKod": "2180TC108"
+  },
+  "gavle/osm-11293143870": {
+    "kommun": "Gävle",
+    "kommunKod": "2180",
+    "lan": "Gävleborgs län",
+    "ort": "Gävle",
+    "tatortKod": "2180TC108"
+  },
+  "gavle/osm-1419974041": {
+    "kommun": "Älvkarleby",
+    "kommunKod": "0319",
+    "lan": "Uppsala län",
+    "ort": "Älvkarleby",
+    "tatortKod": "0319TB104"
+  },
+  "gavle/osm-175984994": {
+    "kommun": "Gävle",
+    "kommunKod": "2180",
+    "lan": "Gävleborgs län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "gavle/osm-283664512": {
+    "kommun": "Sandviken",
+    "kommunKod": "2181",
+    "lan": "Gävleborgs län",
+    "ort": "Sandviken",
+    "tatortKod": "2181TC108"
+  },
+  "gavle/osm-546681270": {
+    "kommun": "Gävle",
+    "kommunKod": "2180",
+    "lan": "Gävleborgs län",
+    "ort": "Gävle",
+    "tatortKod": "2180TC108"
+  },
+  "gavle/osm-546681273": {
+    "kommun": "Gävle",
+    "kommunKod": "2180",
+    "lan": "Gävleborgs län",
+    "ort": "Gävle",
+    "tatortKod": "2180TC108"
+  },
+  "gavle/osm-71700373": {
+    "kommun": "Gävle",
+    "kommunKod": "2180",
+    "lan": "Gävleborgs län",
+    "ort": "Gävle",
+    "tatortKod": "2180TC108"
+  },
+  "gavle/osm-834682737": {
+    "kommun": "Gävle",
+    "kommunKod": "2180",
+    "lan": "Gävleborgs län",
+    "ort": "Gävle",
+    "tatortKod": "2180TC108"
+  },
+  "gavle/osm-836879315": {
+    "kommun": "Gävle",
+    "kommunKod": "2180",
+    "lan": "Gävleborgs län",
+    "ort": "Gävle",
+    "tatortKod": "2180TC108"
+  },
+  "gavle/primaparken": {
+    "kommun": "Gävle",
+    "kommunKod": "2180",
+    "lan": "Gävleborgs län",
+    "ort": "Gävle",
+    "tatortKod": "2180TC108"
+  },
+  "gnesta/osm-1547192899": {
+    "kommun": "Södertälje",
+    "kommunKod": "0181",
+    "lan": "Stockholms län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "gnesta/osm-216940289": {
+    "kommun": "Södertälje",
+    "kommunKod": "0181",
+    "lan": "Stockholms län",
+    "ort": "Hölö",
+    "tatortKod": "0181TB102"
+  },
+  "gnesta/osm-459340745": {
+    "kommun": "Trosa",
+    "kommunKod": "0488",
+    "lan": "Södermanlands län",
+    "ort": "Vagnhärad",
+    "tatortKod": "0488TB103"
+  },
+  "gnesta/osm-919859157": {
+    "kommun": "Trosa",
+    "kommunKod": "0488",
+    "lan": "Södermanlands län",
+    "ort": "Trosa",
+    "tatortKod": "0488TC102"
+  },
+  "gnesta/skulptur-och-boulepark-stjarnhov": {
+    "kommun": "Gnesta",
+    "kommunKod": "0461",
+    "lan": "Södermanlands län",
+    "ort": "Stjärnhov",
+    "tatortKod": "0461TB103"
+  },
+  "goteborg/angereds-stadspark-bouleplan": {
+    "kommun": "Göteborg",
+    "kommunKod": "1480",
+    "lan": "Västra Götalands län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "goteborg/exercisparken": {
+    "kommun": "Göteborg",
+    "kommunKod": "1480",
+    "lan": "Västra Götalands län",
+    "ort": "Göteborg",
+    "tatortKod": "1480TC108"
+  },
+  "goteborg/ingefaran": {
+    "kommun": "Göteborg",
+    "kommunKod": "1480",
+    "lan": "Västra Götalands län",
+    "ort": "Nordöstra Göteborg",
+    "tatortKod": "1480TB107"
+  },
+  "goteborg/kastanjeallen": {
+    "kommun": "Göteborg",
+    "kommunKod": "1480",
+    "lan": "Västra Götalands län",
+    "ort": "Göteborg",
+    "tatortKod": "1480TC108"
+  },
+  "goteborg/osm-10328219": {
+    "kommun": "Öckerö",
+    "kommunKod": "1407",
+    "lan": "Västra Götalands län",
+    "ort": "Kalvsund",
+    "tatortKod": "1407TB106"
+  },
+  "goteborg/osm-1100818918": {
+    "kommun": "Göteborg",
+    "kommunKod": "1480",
+    "lan": "Västra Götalands län",
+    "ort": "Göteborg",
+    "tatortKod": "1480TC108"
+  },
+  "goteborg/osm-11047834820": {
+    "kommun": "Göteborg",
+    "kommunKod": "1480",
+    "lan": "Västra Götalands län",
+    "ort": "Nolvik",
+    "tatortKod": "1480TB115"
+  },
+  "goteborg/osm-1172438851": {
+    "kommun": "Kungälv",
+    "kommunKod": "1482",
+    "lan": "Västra Götalands län",
+    "ort": "Kärna",
+    "tatortKod": "1482TB108"
+  },
+  "goteborg/osm-1194337271": {
+    "kommun": "Göteborg",
+    "kommunKod": "1480",
+    "lan": "Västra Götalands län",
+    "ort": "Angered",
+    "tatortKod": "1480TB101"
+  },
+  "goteborg/osm-119760204": {
+    "kommun": "Göteborg",
+    "kommunKod": "1480",
+    "lan": "Västra Götalands län",
+    "ort": "Göteborg",
+    "tatortKod": "1480TC108"
+  },
+  "goteborg/osm-1198616377": {
+    "kommun": "Göteborg",
+    "kommunKod": "1480",
+    "lan": "Västra Götalands län",
+    "ort": "Göteborg",
+    "tatortKod": "1480TC108"
+  },
+  "goteborg/osm-1213791188": {
+    "kommun": "Göteborg",
+    "kommunKod": "1480",
+    "lan": "Västra Götalands län",
+    "ort": "Göteborg",
+    "tatortKod": "1480TC108"
+  },
+  "goteborg/osm-1291725593": {
+    "kommun": "Göteborg",
+    "kommunKod": "1480",
+    "lan": "Västra Götalands län",
+    "ort": "Göteborg",
+    "tatortKod": "1480TC108"
+  },
+  "goteborg/osm-1355028038": {
+    "kommun": "Göteborg",
+    "kommunKod": "1480",
+    "lan": "Västra Götalands län",
+    "ort": "Göteborg",
+    "tatortKod": "1480TC108"
+  },
+  "goteborg/osm-13716310948": {
+    "kommun": "Göteborg",
+    "kommunKod": "1480",
+    "lan": "Västra Götalands län",
+    "ort": "Göteborg",
+    "tatortKod": "1480TC108"
+  },
+  "goteborg/osm-1373355373": {
+    "kommun": "Göteborg",
+    "kommunKod": "1480",
+    "lan": "Västra Götalands län",
+    "ort": "Göteborg",
+    "tatortKod": "1480TC108"
+  },
+  "goteborg/osm-138557438": {
+    "kommun": "Göteborg",
+    "kommunKod": "1480",
+    "lan": "Västra Götalands län",
+    "ort": "Göteborg",
+    "tatortKod": "1480TC108"
+  },
+  "goteborg/osm-1414475463": {
+    "kommun": "Göteborg",
+    "kommunKod": "1480",
+    "lan": "Västra Götalands län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "goteborg/osm-1418325484": {
+    "kommun": "Göteborg",
+    "kommunKod": "1480",
+    "lan": "Västra Götalands län",
+    "ort": "Göteborg",
+    "tatortKod": "1480TC108"
+  },
+  "goteborg/osm-152525075": {
+    "kommun": "Göteborg",
+    "kommunKod": "1480",
+    "lan": "Västra Götalands län",
+    "ort": "Göteborg",
+    "tatortKod": "1480TC108"
+  },
+  "goteborg/osm-1546211769": {
+    "kommun": "Kungälv",
+    "kommunKod": "1482",
+    "lan": "Västra Götalands län",
+    "ort": "",
+    "tatortKod": "1482TB105"
+  },
+  "goteborg/osm-158031853": {
+    "kommun": "Göteborg",
+    "kommunKod": "1480",
+    "lan": "Västra Götalands län",
+    "ort": "Göteborg",
+    "tatortKod": "1480TC108"
+  },
+  "goteborg/osm-180051445": {
+    "kommun": "Göteborg",
+    "kommunKod": "1480",
+    "lan": "Västra Götalands län",
+    "ort": "Göteborg",
+    "tatortKod": "1480TC108"
+  },
+  "goteborg/osm-181324169": {
+    "kommun": "Göteborg",
+    "kommunKod": "1480",
+    "lan": "Västra Götalands län",
+    "ort": "Göteborg",
+    "tatortKod": "1480TC108"
+  },
+  "goteborg/osm-18254464": {
+    "kommun": "Partille",
+    "kommunKod": "1402",
+    "lan": "Västra Götalands län",
+    "ort": "",
+    "tatortKod": "1480TC108"
+  },
+  "goteborg/osm-189542960": {
+    "kommun": "Göteborg",
+    "kommunKod": "1480",
+    "lan": "Västra Götalands län",
+    "ort": "Göteborg",
+    "tatortKod": "1480TC108"
+  },
+  "goteborg/osm-208473014": {
+    "kommun": "Göteborg",
+    "kommunKod": "1480",
+    "lan": "Västra Götalands län",
+    "ort": "Göteborg",
+    "tatortKod": "1480TC108"
+  },
+  "goteborg/osm-217407009": {
+    "kommun": "Göteborg",
+    "kommunKod": "1480",
+    "lan": "Västra Götalands län",
+    "ort": "Göteborg",
+    "tatortKod": "1480TC108"
+  },
+  "goteborg/osm-220764769": {
+    "kommun": "Göteborg",
+    "kommunKod": "1480",
+    "lan": "Västra Götalands län",
+    "ort": "Göteborg",
+    "tatortKod": "1480TC108"
+  },
+  "goteborg/osm-324166158": {
+    "kommun": "Göteborg",
+    "kommunKod": "1480",
+    "lan": "Västra Götalands län",
+    "ort": "Göteborg",
+    "tatortKod": "1480TC108"
+  },
+  "goteborg/osm-418912712": {
+    "kommun": "Öckerö",
+    "kommunKod": "1407",
+    "lan": "Västra Götalands län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "goteborg/osm-494446576": {
+    "kommun": "Göteborg",
+    "kommunKod": "1480",
+    "lan": "Västra Götalands län",
+    "ort": "Göteborg",
+    "tatortKod": "1480TC108"
+  },
+  "goteborg/osm-515303853": {
+    "kommun": "Öckerö",
+    "kommunKod": "1407",
+    "lan": "Västra Götalands län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "goteborg/osm-7095715062": {
+    "kommun": "Kungälv",
+    "kommunKod": "1482",
+    "lan": "Västra Götalands län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "goteborg/osm-756259773": {
+    "kommun": "Göteborg",
+    "kommunKod": "1480",
+    "lan": "Västra Götalands län",
+    "ort": "Göteborg",
+    "tatortKod": "1480TC108"
+  },
+  "goteborg/osm-837072219": {
+    "kommun": "Göteborg",
+    "kommunKod": "1480",
+    "lan": "Västra Götalands län",
+    "ort": "Göteborg",
+    "tatortKod": "1480TC108"
+  },
+  "goteborg/plikta-slottsskogen-boulebana": {
+    "kommun": "Göteborg",
+    "kommunKod": "1480",
+    "lan": "Västra Götalands län",
+    "ort": "Göteborg",
+    "tatortKod": "1480TC108"
+  },
+  "goteborg/teleskopgatan": {
+    "kommun": "Göteborg",
+    "kommunKod": "1480",
+    "lan": "Västra Götalands län",
+    "ort": "Göteborg",
+    "tatortKod": "1480TC108"
+  },
+  "hallsberg/osm-329253061": {
+    "kommun": "Kumla",
+    "kommunKod": "1881",
+    "lan": "Örebro län",
+    "ort": "Kumla",
+    "tatortKod": "1881TC103"
+  },
+  "hallsberg/osm-8582126667": {
+    "kommun": "Kumla",
+    "kommunKod": "1881",
+    "lan": "Örebro län",
+    "ort": "Kumla",
+    "tatortKod": "1881TC103"
+  },
+  "hallsberg/spontanlekpark-stocksatterskolan-boulebana": {
+    "kommun": "Hallsberg",
+    "kommunKod": "1861",
+    "lan": "Örebro län",
+    "ort": "Hallsberg",
+    "tatortKod": "1861TC101"
+  },
+  "hallstahammar/eldsbodahuset-boulebanor": {
+    "kommun": "Hallstahammar",
+    "kommunKod": "1961",
+    "lan": "Västmanlands län",
+    "ort": "Hallstahammar",
+    "tatortKod": "1961TC101"
+  },
+  "hallstahammar/vallmo-ip-boulebanor": {
+    "kommun": "Hallstahammar",
+    "kommunKod": "1961",
+    "lan": "Västmanlands län",
+    "ort": "Kolbäck",
+    "tatortKod": "1961TB102"
+  },
+  "halmstad/andersberg-spontan": {
+    "kommun": "Halmstad",
+    "kommunKod": "1380",
+    "lan": "Hallands län",
+    "ort": "Halmstad",
+    "tatortKod": "1380TC107"
+  },
+  "halmstad/folkets-park-boulebanor": {
+    "kommun": "Halmstad",
+    "kommunKod": "1380",
+    "lan": "Hallands län",
+    "ort": "Halmstad",
+    "tatortKod": "1380TC107"
+  },
+  "halmstad/osm-1081798187": {
+    "kommun": "Halmstad",
+    "kommunKod": "1380",
+    "lan": "Hallands län",
+    "ort": "Simlångsdalen",
+    "tatortKod": "1380TB115"
+  },
+  "halmstad/osm-1204720448": {
+    "kommun": "Halmstad",
+    "kommunKod": "1380",
+    "lan": "Hallands län",
+    "ort": "Åled",
+    "tatortKod": "1380TB121"
+  },
+  "halmstad/osm-1363106596": {
+    "kommun": "Laholm",
+    "kommunKod": "1381",
+    "lan": "Hallands län",
+    "ort": "Laholm",
+    "tatortKod": "1381TC105"
+  },
+  "halmstad/osm-1472972860": {
+    "kommun": "Halmstad",
+    "kommunKod": "1380",
+    "lan": "Hallands län",
+    "ort": "Gullbranna",
+    "tatortKod": "1380TB106"
+  },
+  "halmstad/osm-1549085530": {
+    "kommun": "Halmstad",
+    "kommunKod": "1380",
+    "lan": "Hallands län",
+    "ort": "Haverdal",
+    "tatortKod": "1380TB109"
+  },
+  "halmstad/osm-1550016096": {
+    "kommun": "Halmstad",
+    "kommunKod": "1380",
+    "lan": "Hallands län",
+    "ort": "Haverdal",
+    "tatortKod": "1380TB109"
+  },
+  "halmstad/osm-20175389": {
+    "kommun": "Halmstad",
+    "kommunKod": "1380",
+    "lan": "Hallands län",
+    "ort": "Gullbranna",
+    "tatortKod": "1380TB106"
+  },
+  "halmstad/osm-331546999": {
+    "kommun": "Halmstad",
+    "kommunKod": "1380",
+    "lan": "Hallands län",
+    "ort": "Halmstad",
+    "tatortKod": "1380TC107"
+  },
+  "halmstad/osm-37636511": {
+    "kommun": "Halmstad",
+    "kommunKod": "1380",
+    "lan": "Hallands län",
+    "ort": "Harplinge",
+    "tatortKod": "1380TB108"
+  },
+  "halmstad/osm-68283113": {
+    "kommun": "Laholm",
+    "kommunKod": "1381",
+    "lan": "Hallands län",
+    "ort": "Mellbystrand",
+    "tatortKod": "1381TB107"
+  },
+  "halmstad/osm-722277135": {
+    "kommun": "Halmstad",
+    "kommunKod": "1380",
+    "lan": "Hallands län",
+    "ort": "Halmstad",
+    "tatortKod": "1380TC107"
+  },
+  "halmstad/osm-90380289": {
+    "kommun": "Halmstad",
+    "kommunKod": "1380",
+    "lan": "Hallands län",
+    "ort": "Halmstad",
+    "tatortKod": "1380TC107"
+  },
+  "halmstad/stahlhallen-utomhusbanor": {
+    "kommun": "Halmstad",
+    "kommunKod": "1380",
+    "lan": "Hallands län",
+    "ort": "Halmstad",
+    "tatortKod": "1380TC107"
+  },
+  "haninge/evabergsparken-boulebana": {
+    "kommun": "Haninge",
+    "kommunKod": "0136",
+    "lan": "Stockholms län",
+    "ort": "",
+    "tatortKod": "0180TC101"
+  },
+  "haninge/osm-1018486482": {
+    "kommun": "Huddinge",
+    "kommunKod": "0126",
+    "lan": "Stockholms län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "haninge/osm-1104157638": {
+    "kommun": "Haninge",
+    "kommunKod": "0136",
+    "lan": "Stockholms län",
+    "ort": "Årsta Havsbad",
+    "tatortKod": "0136TB108"
+  },
+  "haninge/osm-1191253261": {
+    "kommun": "Haninge",
+    "kommunKod": "0136",
+    "lan": "Stockholms län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "haninge/osm-129003219": {
+    "kommun": "Tyresö",
+    "kommunKod": "0138",
+    "lan": "Stockholms län",
+    "ort": "",
+    "tatortKod": "0180TC101"
+  },
+  "haninge/osm-1387862752": {
+    "kommun": "Haninge",
+    "kommunKod": "0136",
+    "lan": "Stockholms län",
+    "ort": "",
+    "tatortKod": "0180TC101"
+  },
+  "haninge/osm-14276901978": {
+    "kommun": "Haninge",
+    "kommunKod": "0136",
+    "lan": "Stockholms län",
+    "ort": "",
+    "tatortKod": "0180TC101"
+  },
+  "haninge/osm-1535243814": {
+    "kommun": "Haninge",
+    "kommunKod": "0136",
+    "lan": "Stockholms län",
+    "ort": "Västerhaninge",
+    "tatortKod": "0136TB106"
+  },
+  "haninge/osm-254865459": {
+    "kommun": "Haninge",
+    "kommunKod": "0136",
+    "lan": "Stockholms län",
+    "ort": "",
+    "tatortKod": "0180TC101"
+  },
+  "haninge/osm-363039035": {
+    "kommun": "Huddinge",
+    "kommunKod": "0126",
+    "lan": "Stockholms län",
+    "ort": "",
+    "tatortKod": "0180TC101"
+  },
+  "haninge/osm-369319863": {
+    "kommun": "Huddinge",
+    "kommunKod": "0126",
+    "lan": "Stockholms län",
+    "ort": "",
+    "tatortKod": "0180TC101"
+  },
+  "haninge/osm-384364060": {
+    "kommun": "Haninge",
+    "kommunKod": "0136",
+    "lan": "Stockholms län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "haninge/osm-497932961": {
+    "kommun": "Huddinge",
+    "kommunKod": "0126",
+    "lan": "Stockholms län",
+    "ort": "",
+    "tatortKod": "0180TC101"
+  },
+  "haninge/osm-6951500985": {
+    "kommun": "Huddinge",
+    "kommunKod": "0126",
+    "lan": "Stockholms län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "haninge/osm-776253576": {
+    "kommun": "Haninge",
+    "kommunKod": "0136",
+    "lan": "Stockholms län",
+    "ort": "Västerhaninge",
+    "tatortKod": "0136TB106"
+  },
+  "haninge/osm-8284336108": {
+    "kommun": "Haninge",
+    "kommunKod": "0136",
+    "lan": "Stockholms län",
+    "ort": "",
+    "tatortKod": "0180TC101"
+  },
+  "haninge/osm-829444790": {
+    "kommun": "Stockholm",
+    "kommunKod": "0180",
+    "lan": "Stockholms län",
+    "ort": "Stockholm",
+    "tatortKod": "0180TC101"
+  },
+  "haninge/osm-964660526": {
+    "kommun": "Haninge",
+    "kommunKod": "0136",
+    "lan": "Stockholms län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "haninge/rudans-gard-boulebana": {
+    "kommun": "Haninge",
+    "kommunKod": "0136",
+    "lan": "Stockholms län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "helsingborg/olympia-park-boule": {
+    "kommun": "Helsingborg",
+    "kommunKod": "1283",
+    "lan": "Skåne län",
+    "ort": "Helsingborg",
+    "tatortKod": "1283TC107"
+  },
+  "helsingborg/osm-1069335070": {
+    "kommun": "Helsingborg",
+    "kommunKod": "1283",
+    "lan": "Skåne län",
+    "ort": "Ödåkra",
+    "tatortKod": "1283TB116"
+  },
+  "helsingborg/osm-1559102455": {
+    "kommun": "Helsingborg",
+    "kommunKod": "1283",
+    "lan": "Skåne län",
+    "ort": "Helsingborg",
+    "tatortKod": "1283TC107"
+  },
+  "helsingborg/osm-161112875": {
+    "kommun": "Helsingborg",
+    "kommunKod": "1283",
+    "lan": "Skåne län",
+    "ort": "Helsingborg",
+    "tatortKod": "1283TC107"
+  },
+  "helsingborg/osm-33913518": {
+    "kommun": "Helsingborg",
+    "kommunKod": "1283",
+    "lan": "Skåne län",
+    "ort": "Helsingborg",
+    "tatortKod": "1283TC107"
+  },
+  "helsingborg/osm-360681920": {
+    "kommun": "Helsingborg",
+    "kommunKod": "1283",
+    "lan": "Skåne län",
+    "ort": "Mörarp",
+    "tatortKod": "1283TB110"
+  },
+  "helsingborg/osm-389986092": {
+    "kommun": "Helsingborg",
+    "kommunKod": "1283",
+    "lan": "Skåne län",
+    "ort": "Helsingborg",
+    "tatortKod": "1283TC107"
+  },
+  "helsingborg/osm-6143949308": {
+    "kommun": "Helsingborg",
+    "kommunKod": "1283",
+    "lan": "Skåne län",
+    "ort": "Påarp",
+    "tatortKod": "1283TB111"
+  },
+  "helsingborg/osm-910630234": {
+    "kommun": "Helsingborg",
+    "kommunKod": "1283",
+    "lan": "Skåne län",
+    "ort": "Helsingborg",
+    "tatortKod": "1283TC107"
+  },
+  "helsingborg/osm-910645958": {
+    "kommun": "Helsingborg",
+    "kommunKod": "1283",
+    "lan": "Skåne län",
+    "ort": "Helsingborg",
+    "tatortKod": "1283TC107"
+  },
+  "helsingborg/vikingsbergsparken-boulebana": {
+    "kommun": "Helsingborg",
+    "kommunKod": "1283",
+    "lan": "Skåne län",
+    "ort": "Helsingborg",
+    "tatortKod": "1283TC107"
+  },
+  "helsingborg/viskangen-viskstraket-boulebana": {
+    "kommun": "Helsingborg",
+    "kommunKod": "1283",
+    "lan": "Skåne län",
+    "ort": "Helsingborg",
+    "tatortKod": "1283TC107"
+  },
+  "horby/karnas-backe-boulebanor": {
+    "kommun": "Hörby",
+    "kommunKod": "1266",
+    "lan": "Skåne län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "horby/osm-1156901129": {
+    "kommun": "Höör",
+    "kommunKod": "1267",
+    "lan": "Skåne län",
+    "ort": "Höör",
+    "tatortKod": "1267TC103"
+  },
+  "horby/osm-13569685710": {
+    "kommun": "Höör",
+    "kommunKod": "1267",
+    "lan": "Skåne län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "horby/osm-1373309320": {
+    "kommun": "Hörby",
+    "kommunKod": "1266",
+    "lan": "Skåne län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "horby/osm-343486260": {
+    "kommun": "Eslöv",
+    "kommunKod": "1285",
+    "lan": "Skåne län",
+    "ort": "Flyinge",
+    "tatortKod": "1285TB103"
+  },
+  "horby/osm-372358987": {
+    "kommun": "Eslöv",
+    "kommunKod": "1285",
+    "lan": "Skåne län",
+    "ort": "Löberöd",
+    "tatortKod": "1285TB108"
+  },
+  "hultsfred/hultsfred-utomhusboulebanor": {
+    "kommun": "Hultsfred",
+    "kommunKod": "0860",
+    "lan": "Kalmar län",
+    "ort": "Silverdalen",
+    "tatortKod": "0860TB107"
+  },
+  "hultsfred/osm-13860078085": {
+    "kommun": "Hultsfred",
+    "kommunKod": "0860",
+    "lan": "Kalmar län",
+    "ort": "Rosenfors",
+    "tatortKod": "0860TB106"
+  },
+  "jonkoping/bankeryd-sjoakra": {
+    "kommun": "Jönköping",
+    "kommunKod": "0680",
+    "lan": "Jönköpings län",
+    "ort": "Bankeryd",
+    "tatortKod": "0680TB101"
+  },
+  "jonkoping/barnarp-lundenvagen": {
+    "kommun": "Jönköping",
+    "kommunKod": "0680",
+    "lan": "Jönköpings län",
+    "ort": "",
+    "tatortKod": "0680TB111"
+  },
+  "jonkoping/club-istan-hovslatt": {
+    "kommun": "Jönköping",
+    "kommunKod": "0680",
+    "lan": "Jönköpings län",
+    "ort": "Jönköping",
+    "tatortKod": "0680TC107"
+  },
+  "jonkoping/granna-bouleparken": {
+    "kommun": "Jönköping",
+    "kommunKod": "0680",
+    "lan": "Jönköpings län",
+    "ort": "Gränna",
+    "tatortKod": "0680TB106"
+  },
+  "jonkoping/hovslatt-huluang": {
+    "kommun": "Jönköping",
+    "kommunKod": "0680",
+    "lan": "Jönköpings län",
+    "ort": "Jönköping",
+    "tatortKod": "0680TC107"
+  },
+  "jonkoping/huskvarna-sportcenter": {
+    "kommun": "Jönköping",
+    "kommunKod": "0680",
+    "lan": "Jönköpings län",
+    "ort": "Jönköping",
+    "tatortKod": "0680TC107"
+  },
+  "jonkoping/jonkoping-vaster": {
+    "kommun": "Jönköping",
+    "kommunKod": "0680",
+    "lan": "Jönköpings län",
+    "ort": "Jönköping",
+    "tatortKod": "0680TC107"
+  },
+  "jonkoping/kaxholmen": {
+    "kommun": "Jönköping",
+    "kommunKod": "0680",
+    "lan": "Jönköpings län",
+    "ort": "Kaxholmen",
+    "tatortKod": "0680TB108"
+  },
+  "jonkoping/lekeryd": {
+    "kommun": "Jönköping",
+    "kommunKod": "0680",
+    "lan": "Jönköpings län",
+    "ort": "Lekeryd",
+    "tatortKod": "0680TB110"
+  },
+  "jonkoping/mansarp": {
+    "kommun": "Jönköping",
+    "kommunKod": "0680",
+    "lan": "Jönköpings län",
+    "ort": "Taberg",
+    "tatortKod": "0680TB114"
+  },
+  "jonkoping/norrahammar": {
+    "kommun": "Jönköping",
+    "kommunKod": "0680",
+    "lan": "Jönköpings län",
+    "ort": "Jönköping",
+    "tatortKod": "0680TC107"
+  },
+  "jonkoping/osm-1322368163": {
+    "kommun": "Jönköping",
+    "kommunKod": "0680",
+    "lan": "Jönköpings län",
+    "ort": "Jönköping",
+    "tatortKod": "0680TC107"
+  },
+  "jonkoping/oxnehaga": {
+    "kommun": "Jönköping",
+    "kommunKod": "0680",
+    "lan": "Jönköpings län",
+    "ort": "Jönköping",
+    "tatortKod": "0680TC107"
+  },
+  "jonkoping/skarstad": {
+    "kommun": "Jönköping",
+    "kommunKod": "0680",
+    "lan": "Jönköpings län",
+    "ort": "Skärstad",
+    "tatortKod": "0680TB113"
+  },
+  "jonkoping/taberg": {
+    "kommun": "Jönköping",
+    "kommunKod": "0680",
+    "lan": "Jönköpings län",
+    "ort": "Taberg",
+    "tatortKod": "0680TB114"
+  },
+  "jonkoping/tenhult": {
+    "kommun": "Jönköping",
+    "kommunKod": "0680",
+    "lan": "Jönköpings län",
+    "ort": "Tenhult",
+    "tatortKod": "0680TB115"
+  },
+  "jonkoping/tunnerstad": {
+    "kommun": "Jönköping",
+    "kommunKod": "0680",
+    "lan": "Jönköpings län",
+    "ort": "Tunnerstad",
+    "tatortKod": "0680TB117"
+  },
+  "kalix/billerud-boulebanor": {
+    "kommun": "Kalix",
+    "kommunKod": "2514",
+    "lan": "Norrbottens län",
+    "ort": "Kalix",
+    "tatortKod": "2514TC104"
+  },
+  "kalix/korsnas-boulebanor": {
+    "kommun": "Kalix",
+    "kommunKod": "2514",
+    "lan": "Norrbottens län",
+    "ort": "Kalix",
+    "tatortKod": "2514TC104"
+  },
+  "kalix/osm-1340664869": {
+    "kommun": "Kalix",
+    "kommunKod": "2514",
+    "lan": "Norrbottens län",
+    "ort": "Kalix",
+    "tatortKod": "2514TC104"
+  },
+  "kalix/risogrund-boulebanor": {
+    "kommun": "Kalix",
+    "kommunKod": "2514",
+    "lan": "Norrbottens län",
+    "ort": "Risögrund",
+    "tatortKod": "2514TB108"
+  },
+  "kalix/sangis-boulebanor": {
+    "kommun": "Kalix",
+    "kommunKod": "2514",
+    "lan": "Norrbottens län",
+    "ort": "Sangis",
+    "tatortKod": "2514TB110"
+  },
+  "kalix/tore-boulebanor": {
+    "kommun": "Kalix",
+    "kommunKod": "2514",
+    "lan": "Norrbottens län",
+    "ort": "Töre",
+    "tatortKod": "2514TB111"
+  },
+  "kalmar/ango": {
+    "kommun": "Kalmar",
+    "kommunKod": "0880",
+    "lan": "Kalmar län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "kalmar/bjursnas": {
+    "kommun": "Kalmar",
+    "kommunKod": "0880",
+    "lan": "Kalmar län",
+    "ort": "Hagby",
+    "tatortKod": "0880TB103"
+  },
+  "kalmar/ekenäs": {
+    "kommun": "Kalmar",
+    "kommunKod": "0880",
+    "lan": "Kalmar län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "kalmar/folketspark": {
+    "kommun": "Kalmar",
+    "kommunKod": "0880",
+    "lan": "Kalmar län",
+    "ort": "Kalmar",
+    "tatortKod": "0880TC105"
+  },
+  "kalmar/fruskogsvallen": {
+    "kommun": "Kalmar",
+    "kommunKod": "0880",
+    "lan": "Kalmar län",
+    "ort": "Ljungbyholm",
+    "tatortKod": "0880TB107"
+  },
+  "kalmar/halltorp": {
+    "kommun": "Kalmar",
+    "kommunKod": "0880",
+    "lan": "Kalmar län",
+    "ort": "Halltorp",
+    "tatortKod": "0880TB104"
+  },
+  "kalmar/lackeby": {
+    "kommun": "Kalmar",
+    "kommunKod": "0880",
+    "lan": "Kalmar län",
+    "ort": "Läckeby",
+    "tatortKod": "0880TB108"
+  },
+  "kalmar/langviken": {
+    "kommun": "Kalmar",
+    "kommunKod": "0880",
+    "lan": "Kalmar län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "kalmar/lindsdal": {
+    "kommun": "Kalmar",
+    "kommunKod": "0880",
+    "lan": "Kalmar län",
+    "ort": "Lindsdal",
+    "tatortKod": "0880TB106"
+  },
+  "kalmar/osm-1290035229": {
+    "kommun": "Mörbylånga",
+    "kommunKod": "0840",
+    "lan": "Kalmar län",
+    "ort": "Färjestaden",
+    "tatortKod": "0840TB104"
+  },
+  "kalmar/osm-1433973298": {
+    "kommun": "Kalmar",
+    "kommunKod": "0880",
+    "lan": "Kalmar län",
+    "ort": "Kalmar",
+    "tatortKod": "0880TC105"
+  },
+  "kalmar/osm-170361870": {
+    "kommun": "Mörbylånga",
+    "kommunKod": "0840",
+    "lan": "Kalmar län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "kalmar/osm-95424246": {
+    "kommun": "Kalmar",
+    "kommunKod": "0880",
+    "lan": "Kalmar län",
+    "ort": "Lindsdal",
+    "tatortKod": "0880TB106"
+  },
+  "kalmar/osm-970456349": {
+    "kommun": "Kalmar",
+    "kommunKod": "0880",
+    "lan": "Kalmar län",
+    "ort": "Kalmar",
+    "tatortKod": "0880TC105"
+  },
+  "kalmar/paryd": {
+    "kommun": "Kalmar",
+    "kommunKod": "0880",
+    "lan": "Kalmar län",
+    "ort": "Påryd",
+    "tatortKod": "0880TB109"
+  },
+  "kalmar/rinkabyholm": {
+    "kommun": "Kalmar",
+    "kommunKod": "0880",
+    "lan": "Kalmar län",
+    "ort": "Rinkabyholm",
+    "tatortKod": "0880TB110"
+  },
+  "kalmar/rockneby": {
+    "kommun": "Kalmar",
+    "kommunKod": "0880",
+    "lan": "Kalmar län",
+    "ort": "Rockneby",
+    "tatortKod": "0880TB111"
+  },
+  "kalmar/sandvik": {
+    "kommun": "Kalmar",
+    "kommunKod": "0880",
+    "lan": "Kalmar län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "kalmar/skalby": {
+    "kommun": "Kalmar",
+    "kommunKod": "0880",
+    "lan": "Kalmar län",
+    "ort": "Kalmar",
+    "tatortKod": "0880TC105"
+  },
+  "kalmar/skalby-cirkusplatsen": {
+    "kommun": "Kalmar",
+    "kommunKod": "0880",
+    "lan": "Kalmar län",
+    "ort": "Kalmar",
+    "tatortKod": "0880TC105"
+  },
+  "kalmar/sylvanderparken": {
+    "kommun": "Kalmar",
+    "kommunKod": "0880",
+    "lan": "Kalmar län",
+    "ort": "Kalmar",
+    "tatortKod": "0880TC105"
+  },
+  "kalmar/tingbyskans": {
+    "kommun": "Kalmar",
+    "kommunKod": "0880",
+    "lan": "Kalmar län",
+    "ort": "Smedby",
+    "tatortKod": "0880TB112"
+  },
+  "kalmar/tvarskog": {
+    "kommun": "Kalmar",
+    "kommunKod": "0880",
+    "lan": "Kalmar län",
+    "ort": "Tvärskog",
+    "tatortKod": "0880TB115"
+  },
+  "karlshamn/morrums-idrottsplats-boulebanor": {
+    "kommun": "Karlshamn",
+    "kommunKod": "1082",
+    "lan": "Blekinge län",
+    "ort": "Mörrum",
+    "tatortKod": "1082TB103"
+  },
+  "karlshamn/osm-1189947285": {
+    "kommun": "Karlshamn",
+    "kommunKod": "1082",
+    "lan": "Blekinge län",
+    "ort": "",
+    "tatortKod": "1082TB134"
+  },
+  "karlshamn/osm-1308130882": {
+    "kommun": "Karlshamn",
+    "kommunKod": "1082",
+    "lan": "Blekinge län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "karlshamn/osm-13094819870": {
+    "kommun": "Karlshamn",
+    "kommunKod": "1082",
+    "lan": "Blekinge län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "karlshamn/osm-953121475": {
+    "kommun": "Ronneby",
+    "kommunKod": "1081",
+    "lan": "Blekinge län",
+    "ort": "Bräkne-Hoby",
+    "tatortKod": "1081TB102"
+  },
+  "karlshamn/osm-992157977": {
+    "kommun": "Karlshamn",
+    "kommunKod": "1082",
+    "lan": "Blekinge län",
+    "ort": "Mörrum",
+    "tatortKod": "1082TB103"
+  },
+  "karlshamn/osterslatts-spontanpark-boulebana": {
+    "kommun": "Karlshamn",
+    "kommunKod": "1082",
+    "lan": "Blekinge län",
+    "ort": "Karlshamn",
+    "tatortKod": "1082TC102"
+  },
+  "knivsta/cik-boulebanor": {
+    "kommun": "Knivsta",
+    "kommunKod": "0330",
+    "lan": "Uppsala län",
+    "ort": "Knivsta",
+    "tatortKod": "0330TC102"
+  },
+  "knivsta/osm-362250891": {
+    "kommun": "Knivsta",
+    "kommunKod": "0330",
+    "lan": "Uppsala län",
+    "ort": "Knivsta",
+    "tatortKod": "0330TC102"
+  },
+  "knivsta/osm-515505763": {
+    "kommun": "Knivsta",
+    "kommunKod": "0330",
+    "lan": "Uppsala län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "koping/kopings-ip-boulebanor": {
+    "kommun": "Köping",
+    "kommunKod": "1983",
+    "lan": "Västmanlands län",
+    "ort": "Köping",
+    "tatortKod": "1983TC102"
+  },
+  "koping/osm-1186575772": {
+    "kommun": "Köping",
+    "kommunKod": "1983",
+    "lan": "Västmanlands län",
+    "ort": "Köping",
+    "tatortKod": "1983TC102"
+  },
+  "koping/osm-1187276192": {
+    "kommun": "Köping",
+    "kommunKod": "1983",
+    "lan": "Västmanlands län",
+    "ort": "Köping",
+    "tatortKod": "1983TC102"
+  },
+  "kungsor/centralvallen-boulebanor": {
+    "kommun": "Kungsör",
+    "kommunKod": "1960",
+    "lan": "Västmanlands län",
+    "ort": "Kungsör",
+    "tatortKod": "1960TC101"
+  },
+  "kungsor/osm-1421589154": {
+    "kommun": "Kungsör",
+    "kommunKod": "1960",
+    "lan": "Västmanlands län",
+    "ort": "Kungsör",
+    "tatortKod": "1960TC101"
+  },
+  "kungsor/osm-710715043": {
+    "kommun": "Kungsör",
+    "kommunKod": "1960",
+    "lan": "Västmanlands län",
+    "ort": "Kungsör",
+    "tatortKod": "1960TC101"
+  },
+  "lekeberg/osm-641846143": {
+    "kommun": "Karlskoga",
+    "kommunKod": "1883",
+    "lan": "Örebro län",
+    "ort": "Karlskoga",
+    "tatortKod": "1883TC101"
+  },
+  "lekeberg/osm-698239456": {
+    "kommun": "Karlskoga",
+    "kommunKod": "1883",
+    "lan": "Örebro län",
+    "ort": "Karlskoga",
+    "tatortKod": "1883TC101"
+  },
+  "lekeberg/osm-721671137": {
+    "kommun": "Degerfors",
+    "kommunKod": "1862",
+    "lan": "Örebro län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "lekeberg/torget-boulebana": {
+    "kommun": "Lekeberg",
+    "kommunKod": "1814",
+    "lan": "Örebro län",
+    "ort": "Fjugesta",
+    "tatortKod": "1814TC101"
+  },
+  "lerum/agarden-taxnas-boulebanor": {
+    "kommun": "Lerum",
+    "kommunKod": "1441",
+    "lan": "Västra Götalands län",
+    "ort": "Lerum",
+    "tatortKod": "1441TC106"
+  },
+  "lerum/aludden-floda-boulebanor": {
+    "kommun": "Lerum",
+    "kommunKod": "1441",
+    "lan": "Västra Götalands län",
+    "ort": "Lerum",
+    "tatortKod": "1441TC106"
+  },
+  "lerum/osm-11618378856": {
+    "kommun": "Lerum",
+    "kommunKod": "1441",
+    "lan": "Västra Götalands län",
+    "ort": "Lerum",
+    "tatortKod": "1441TC106"
+  },
+  "lerum/osm-1215564548": {
+    "kommun": "Härryda",
+    "kommunKod": "1401",
+    "lan": "Västra Götalands län",
+    "ort": "Landvetter",
+    "tatortKod": "1401TB107"
+  },
+  "lerum/parasollen-grabo-boulebanor": {
+    "kommun": "Lerum",
+    "kommunKod": "1441",
+    "lan": "Västra Götalands län",
+    "ort": "Gråbo",
+    "tatortKod": "1441TB105"
+  },
+  "lerum/sjovik-stationen-boulebanor": {
+    "kommun": "Lerum",
+    "kommunKod": "1441",
+    "lan": "Västra Götalands län",
+    "ort": "Sjövik",
+    "tatortKod": "1441TB108"
+  },
+  "lerum/strandvagen-savean-boulebanor": {
+    "kommun": "Lerum",
+    "kommunKod": "1441",
+    "lan": "Västra Götalands län",
+    "ort": "Lerum",
+    "tatortKod": "1441TC106"
+  },
+  "lerum/vattenpalatset-torpstugan-boulebanor": {
+    "kommun": "Lerum",
+    "kommunKod": "1441",
+    "lan": "Västra Götalands län",
+    "ort": "Lerum",
+    "tatortKod": "1441TC106"
+  },
+  "linkoping/osm-1091932993": {
+    "kommun": "Linköping",
+    "kommunKod": "0580",
+    "lan": "Östergötlands län",
+    "ort": "Linköping",
+    "tatortKod": "0580TC111"
+  },
+  "linkoping/osm-1147323546": {
+    "kommun": "Linköping",
+    "kommunKod": "0580",
+    "lan": "Östergötlands län",
+    "ort": "Linköping",
+    "tatortKod": "0580TC111"
+  },
+  "linkoping/osm-128819818": {
+    "kommun": "Linköping",
+    "kommunKod": "0580",
+    "lan": "Östergötlands län",
+    "ort": "Linköping",
+    "tatortKod": "0580TC111"
+  },
+  "linkoping/osm-1370423022": {
+    "kommun": "Linköping",
+    "kommunKod": "0580",
+    "lan": "Östergötlands län",
+    "ort": "Linköping",
+    "tatortKod": "0580TC111"
+  },
+  "linkoping/osm-164105571": {
+    "kommun": "Linköping",
+    "kommunKod": "0580",
+    "lan": "Östergötlands län",
+    "ort": "Linghem",
+    "tatortKod": "0580TB110"
+  },
+  "linkoping/osm-165481180": {
+    "kommun": "Linköping",
+    "kommunKod": "0580",
+    "lan": "Östergötlands län",
+    "ort": "Malmslätt",
+    "tatortKod": "0580TB113"
+  },
+  "linkoping/osm-23498400": {
+    "kommun": "Linköping",
+    "kommunKod": "0580",
+    "lan": "Östergötlands län",
+    "ort": "Linköping",
+    "tatortKod": "0580TC111"
+  },
+  "linkoping/osm-403474008": {
+    "kommun": "Linköping",
+    "kommunKod": "0580",
+    "lan": "Östergötlands län",
+    "ort": "Linköping",
+    "tatortKod": "0580TC111"
+  },
+  "linkoping/osm-410926656": {
+    "kommun": "Linköping",
+    "kommunKod": "0580",
+    "lan": "Östergötlands län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "linkoping/osm-460409611": {
+    "kommun": "Linköping",
+    "kommunKod": "0580",
+    "lan": "Östergötlands län",
+    "ort": "Tallboda",
+    "tatortKod": "0580TB120"
+  },
+  "linkoping/osm-483313877": {
+    "kommun": "Linköping",
+    "kommunKod": "0580",
+    "lan": "Östergötlands län",
+    "ort": "Linköping",
+    "tatortKod": "0580TC111"
+  },
+  "linkoping/osm-493354768": {
+    "kommun": "Linköping",
+    "kommunKod": "0580",
+    "lan": "Östergötlands län",
+    "ort": "Linköping",
+    "tatortKod": "0580TC111"
+  },
+  "linkoping/osm-493354789": {
+    "kommun": "Linköping",
+    "kommunKod": "0580",
+    "lan": "Östergötlands län",
+    "ort": "Linköping",
+    "tatortKod": "0580TC111"
+  },
+  "linkoping/osm-538326056": {
+    "kommun": "Linköping",
+    "kommunKod": "0580",
+    "lan": "Östergötlands län",
+    "ort": "Linköping",
+    "tatortKod": "0580TC111"
+  },
+  "linkoping/osm-538378495": {
+    "kommun": "Linköping",
+    "kommunKod": "0580",
+    "lan": "Östergötlands län",
+    "ort": "Linköping",
+    "tatortKod": "0580TC111"
+  },
+  "linkoping/osm-538558072": {
+    "kommun": "Linköping",
+    "kommunKod": "0580",
+    "lan": "Östergötlands län",
+    "ort": "Linköping",
+    "tatortKod": "0580TC111"
+  },
+  "linkoping/osm-601087517": {
+    "kommun": "Linköping",
+    "kommunKod": "0580",
+    "lan": "Östergötlands län",
+    "ort": "Linghem",
+    "tatortKod": "0580TB110"
+  },
+  "linkoping/osm-68499675": {
+    "kommun": "Linköping",
+    "kommunKod": "0580",
+    "lan": "Östergötlands län",
+    "ort": "Linghem",
+    "tatortKod": "0580TB110"
+  },
+  "linkoping/osm-692611226": {
+    "kommun": "Linköping",
+    "kommunKod": "0580",
+    "lan": "Östergötlands län",
+    "ort": "Linköping",
+    "tatortKod": "0580TC111"
+  },
+  "linkoping/osm-705584938": {
+    "kommun": "Linköping",
+    "kommunKod": "0580",
+    "lan": "Östergötlands län",
+    "ort": "Malmslätt",
+    "tatortKod": "0580TB113"
+  },
+  "linkoping/osm-75120197": {
+    "kommun": "Linköping",
+    "kommunKod": "0580",
+    "lan": "Östergötlands län",
+    "ort": "Linköping",
+    "tatortKod": "0580TC111"
+  },
+  "linkoping/tradgardsforeningen-boulebana": {
+    "kommun": "Linköping",
+    "kommunKod": "0580",
+    "lan": "Östergötlands län",
+    "ort": "Linköping",
+    "tatortKod": "0580TC111"
+  },
+  "ljusdal/osm-1547832226": {
+    "kommun": "Ljusdal",
+    "kommunKod": "2161",
+    "lan": "Gävleborgs län",
+    "ort": "Ljusdal",
+    "tatortKod": "2161TC107"
+  },
+  "ljusdal/osm-889380268": {
+    "kommun": "Ljusdal",
+    "kommunKod": "2161",
+    "lan": "Gävleborgs län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "ljusdal/signeulparken-boulebana": {
+    "kommun": "Ljusdal",
+    "kommunKod": "2161",
+    "lan": "Gävleborgs län",
+    "ort": "Ljusdal",
+    "tatortKod": "2161TC107"
+  },
+  "lomma/osm-1051455581": {
+    "kommun": "Lund",
+    "kommunKod": "1281",
+    "lan": "Skåne län",
+    "ort": "Södra Sandby",
+    "tatortKod": "1281TB108"
+  },
+  "lomma/osm-1055668287": {
+    "kommun": "Lomma",
+    "kommunKod": "1262",
+    "lan": "Skåne län",
+    "ort": "Lomma",
+    "tatortKod": "1262TC103"
+  },
+  "lomma/osm-1161028924": {
+    "kommun": "Lund",
+    "kommunKod": "1281",
+    "lan": "Skåne län",
+    "ort": "Lund",
+    "tatortKod": "1281TC105"
+  },
+  "lomma/osm-1267115583": {
+    "kommun": "Lund",
+    "kommunKod": "1281",
+    "lan": "Skåne län",
+    "ort": "Lund",
+    "tatortKod": "1281TC105"
+  },
+  "lomma/osm-1300359266": {
+    "kommun": "Lund",
+    "kommunKod": "1281",
+    "lan": "Skåne län",
+    "ort": "Stångby",
+    "tatortKod": "1281TB107"
+  },
+  "lomma/osm-1313153634": {
+    "kommun": "Lund",
+    "kommunKod": "1281",
+    "lan": "Skåne län",
+    "ort": "Dalby",
+    "tatortKod": "1281TB101"
+  },
+  "lomma/osm-1353980438": {
+    "kommun": "Lund",
+    "kommunKod": "1281",
+    "lan": "Skåne län",
+    "ort": "Lund",
+    "tatortKod": "1281TC105"
+  },
+  "lomma/osm-152122894": {
+    "kommun": "Lund",
+    "kommunKod": "1281",
+    "lan": "Skåne län",
+    "ort": "Lund",
+    "tatortKod": "1281TC105"
+  },
+  "lomma/osm-243299674": {
+    "kommun": "Lomma",
+    "kommunKod": "1262",
+    "lan": "Skåne län",
+    "ort": "Bjärred",
+    "tatortKod": "1262TB101"
+  },
+  "lomma/osm-258452456": {
+    "kommun": "Staffanstorp",
+    "kommunKod": "1230",
+    "lan": "Skåne län",
+    "ort": "Staffanstorp",
+    "tatortKod": "1230TC105"
+  },
+  "lomma/osm-336993652": {
+    "kommun": "Staffanstorp",
+    "kommunKod": "1230",
+    "lan": "Skåne län",
+    "ort": "Staffanstorp",
+    "tatortKod": "1230TC105"
+  },
+  "lomma/osm-339999021": {
+    "kommun": "Lund",
+    "kommunKod": "1281",
+    "lan": "Skåne län",
+    "ort": "Lund",
+    "tatortKod": "1281TC105"
+  },
+  "lomma/osm-38382261": {
+    "kommun": "Lund",
+    "kommunKod": "1281",
+    "lan": "Skåne län",
+    "ort": "Lund",
+    "tatortKod": "1281TC105"
+  },
+  "lomma/osm-398073388": {
+    "kommun": "Lund",
+    "kommunKod": "1281",
+    "lan": "Skåne län",
+    "ort": "Lund",
+    "tatortKod": "1281TC105"
+  },
+  "lomma/osm-5248664984": {
+    "kommun": "Lomma",
+    "kommunKod": "1262",
+    "lan": "Skåne län",
+    "ort": "Lomma",
+    "tatortKod": "1262TC103"
+  },
+  "lomma/osm-575518257": {
+    "kommun": "Lund",
+    "kommunKod": "1281",
+    "lan": "Skåne län",
+    "ort": "Lund",
+    "tatortKod": "1281TC105"
+  },
+  "lomma/osm-5853019016": {
+    "kommun": "Staffanstorp",
+    "kommunKod": "1230",
+    "lan": "Skåne län",
+    "ort": "Hjärup",
+    "tatortKod": "1230TB103"
+  },
+  "lomma/osm-668242873": {
+    "kommun": "Staffanstorp",
+    "kommunKod": "1230",
+    "lan": "Skåne län",
+    "ort": "Hjärup",
+    "tatortKod": "1230TB103"
+  },
+  "lomma/osm-689867171": {
+    "kommun": "Staffanstorp",
+    "kommunKod": "1230",
+    "lan": "Skåne län",
+    "ort": "Hjärup",
+    "tatortKod": "1230TB103"
+  },
+  "lomma/osm-975564922": {
+    "kommun": "Kävlinge",
+    "kommunKod": "1261",
+    "lan": "Skåne län",
+    "ort": "Kävlinge",
+    "tatortKod": "1261TC107"
+  },
+  "lomma/sjograsgatan-strandpaviljongen-boulebana": {
+    "kommun": "Lomma",
+    "kommunKod": "1262",
+    "lan": "Skåne län",
+    "ort": "Lomma",
+    "tatortKod": "1262TC103"
+  },
+  "ludvika/avallen-nyhammar": {
+    "kommun": "Ludvika",
+    "kommunKod": "2085",
+    "lan": "Dalarnas län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "ludvika/blotberget-ip": {
+    "kommun": "Ludvika",
+    "kommunKod": "2085",
+    "lan": "Dalarnas län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "ludvika/grangesberg-gokart": {
+    "kommun": "Ludvika",
+    "kommunKod": "2085",
+    "lan": "Dalarnas län",
+    "ort": "Grängesberg",
+    "tatortKod": "2085TB107"
+  },
+  "ludvika/hitachi-energy-arena": {
+    "kommun": "Ludvika",
+    "kommunKod": "2085",
+    "lan": "Dalarnas län",
+    "ort": "Ludvika",
+    "tatortKod": "2085TC110"
+  },
+  "ludvika/saxdalen-ip": {
+    "kommun": "Ludvika",
+    "kommunKod": "2085",
+    "lan": "Dalarnas län",
+    "ort": "Saxdalen",
+    "tatortKod": "2085TB112"
+  },
+  "ludvika/stadsparken": {
+    "kommun": "Ludvika",
+    "kommunKod": "2085",
+    "lan": "Dalarnas län",
+    "ort": "Ludvika",
+    "tatortKod": "2085TC110"
+  },
+  "lulea/aktivitetsplats-bensbyn-boulebana": {
+    "kommun": "Luleå",
+    "kommunKod": "2580",
+    "lan": "Norrbottens län",
+    "ort": "Bensbyn",
+    "tatortKod": "2580TB104"
+  },
+  "lulea/morobadet-boulebana": {
+    "kommun": "Luleå",
+    "kommunKod": "2580",
+    "lan": "Norrbottens län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "lulea/osm-1285767981": {
+    "kommun": "Luleå",
+    "kommunKod": "2580",
+    "lan": "Norrbottens län",
+    "ort": "Luleå",
+    "tatortKod": "2580TC115"
+  },
+  "malmo/almtorget": {
+    "kommun": "Malmö",
+    "kommunKod": "1280",
+    "lan": "Skåne län",
+    "ort": "Malmö",
+    "tatortKod": "1280TC106"
+  },
+  "malmo/bergdala": {
+    "kommun": "Malmö",
+    "kommunKod": "1280",
+    "lan": "Skåne län",
+    "ort": "Malmö",
+    "tatortKod": "1280TC106"
+  },
+  "malmo/bouletoftahallen": {
+    "kommun": "Malmö",
+    "kommunKod": "1280",
+    "lan": "Skåne län",
+    "ort": "Malmö",
+    "tatortKod": "1280TC106"
+  },
+  "malmo/bunkeflostrand": {
+    "kommun": "Malmö",
+    "kommunKod": "1280",
+    "lan": "Skåne län",
+    "ort": "Bunkeflostrand",
+    "tatortKod": "1280TB101"
+  },
+  "malmo/cronhielmsparken": {
+    "kommun": "Malmö",
+    "kommunKod": "1280",
+    "lan": "Skåne län",
+    "ort": "Malmö",
+    "tatortKod": "1280TC106"
+  },
+  "malmo/folkets-park": {
+    "kommun": "Malmö",
+    "kommunKod": "1280",
+    "lan": "Skåne län",
+    "ort": "Malmö",
+    "tatortKod": "1280TC106"
+  },
+  "malmo/fosieborgsparken": {
+    "kommun": "Malmö",
+    "kommunKod": "1280",
+    "lan": "Skåne län",
+    "ort": "Malmö",
+    "tatortKod": "1280TC106"
+  },
+  "malmo/fosietorpsparken": {
+    "kommun": "Malmö",
+    "kommunKod": "1280",
+    "lan": "Skåne län",
+    "ort": "Malmö",
+    "tatortKod": "1280TC106"
+  },
+  "malmo/goingeplan": {
+    "kommun": "Malmö",
+    "kommunKod": "1280",
+    "lan": "Skåne län",
+    "ort": "Malmö",
+    "tatortKod": "1280TC106"
+  },
+  "malmo/grevens-park": {
+    "kommun": "Malmö",
+    "kommunKod": "1280",
+    "lan": "Skåne län",
+    "ort": "Bunkeflostrand",
+    "tatortKod": "1280TB101"
+  },
+  "malmo/gronalundsparken": {
+    "kommun": "Malmö",
+    "kommunKod": "1280",
+    "lan": "Skåne län",
+    "ort": "Malmö",
+    "tatortKod": "1280TC106"
+  },
+  "malmo/grondal": {
+    "kommun": "Malmö",
+    "kommunKod": "1280",
+    "lan": "Skåne län",
+    "ort": "Malmö",
+    "tatortKod": "1280TC106"
+  },
+  "malmo/hamnplan": {
+    "kommun": "Malmö",
+    "kommunKod": "1280",
+    "lan": "Skåne län",
+    "ort": "Malmö",
+    "tatortKod": "1280TC106"
+  },
+  "malmo/hamplingeplan": {
+    "kommun": "Malmö",
+    "kommunKod": "1280",
+    "lan": "Skåne län",
+    "ort": "Malmö",
+    "tatortKod": "1280TC106"
+  },
+  "malmo/hantverkarparken": {
+    "kommun": "Malmö",
+    "kommunKod": "1280",
+    "lan": "Skåne län",
+    "ort": "Malmö",
+    "tatortKod": "1280TC106"
+  },
+  "malmo/hermodsdalsparken": {
+    "kommun": "Malmö",
+    "kommunKod": "1280",
+    "lan": "Skåne län",
+    "ort": "Malmö",
+    "tatortKod": "1280TC106"
+  },
+  "malmo/hojaparken": {
+    "kommun": "Malmö",
+    "kommunKod": "1280",
+    "lan": "Skåne län",
+    "ort": "Malmö",
+    "tatortKod": "1280TC106"
+  },
+  "malmo/husiegard": {
+    "kommun": "Malmö",
+    "kommunKod": "1280",
+    "lan": "Skåne län",
+    "ort": "Malmö",
+    "tatortKod": "1280TC106"
+  },
+  "malmo/hyllie-kohagen": {
+    "kommun": "Malmö",
+    "kommunKod": "1280",
+    "lan": "Skåne län",
+    "ort": "Malmö",
+    "tatortKod": "1280TC106"
+  },
+  "malmo/kastanjegardsparken": {
+    "kommun": "Malmö",
+    "kommunKod": "1280",
+    "lan": "Skåne län",
+    "ort": "Malmö",
+    "tatortKod": "1280TC106"
+  },
+  "malmo/kirsebergstorget": {
+    "kommun": "Malmö",
+    "kommunKod": "1280",
+    "lan": "Skåne län",
+    "ort": "Malmö",
+    "tatortKod": "1280TC106"
+  },
+  "malmo/kryddgardsparken": {
+    "kommun": "Malmö",
+    "kommunKod": "1280",
+    "lan": "Skåne län",
+    "ort": "Malmö",
+    "tatortKod": "1280TC106"
+  },
+  "malmo/kullavangen": {
+    "kommun": "Malmö",
+    "kommunKod": "1280",
+    "lan": "Skåne län",
+    "ort": "Malmö",
+    "tatortKod": "1280TC106"
+  },
+  "malmo/linneplatsen": {
+    "kommun": "Malmö",
+    "kommunKod": "1280",
+    "lan": "Skåne län",
+    "ort": "Malmö",
+    "tatortKod": "1280TC106"
+  },
+  "malmo/lyckesholmsparken": {
+    "kommun": "Malmö",
+    "kommunKod": "1280",
+    "lan": "Skåne län",
+    "ort": "Malmö",
+    "tatortKod": "1280TC106"
+  },
+  "malmo/nydalaparken": {
+    "kommun": "Malmö",
+    "kommunKod": "1280",
+    "lan": "Skåne län",
+    "ort": "Malmö",
+    "tatortKod": "1280TC106"
+  },
+  "malmo/osm-1068805661": {
+    "kommun": "Malmö",
+    "kommunKod": "1280",
+    "lan": "Skåne län",
+    "ort": "Malmö",
+    "tatortKod": "1280TC106"
+  },
+  "malmo/osm-1079225137": {
+    "kommun": "Malmö",
+    "kommunKod": "1280",
+    "lan": "Skåne län",
+    "ort": "Malmö",
+    "tatortKod": "1280TC106"
+  },
+  "malmo/osm-1122690342": {
+    "kommun": "Malmö",
+    "kommunKod": "1280",
+    "lan": "Skåne län",
+    "ort": "Malmö",
+    "tatortKod": "1280TC106"
+  },
+  "malmo/osm-1173125290": {
+    "kommun": "Malmö",
+    "kommunKod": "1280",
+    "lan": "Skåne län",
+    "ort": "Malmö",
+    "tatortKod": "1280TC106"
+  },
+  "malmo/osm-1304805722": {
+    "kommun": "Malmö",
+    "kommunKod": "1280",
+    "lan": "Skåne län",
+    "ort": "Malmö",
+    "tatortKod": "1280TC106"
+  },
+  "malmo/osm-1312258794": {
+    "kommun": "Malmö",
+    "kommunKod": "1280",
+    "lan": "Skåne län",
+    "ort": "Malmö",
+    "tatortKod": "1280TC106"
+  },
+  "malmo/osm-1334531395": {
+    "kommun": "Malmö",
+    "kommunKod": "1280",
+    "lan": "Skåne län",
+    "ort": "Malmö",
+    "tatortKod": "1280TC106"
+  },
+  "malmo/osm-1346582565": {
+    "kommun": "Malmö",
+    "kommunKod": "1280",
+    "lan": "Skåne län",
+    "ort": "Malmö",
+    "tatortKod": "1280TC106"
+  },
+  "malmo/osm-1571782400": {
+    "kommun": "Malmö",
+    "kommunKod": "1280",
+    "lan": "Skåne län",
+    "ort": "Malmö",
+    "tatortKod": "1280TC106"
+  },
+  "malmo/osm-227365955": {
+    "kommun": "Svedala",
+    "kommunKod": "1263",
+    "lan": "Skåne län",
+    "ort": "Holmeja",
+    "tatortKod": "1263TB102"
+  },
+  "malmo/osm-378844140": {
+    "kommun": "Malmö",
+    "kommunKod": "1280",
+    "lan": "Skåne län",
+    "ort": "Malmö",
+    "tatortKod": "1280TC106"
+  },
+  "malmo/osm-590236179": {
+    "kommun": "Malmö",
+    "kommunKod": "1280",
+    "lan": "Skåne län",
+    "ort": "Malmö",
+    "tatortKod": "1280TC106"
+  },
+  "malmo/osm-839858287": {
+    "kommun": "Malmö",
+    "kommunKod": "1280",
+    "lan": "Skåne län",
+    "ort": "Malmö",
+    "tatortKod": "1280TC106"
+  },
+  "malmo/osm-852384517": {
+    "kommun": "Malmö",
+    "kommunKod": "1280",
+    "lan": "Skåne län",
+    "ort": "Malmö",
+    "tatortKod": "1280TC106"
+  },
+  "malmo/osm-913138591": {
+    "kommun": "Malmö",
+    "kommunKod": "1280",
+    "lan": "Skåne län",
+    "ort": "Malmö",
+    "tatortKod": "1280TC106"
+  },
+  "malmo/osm-938843312": {
+    "kommun": "Malmö",
+    "kommunKod": "1280",
+    "lan": "Skåne län",
+    "ort": "Malmö",
+    "tatortKod": "1280TC106"
+  },
+  "malmo/persborgsparken": {
+    "kommun": "Malmö",
+    "kommunKod": "1280",
+    "lan": "Skåne län",
+    "ort": "Malmö",
+    "tatortKod": "1280TC106"
+  },
+  "malmo/pildammsparken": {
+    "kommun": "Malmö",
+    "kommunKod": "1280",
+    "lan": "Skåne län",
+    "ort": "Malmö",
+    "tatortKod": "1280TC106"
+  },
+  "malmo/remontagen": {
+    "kommun": "Malmö",
+    "kommunKod": "1280",
+    "lan": "Skåne län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "malmo/segevang": {
+    "kommun": "Malmö",
+    "kommunKod": "1280",
+    "lan": "Skåne län",
+    "ort": "Malmö",
+    "tatortKod": "1280TC106"
+  },
+  "malmo/sofieholmsparken": {
+    "kommun": "Malmö",
+    "kommunKod": "1280",
+    "lan": "Skåne län",
+    "ort": "Malmö",
+    "tatortKod": "1280TC106"
+  },
+  "malmo/trollangen": {
+    "kommun": "Malmö",
+    "kommunKod": "1280",
+    "lan": "Skåne län",
+    "ort": "Malmö",
+    "tatortKod": "1280TC106"
+  },
+  "malmo/vastra-stadion-parken": {
+    "kommun": "Malmö",
+    "kommunKod": "1280",
+    "lan": "Skåne län",
+    "ort": "Malmö",
+    "tatortKod": "1280TC106"
+  },
+  "malmo/velanderparken": {
+    "kommun": "Malmö",
+    "kommunKod": "1280",
+    "lan": "Skåne län",
+    "ort": "Malmö",
+    "tatortKod": "1280TC106"
+  },
+  "malmo/videdalsparken": {
+    "kommun": "Malmö",
+    "kommunKod": "1280",
+    "lan": "Skåne län",
+    "ort": "Malmö",
+    "tatortKod": "1280TC106"
+  },
+  "mjolby/klammestorp-boulebanor": {
+    "kommun": "Mjölby",
+    "kommunKod": "0586",
+    "lan": "Östergötlands län",
+    "ort": "Mantorp",
+    "tatortKod": "0586TB102"
+  },
+  "mjolby/osm-1422869398": {
+    "kommun": "Mjölby",
+    "kommunKod": "0586",
+    "lan": "Östergötlands län",
+    "ort": "Hogstad",
+    "tatortKod": "0586TB101"
+  },
+  "mjolby/osm-759180159": {
+    "kommun": "Mjölby",
+    "kommunKod": "0586",
+    "lan": "Östergötlands län",
+    "ort": "Mjölby",
+    "tatortKod": "0586TC103"
+  },
+  "mjolby/prastgardsliden-boulebana": {
+    "kommun": "Mjölby",
+    "kommunKod": "0586",
+    "lan": "Östergötlands län",
+    "ort": "Mjölby",
+    "tatortKod": "0586TC103"
+  },
+  "mjolby/vaderstad-boulebanor": {
+    "kommun": "Mjölby",
+    "kommunKod": "0586",
+    "lan": "Östergötlands län",
+    "ort": "Väderstad",
+    "tatortKod": "0586TB107"
+  },
+  "molndal/bifrostparkens-naridrottsplats-boulebana": {
+    "kommun": "Mölndal",
+    "kommunKod": "1481",
+    "lan": "Västra Götalands län",
+    "ort": "",
+    "tatortKod": "1480TC108"
+  },
+  "molndal/osm-1193582355": {
+    "kommun": "Mölndal",
+    "kommunKod": "1481",
+    "lan": "Västra Götalands län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "molndal/osm-1303883740": {
+    "kommun": "Kungsbacka",
+    "kommunKod": "1384",
+    "lan": "Hallands län",
+    "ort": "",
+    "tatortKod": "1480TC108"
+  },
+  "molndal/osm-1309213838": {
+    "kommun": "Göteborg",
+    "kommunKod": "1480",
+    "lan": "Västra Götalands län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "molndal/osm-1348377315": {
+    "kommun": "Göteborg",
+    "kommunKod": "1480",
+    "lan": "Västra Götalands län",
+    "ort": "",
+    "tatortKod": "1480TB121"
+  },
+  "molndal/osm-1376702467": {
+    "kommun": "Göteborg",
+    "kommunKod": "1480",
+    "lan": "Västra Götalands län",
+    "ort": "Göteborg",
+    "tatortKod": "1480TC108"
+  },
+  "molndal/osm-1391888341": {
+    "kommun": "Mölndal",
+    "kommunKod": "1481",
+    "lan": "Västra Götalands län",
+    "ort": "",
+    "tatortKod": "1480TC108"
+  },
+  "molndal/osm-140932613": {
+    "kommun": "Göteborg",
+    "kommunKod": "1480",
+    "lan": "Västra Götalands län",
+    "ort": "Göteborg",
+    "tatortKod": "1480TC108"
+  },
+  "molndal/osm-1414081234": {
+    "kommun": "Mölndal",
+    "kommunKod": "1481",
+    "lan": "Västra Götalands län",
+    "ort": "",
+    "tatortKod": "1480TC108"
+  },
+  "molndal/osm-141848933": {
+    "kommun": "Göteborg",
+    "kommunKod": "1480",
+    "lan": "Västra Götalands län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "molndal/osm-142294711": {
+    "kommun": "Göteborg",
+    "kommunKod": "1480",
+    "lan": "Västra Götalands län",
+    "ort": "Göteborg",
+    "tatortKod": "1480TC108"
+  },
+  "molndal/osm-1465725403": {
+    "kommun": "Kungsbacka",
+    "kommunKod": "1384",
+    "lan": "Hallands län",
+    "ort": "",
+    "tatortKod": "1480TC108"
+  },
+  "molndal/osm-153334852": {
+    "kommun": "Mölndal",
+    "kommunKod": "1481",
+    "lan": "Västra Götalands län",
+    "ort": "",
+    "tatortKod": "1480TC108"
+  },
+  "molndal/osm-1536973112": {
+    "kommun": "Mölndal",
+    "kommunKod": "1481",
+    "lan": "Västra Götalands län",
+    "ort": "",
+    "tatortKod": "1480TC108"
+  },
+  "molndal/osm-33096446": {
+    "kommun": "Göteborg",
+    "kommunKod": "1480",
+    "lan": "Västra Götalands län",
+    "ort": "Göteborg",
+    "tatortKod": "1480TC108"
+  },
+  "molndal/osm-58794145": {
+    "kommun": "Göteborg",
+    "kommunKod": "1480",
+    "lan": "Västra Götalands län",
+    "ort": "Göteborg",
+    "tatortKod": "1480TC108"
+  },
+  "molndal/osm-617764326": {
+    "kommun": "Kungsbacka",
+    "kommunKod": "1384",
+    "lan": "Hallands län",
+    "ort": "",
+    "tatortKod": "1480TC108"
+  },
+  "molndal/osm-645437653": {
+    "kommun": "Göteborg",
+    "kommunKod": "1480",
+    "lan": "Västra Götalands län",
+    "ort": "Göteborg",
+    "tatortKod": "1480TC108"
+  },
+  "molndal/osm-802989489": {
+    "kommun": "Mölndal",
+    "kommunKod": "1481",
+    "lan": "Västra Götalands län",
+    "ort": "",
+    "tatortKod": "1480TC108"
+  },
+  "molndal/osm-962281253": {
+    "kommun": "Kungsbacka",
+    "kommunKod": "1384",
+    "lan": "Hallands län",
+    "ort": "",
+    "tatortKod": "1480TC108"
+  },
+  "molndal/osm-967561037": {
+    "kommun": "Göteborg",
+    "kommunKod": "1480",
+    "lan": "Västra Götalands län",
+    "ort": "Göteborg",
+    "tatortKod": "1480TC108"
+  },
+  "molndal/vammedals-naridrottsplats-boulebana": {
+    "kommun": "Mölndal",
+    "kommunKod": "1481",
+    "lan": "Västra Götalands län",
+    "ort": "",
+    "tatortKod": "1480TC108"
+  },
+  "motala/borensberg-boulebanor": {
+    "kommun": "Motala",
+    "kommunKod": "0583",
+    "lan": "Östergötlands län",
+    "ort": "Borensberg",
+    "tatortKod": "0583TB101"
+  },
+  "motala/klockrike-boulebanor": {
+    "kommun": "Motala",
+    "kommunKod": "0583",
+    "lan": "Östergötlands län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "motala/osm-161600161": {
+    "kommun": "Motala",
+    "kommunKod": "0583",
+    "lan": "Östergötlands län",
+    "ort": "Motala",
+    "tatortKod": "0583TC106"
+  },
+  "motala/osm-169862846": {
+    "kommun": "Motala",
+    "kommunKod": "0583",
+    "lan": "Östergötlands län",
+    "ort": "Motala",
+    "tatortKod": "0583TC106"
+  },
+  "motala/osm-184004515": {
+    "kommun": "Motala",
+    "kommunKod": "0583",
+    "lan": "Östergötlands län",
+    "ort": "Motala",
+    "tatortKod": "0583TC106"
+  },
+  "motala/osm-370396065": {
+    "kommun": "Motala",
+    "kommunKod": "0583",
+    "lan": "Östergötlands län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "motala/rassnas-boulebanor": {
+    "kommun": "Motala",
+    "kommunKod": "0583",
+    "lan": "Östergötlands län",
+    "ort": "Motala",
+    "tatortKod": "0583TC106"
+  },
+  "munkfors/forenings-och-konferenscenter-boulebana": {
+    "kommun": "Munkfors",
+    "kommunKod": "1762",
+    "lan": "Värmlands län",
+    "ort": "Munkfors",
+    "tatortKod": "1762TC101"
+  },
+  "nacka/osm-1033588090": {
+    "kommun": "Nacka",
+    "kommunKod": "0182",
+    "lan": "Stockholms län",
+    "ort": "",
+    "tatortKod": "0180TC101"
+  },
+  "nacka/osm-1068558964": {
+    "kommun": "Nacka",
+    "kommunKod": "0182",
+    "lan": "Stockholms län",
+    "ort": "",
+    "tatortKod": "0180TC101"
+  },
+  "nacka/osm-11047951313": {
+    "kommun": "Lidingö",
+    "kommunKod": "0186",
+    "lan": "Stockholms län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "nacka/osm-1128008264": {
+    "kommun": "Stockholm",
+    "kommunKod": "0180",
+    "lan": "Stockholms län",
+    "ort": "Stockholm",
+    "tatortKod": "0180TC101"
+  },
+  "nacka/osm-11738967867": {
+    "kommun": "Stockholm",
+    "kommunKod": "0180",
+    "lan": "Stockholms län",
+    "ort": "Stockholm",
+    "tatortKod": "0180TC101"
+  },
+  "nacka/osm-1174869140": {
+    "kommun": "Lidingö",
+    "kommunKod": "0186",
+    "lan": "Stockholms län",
+    "ort": "Lidingö",
+    "tatortKod": "0186TC102"
+  },
+  "nacka/osm-11758664318": {
+    "kommun": "Stockholm",
+    "kommunKod": "0180",
+    "lan": "Stockholms län",
+    "ort": "Stockholm",
+    "tatortKod": "0180TC101"
+  },
+  "nacka/osm-11844747097": {
+    "kommun": "Nacka",
+    "kommunKod": "0182",
+    "lan": "Stockholms län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "nacka/osm-11914257077": {
+    "kommun": "Nacka",
+    "kommunKod": "0182",
+    "lan": "Stockholms län",
+    "ort": "",
+    "tatortKod": "0180TC101"
+  },
+  "nacka/osm-12063246406": {
+    "kommun": "Nacka",
+    "kommunKod": "0182",
+    "lan": "Stockholms län",
+    "ort": "",
+    "tatortKod": "0180TC101"
+  },
+  "nacka/osm-12533936014": {
+    "kommun": "Nacka",
+    "kommunKod": "0182",
+    "lan": "Stockholms län",
+    "ort": "",
+    "tatortKod": "0180TC101"
+  },
+  "nacka/osm-1282002670": {
+    "kommun": "Vaxholm",
+    "kommunKod": "0187",
+    "lan": "Stockholms län",
+    "ort": "Vaxholm",
+    "tatortKod": "0187TC104"
+  },
+  "nacka/osm-1285837610": {
+    "kommun": "Lidingö",
+    "kommunKod": "0186",
+    "lan": "Stockholms län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "nacka/osm-1338336426": {
+    "kommun": "Nacka",
+    "kommunKod": "0182",
+    "lan": "Stockholms län",
+    "ort": "Hästhagen",
+    "tatortKod": "0182TB103"
+  },
+  "nacka/osm-1339226125": {
+    "kommun": "Stockholm",
+    "kommunKod": "0180",
+    "lan": "Stockholms län",
+    "ort": "Stockholm",
+    "tatortKod": "0180TC101"
+  },
+  "nacka/osm-1360452916": {
+    "kommun": "Stockholm",
+    "kommunKod": "0180",
+    "lan": "Stockholms län",
+    "ort": "Stockholm",
+    "tatortKod": "0180TC101"
+  },
+  "nacka/osm-1381693954": {
+    "kommun": "Värmdö",
+    "kommunKod": "0120",
+    "lan": "Stockholms län",
+    "ort": "",
+    "tatortKod": "0120TB123"
+  },
+  "nacka/osm-1491132417": {
+    "kommun": "Lidingö",
+    "kommunKod": "0186",
+    "lan": "Stockholms län",
+    "ort": "Lidingö",
+    "tatortKod": "0186TC102"
+  },
+  "nacka/osm-170194727": {
+    "kommun": "Nacka",
+    "kommunKod": "0182",
+    "lan": "Stockholms län",
+    "ort": "",
+    "tatortKod": "0180TC101"
+  },
+  "nacka/osm-27482072": {
+    "kommun": "Lidingö",
+    "kommunKod": "0186",
+    "lan": "Stockholms län",
+    "ort": "Lidingö",
+    "tatortKod": "0186TC102"
+  },
+  "nacka/osm-309122910": {
+    "kommun": "Nacka",
+    "kommunKod": "0182",
+    "lan": "Stockholms län",
+    "ort": "",
+    "tatortKod": "0180TC101"
+  },
+  "nacka/osm-448801568": {
+    "kommun": "Nacka",
+    "kommunKod": "0182",
+    "lan": "Stockholms län",
+    "ort": "",
+    "tatortKod": "0180TC101"
+  },
+  "nacka/osm-562718636": {
+    "kommun": "Stockholm",
+    "kommunKod": "0180",
+    "lan": "Stockholms län",
+    "ort": "Stockholm",
+    "tatortKod": "0180TC101"
+  },
+  "nacka/osm-584793614": {
+    "kommun": "Stockholm",
+    "kommunKod": "0180",
+    "lan": "Stockholms län",
+    "ort": "Stockholm",
+    "tatortKod": "0180TC101"
+  },
+  "nacka/osm-624075229": {
+    "kommun": "Nacka",
+    "kommunKod": "0182",
+    "lan": "Stockholms län",
+    "ort": "",
+    "tatortKod": "0180TC101"
+  },
+  "nacka/osm-723848411": {
+    "kommun": "Nacka",
+    "kommunKod": "0182",
+    "lan": "Stockholms län",
+    "ort": "",
+    "tatortKod": "0180TC101"
+  },
+  "nacka/osm-727285890": {
+    "kommun": "Nacka",
+    "kommunKod": "0182",
+    "lan": "Stockholms län",
+    "ort": "",
+    "tatortKod": "0180TC101"
+  },
+  "nacka/osm-733881410": {
+    "kommun": "Nacka",
+    "kommunKod": "0182",
+    "lan": "Stockholms län",
+    "ort": "",
+    "tatortKod": "0180TC101"
+  },
+  "nacka/osm-733887597": {
+    "kommun": "Nacka",
+    "kommunKod": "0182",
+    "lan": "Stockholms län",
+    "ort": "",
+    "tatortKod": "0180TC101"
+  },
+  "nacka/osm-739838936": {
+    "kommun": "Nacka",
+    "kommunKod": "0182",
+    "lan": "Stockholms län",
+    "ort": "",
+    "tatortKod": "0180TC101"
+  },
+  "nacka/osm-741039991": {
+    "kommun": "Nacka",
+    "kommunKod": "0182",
+    "lan": "Stockholms län",
+    "ort": "",
+    "tatortKod": "0180TC101"
+  },
+  "nacka/osm-7633130575": {
+    "kommun": "Stockholm",
+    "kommunKod": "0180",
+    "lan": "Stockholms län",
+    "ort": "Stockholm",
+    "tatortKod": "0180TC101"
+  },
+  "nacka/osm-7706938080": {
+    "kommun": "Stockholm",
+    "kommunKod": "0180",
+    "lan": "Stockholms län",
+    "ort": "Stockholm",
+    "tatortKod": "0180TC101"
+  },
+  "nacka/osm-772244620": {
+    "kommun": "Nacka",
+    "kommunKod": "0182",
+    "lan": "Stockholms län",
+    "ort": "",
+    "tatortKod": "0180TC101"
+  },
+  "nacka/osm-783764272": {
+    "kommun": "Nacka",
+    "kommunKod": "0182",
+    "lan": "Stockholms län",
+    "ort": "",
+    "tatortKod": "0180TC101"
+  },
+  "nacka/osm-792224279": {
+    "kommun": "Nacka",
+    "kommunKod": "0182",
+    "lan": "Stockholms län",
+    "ort": "",
+    "tatortKod": "0180TC101"
+  },
+  "nacka/osm-818166400": {
+    "kommun": "Stockholm",
+    "kommunKod": "0180",
+    "lan": "Stockholms län",
+    "ort": "Stockholm",
+    "tatortKod": "0180TC101"
+  },
+  "nacka/osm-819984578": {
+    "kommun": "Stockholm",
+    "kommunKod": "0180",
+    "lan": "Stockholms län",
+    "ort": "Stockholm",
+    "tatortKod": "0180TC101"
+  },
+  "nacka/osm-944848200": {
+    "kommun": "Stockholm",
+    "kommunKod": "0180",
+    "lan": "Stockholms län",
+    "ort": "Stockholm",
+    "tatortKod": "0180TC101"
+  },
+  "nacka/osm-962663571": {
+    "kommun": "Nacka",
+    "kommunKod": "0182",
+    "lan": "Stockholms län",
+    "ort": "",
+    "tatortKod": "0180TC101"
+  },
+  "nacka/osm-997705921": {
+    "kommun": "Stockholm",
+    "kommunKod": "0180",
+    "lan": "Stockholms län",
+    "ort": "Stockholm",
+    "tatortKod": "0180TC101"
+  },
+  "nacka/spontanidrott-boo-boulebana": {
+    "kommun": "Nacka",
+    "kommunKod": "0182",
+    "lan": "Stockholms län",
+    "ort": "",
+    "tatortKod": "0180TC101"
+  },
+  "nacka/spontanidrott-fisksatra-saltsjobaden-boulebana": {
+    "kommun": "Nacka",
+    "kommunKod": "0182",
+    "lan": "Stockholms län",
+    "ort": "Fisksätra",
+    "tatortKod": "0182TB102"
+  },
+  "nacka/spontanidrott-sicklaon-boulebana": {
+    "kommun": "Nacka",
+    "kommunKod": "0182",
+    "lan": "Stockholms län",
+    "ort": "",
+    "tatortKod": "0180TC101"
+  },
+  "nora/strandpromenaden-boulebana": {
+    "kommun": "Nora",
+    "kommunKod": "1884",
+    "lan": "Örebro län",
+    "ort": "Nora",
+    "tatortKod": "1884TC102"
+  },
+  "norrkoping/folkparken-boulebanor": {
+    "kommun": "Norrköping",
+    "kommunKod": "0581",
+    "lan": "Östergötlands län",
+    "ort": "Norrköping",
+    "tatortKod": "0581TC116"
+  },
+  "norrkoping/osm-1000806496": {
+    "kommun": "Norrköping",
+    "kommunKod": "0581",
+    "lan": "Östergötlands län",
+    "ort": "Norrköping",
+    "tatortKod": "0581TC116"
+  },
+  "norrkoping/osm-1134532747": {
+    "kommun": "Norrköping",
+    "kommunKod": "0581",
+    "lan": "Östergötlands län",
+    "ort": "Norrköping",
+    "tatortKod": "0581TC116"
+  },
+  "norrkoping/osm-11898842249": {
+    "kommun": "Norrköping",
+    "kommunKod": "0581",
+    "lan": "Östergötlands län",
+    "ort": "Simonstorp",
+    "tatortKod": "0581TB118"
+  },
+  "norrkoping/osm-1420192441": {
+    "kommun": "Norrköping",
+    "kommunKod": "0581",
+    "lan": "Östergötlands län",
+    "ort": "Norrköping",
+    "tatortKod": "0581TC116"
+  },
+  "norrkoping/osm-1510551963": {
+    "kommun": "Nyköping",
+    "kommunKod": "0480",
+    "lan": "Södermanlands län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "norrkoping/osm-180962353": {
+    "kommun": "Norrköping",
+    "kommunKod": "0581",
+    "lan": "Östergötlands län",
+    "ort": "Krokek",
+    "tatortKod": "0581TB110"
+  },
+  "norrkoping/osm-497678694": {
+    "kommun": "Söderköping",
+    "kommunKod": "0582",
+    "lan": "Östergötlands län",
+    "ort": "Söderköping",
+    "tatortKod": "0582TC104"
+  },
+  "norrtalje/osm-1053624259": {
+    "kommun": "Norrtälje",
+    "kommunKod": "0188",
+    "lan": "Stockholms län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "norrtalje/osm-1053881098": {
+    "kommun": "Norrtälje",
+    "kommunKod": "0188",
+    "lan": "Stockholms län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "norrtalje/osm-1178586010": {
+    "kommun": "Norrtälje",
+    "kommunKod": "0188",
+    "lan": "Stockholms län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "norrtalje/osm-12070437052": {
+    "kommun": "Norrtälje",
+    "kommunKod": "0188",
+    "lan": "Stockholms län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "norrtalje/osm-163733827": {
+    "kommun": "Norrtälje",
+    "kommunKod": "0188",
+    "lan": "Stockholms län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "norrtalje/osm-223173798": {
+    "kommun": "Norrtälje",
+    "kommunKod": "0188",
+    "lan": "Stockholms län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "norrtalje/osm-229419743": {
+    "kommun": "Norrtälje",
+    "kommunKod": "0188",
+    "lan": "Stockholms län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "norrtalje/osm-235147879": {
+    "kommun": "Norrtälje",
+    "kommunKod": "0188",
+    "lan": "Stockholms län",
+    "ort": "Sättra",
+    "tatortKod": "0188TB119"
+  },
+  "norrtalje/osm-273912931": {
+    "kommun": "Norrtälje",
+    "kommunKod": "0188",
+    "lan": "Stockholms län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "norrtalje/osm-297325071": {
+    "kommun": "Norrtälje",
+    "kommunKod": "0188",
+    "lan": "Stockholms län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "norrtalje/osm-303221803": {
+    "kommun": "Norrtälje",
+    "kommunKod": "0188",
+    "lan": "Stockholms län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "norrtalje/osm-418301081": {
+    "kommun": "Norrtälje",
+    "kommunKod": "0188",
+    "lan": "Stockholms län",
+    "ort": "Norrtälje",
+    "tatortKod": "0188TC109"
+  },
+  "norrtalje/osm-617121249": {
+    "kommun": "Norrtälje",
+    "kommunKod": "0188",
+    "lan": "Stockholms län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "norrtalje/osm-618764612": {
+    "kommun": "Norrtälje",
+    "kommunKod": "0188",
+    "lan": "Stockholms län",
+    "ort": "Norrtälje",
+    "tatortKod": "0188TC109"
+  },
+  "norrtalje/osm-630248023": {
+    "kommun": "Norrtälje",
+    "kommunKod": "0188",
+    "lan": "Stockholms län",
+    "ort": "",
+    "tatortKod": "0188TB108"
+  },
+  "norrtalje/spontanidrottsplats-grind-boulebanor": {
+    "kommun": "Norrtälje",
+    "kommunKod": "0188",
+    "lan": "Stockholms län",
+    "ort": "Norrtälje",
+    "tatortKod": "0188TC109"
+  },
+  "norrtalje/vigelsjo-boulebanor": {
+    "kommun": "Norrtälje",
+    "kommunKod": "0188",
+    "lan": "Stockholms län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "orebro/karlaparken": {
+    "kommun": "Örebro",
+    "kommunKod": "1880",
+    "lan": "Örebro län",
+    "ort": "Örebro",
+    "tatortKod": "1880TC117"
+  },
+  "orebro/oskarsparken": {
+    "kommun": "Örebro",
+    "kommunKod": "1880",
+    "lan": "Örebro län",
+    "ort": "Örebro",
+    "tatortKod": "1880TC117"
+  },
+  "orebro/osm-1108544729": {
+    "kommun": "Örebro",
+    "kommunKod": "1880",
+    "lan": "Örebro län",
+    "ort": "Ölmbrotorp",
+    "tatortKod": "1880TB116"
+  },
+  "orebro/osm-175796101": {
+    "kommun": "Örebro",
+    "kommunKod": "1880",
+    "lan": "Örebro län",
+    "ort": "Örebro",
+    "tatortKod": "1880TC117"
+  },
+  "orebro/osm-191231372": {
+    "kommun": "Örebro",
+    "kommunKod": "1880",
+    "lan": "Örebro län",
+    "ort": "Örebro",
+    "tatortKod": "1880TC117"
+  },
+  "orebro/osm-364426859": {
+    "kommun": "Örebro",
+    "kommunKod": "1880",
+    "lan": "Örebro län",
+    "ort": "Hovsta",
+    "tatortKod": "1880TB108"
+  },
+  "orebro/osm-406460337": {
+    "kommun": "Örebro",
+    "kommunKod": "1880",
+    "lan": "Örebro län",
+    "ort": "Askersby",
+    "tatortKod": "1880TB101"
+  },
+  "orebro/osm-621476168": {
+    "kommun": "Örebro",
+    "kommunKod": "1880",
+    "lan": "Örebro län",
+    "ort": "Örebro",
+    "tatortKod": "1880TC117"
+  },
+  "orebro/osm-699349527": {
+    "kommun": "Örebro",
+    "kommunKod": "1880",
+    "lan": "Örebro län",
+    "ort": "Stora Mellösa",
+    "tatortKod": "1880TB115"
+  },
+  "orebro/osm-843480570": {
+    "kommun": "Örebro",
+    "kommunKod": "1880",
+    "lan": "Örebro län",
+    "ort": "Örebro",
+    "tatortKod": "1880TC117"
+  },
+  "orebro/parken-hagen": {
+    "kommun": "Örebro",
+    "kommunKod": "1880",
+    "lan": "Örebro län",
+    "ort": "Örebro",
+    "tatortKod": "1880TC117"
+  },
+  "orebro/sveaparken": {
+    "kommun": "Örebro",
+    "kommunKod": "1880",
+    "lan": "Örebro län",
+    "ort": "Örebro",
+    "tatortKod": "1880TC117"
+  },
+  "orebro/vallakraparken": {
+    "kommun": "Örebro",
+    "kommunKod": "1880",
+    "lan": "Örebro län",
+    "ort": "Örebro",
+    "tatortKod": "1880TC117"
+  },
+  "osm-ovriga/osm-1003226048": {
+    "kommun": "Skövde",
+    "kommunKod": "1496",
+    "lan": "Västra Götalands län",
+    "ort": "Skövde",
+    "tatortKod": "1496TC104"
+  },
+  "osm-ovriga/osm-1008122425": {
+    "kommun": "Kinda",
+    "kommunKod": "0513",
+    "lan": "Östergötlands län",
+    "ort": "Rimforsa",
+    "tatortKod": "0513TB103"
+  },
+  "osm-ovriga/osm-1008632815": {
+    "kommun": "Karlsborg",
+    "kommunKod": "1446",
+    "lan": "Västra Götalands län",
+    "ort": "Karlsborg",
+    "tatortKod": "1446TC102"
+  },
+  "osm-ovriga/osm-1019721586": {
+    "kommun": "Katrineholm",
+    "kommunKod": "0483",
+    "lan": "Södermanlands län",
+    "ort": "Björkvik",
+    "tatortKod": "0483TB102"
+  },
+  "osm-ovriga/osm-1030966638": {
+    "kommun": "Gotland",
+    "kommunKod": "0980",
+    "lan": "Gotlands län",
+    "ort": "Hemse",
+    "tatortKod": "0980TB105"
+  },
+  "osm-ovriga/osm-1050591123": {
+    "kommun": "Sölvesborg",
+    "kommunKod": "1083",
+    "lan": "Blekinge län",
+    "ort": "Sölvesborg",
+    "tatortKod": "1083TC109"
+  },
+  "osm-ovriga/osm-1053073834": {
+    "kommun": "Västervik",
+    "kommunKod": "0883",
+    "lan": "Kalmar län",
+    "ort": "Västervik",
+    "tatortKod": "0883TC112"
+  },
+  "osm-ovriga/osm-1056645143": {
+    "kommun": "Norrtälje",
+    "kommunKod": "0188",
+    "lan": "Stockholms län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "osm-ovriga/osm-105882749": {
+    "kommun": "Östersund",
+    "kommunKod": "2380",
+    "lan": "Jämtlands län",
+    "ort": "Östersund",
+    "tatortKod": "2380TC114"
+  },
+  "osm-ovriga/osm-1067960130": {
+    "kommun": "Skövde",
+    "kommunKod": "1496",
+    "lan": "Västra Götalands län",
+    "ort": "Skövde",
+    "tatortKod": "1496TC104"
+  },
+  "osm-ovriga/osm-1087674584": {
+    "kommun": "Ragunda",
+    "kommunKod": "2303",
+    "lan": "Jämtlands län",
+    "ort": "Västra Bispgården",
+    "tatortKod": "2303TB102"
+  },
+  "osm-ovriga/osm-1108256575": {
+    "kommun": "Härnösand",
+    "kommunKod": "2280",
+    "lan": "Västernorrlands län",
+    "ort": "Härnösand",
+    "tatortKod": "2280TC101"
+  },
+  "osm-ovriga/osm-1117236047": {
+    "kommun": "Vaggeryd",
+    "kommunKod": "0665",
+    "lan": "Jönköpings län",
+    "ort": "Vaggeryd",
+    "tatortKod": "0665TC105"
+  },
+  "osm-ovriga/osm-1119415608": {
+    "kommun": "Karlstad",
+    "kommunKod": "1780",
+    "lan": "Värmlands län",
+    "ort": "Skattkärr",
+    "tatortKod": "1780TB110"
+  },
+  "osm-ovriga/osm-1125630678": {
+    "kommun": "Härnösand",
+    "kommunKod": "2280",
+    "lan": "Västernorrlands län",
+    "ort": "Härnösand",
+    "tatortKod": "2280TC101"
+  },
+  "osm-ovriga/osm-1137674932": {
+    "kommun": "Hudiksvall",
+    "kommunKod": "2184",
+    "lan": "Gävleborgs län",
+    "ort": "Delsbo",
+    "tatortKod": "2184TB101"
+  },
+  "osm-ovriga/osm-1138092757": {
+    "kommun": "Hudiksvall",
+    "kommunKod": "2184",
+    "lan": "Gävleborgs län",
+    "ort": "Hudiksvall",
+    "tatortKod": "2184TC105"
+  },
+  "osm-ovriga/osm-1167081374": {
+    "kommun": "Karlstad",
+    "kommunKod": "1780",
+    "lan": "Värmlands län",
+    "ort": "Vålberg",
+    "tatortKod": "1780TB113"
+  },
+  "osm-ovriga/osm-11704046706": {
+    "kommun": "Härjedalen",
+    "kommunKod": "2361",
+    "lan": "Jämtlands län",
+    "ort": "Hede",
+    "tatortKod": "2361TB102"
+  },
+  "osm-ovriga/osm-1176472298": {
+    "kommun": "Årjäng",
+    "kommunKod": "1765",
+    "lan": "Värmlands län",
+    "ort": "Årjäng",
+    "tatortKod": "1765TC103"
+  },
+  "osm-ovriga/osm-118162464": {
+    "kommun": "Norrtälje",
+    "kommunKod": "0188",
+    "lan": "Stockholms län",
+    "ort": "Grisslehamn",
+    "tatortKod": "0188TB105"
+  },
+  "osm-ovriga/osm-1189340308": {
+    "kommun": "Olofström",
+    "kommunKod": "1060",
+    "lan": "Blekinge län",
+    "ort": "Olofström",
+    "tatortKod": "1060TC104"
+  },
+  "osm-ovriga/osm-1191128662": {
+    "kommun": "Leksand",
+    "kommunKod": "2029",
+    "lan": "Dalarnas län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "osm-ovriga/osm-1191372494": {
+    "kommun": "Forshaga",
+    "kommunKod": "1763",
+    "lan": "Värmlands län",
+    "ort": "Forshaga",
+    "tatortKod": "1763TC103"
+  },
+  "osm-ovriga/osm-1193182663": {
+    "kommun": "Hagfors",
+    "kommunKod": "1783",
+    "lan": "Värmlands län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "osm-ovriga/osm-1193912969": {
+    "kommun": "Varberg",
+    "kommunKod": "1383",
+    "lan": "Hallands län",
+    "ort": "Rolfstorp",
+    "tatortKod": "1383TB108"
+  },
+  "osm-ovriga/osm-1195660874": {
+    "kommun": "Strömstad",
+    "kommunKod": "1486",
+    "lan": "Västra Götalands län",
+    "ort": "Rossö",
+    "tatortKod": "1486TB115"
+  },
+  "osm-ovriga/osm-1199455967": {
+    "kommun": "Bollnäs",
+    "kommunKod": "2183",
+    "lan": "Gävleborgs län",
+    "ort": "Bollnäs",
+    "tatortKod": "2183TC102"
+  },
+  "osm-ovriga/osm-1201797064": {
+    "kommun": "Valdemarsvik",
+    "kommunKod": "0563",
+    "lan": "Östergötlands län",
+    "ort": "Gryt",
+    "tatortKod": "0563TB101"
+  },
+  "osm-ovriga/osm-1203863474": {
+    "kommun": "Kramfors",
+    "kommunKod": "2282",
+    "lan": "Västernorrlands län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "osm-ovriga/osm-120494356": {
+    "kommun": "Hedemora",
+    "kommunKod": "2083",
+    "lan": "Dalarnas län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "osm-ovriga/osm-1205568291": {
+    "kommun": "Karlstad",
+    "kommunKod": "1780",
+    "lan": "Värmlands län",
+    "ort": "Molkom",
+    "tatortKod": "1780TB107"
+  },
+  "osm-ovriga/osm-1218388706": {
+    "kommun": "Östhammar",
+    "kommunKod": "0382",
+    "lan": "Uppsala län",
+    "ort": "Gimo",
+    "tatortKod": "0382TB103"
+  },
+  "osm-ovriga/osm-1241577322": {
+    "kommun": "Vingåker",
+    "kommunKod": "0428",
+    "lan": "Södermanlands län",
+    "ort": "Läppe",
+    "tatortKod": "0428TB104"
+  },
+  "osm-ovriga/osm-1258390783": {
+    "kommun": "Nyköping",
+    "kommunKod": "0480",
+    "lan": "Södermanlands län",
+    "ort": "Nyköping",
+    "tatortKod": "0480TC107"
+  },
+  "osm-ovriga/osm-12697156015": {
+    "kommun": "Borgholm",
+    "kommunKod": "0885",
+    "lan": "Kalmar län",
+    "ort": "Borgholm",
+    "tatortKod": "0885TC102"
+  },
+  "osm-ovriga/osm-12715877550": {
+    "kommun": "Laholm",
+    "kommunKod": "1381",
+    "lan": "Hallands län",
+    "ort": "Mellbystrand",
+    "tatortKod": "1381TB107"
+  },
+  "osm-ovriga/osm-12723644381": {
+    "kommun": "Värmdö",
+    "kommunKod": "0120",
+    "lan": "Stockholms län",
+    "ort": "Norra Vindö",
+    "tatortKod": "0120TB127"
+  },
+  "osm-ovriga/osm-1280961966": {
+    "kommun": "Vänersborg",
+    "kommunKod": "1487",
+    "lan": "Västra Götalands län",
+    "ort": "Vänersborg",
+    "tatortKod": "1487TC106"
+  },
+  "osm-ovriga/osm-1281995543": {
+    "kommun": "Hällefors",
+    "kommunKod": "1863",
+    "lan": "Örebro län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "osm-ovriga/osm-1282623843": {
+    "kommun": "Trollhättan",
+    "kommunKod": "1488",
+    "lan": "Västra Götalands län",
+    "ort": "Trollhättan",
+    "tatortKod": "1488TC105"
+  },
+  "osm-ovriga/osm-12891830222": {
+    "kommun": "Kristianstad",
+    "kommunKod": "1290",
+    "lan": "Skåne län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "osm-ovriga/osm-1292101478": {
+    "kommun": "Simrishamn",
+    "kommunKod": "1291",
+    "lan": "Skåne län",
+    "ort": "Simrishamn",
+    "tatortKod": "1291TC109"
+  },
+  "osm-ovriga/osm-1299391950": {
+    "kommun": "Vårgårda",
+    "kommunKod": "1442",
+    "lan": "Västra Götalands län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "osm-ovriga/osm-1302925747": {
+    "kommun": "Värmdö",
+    "kommunKod": "0120",
+    "lan": "Stockholms län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "osm-ovriga/osm-1304336406": {
+    "kommun": "Tingsryd",
+    "kommunKod": "0763",
+    "lan": "Kronobergs län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "osm-ovriga/osm-13043428363": {
+    "kommun": "Ragunda",
+    "kommunKod": "2303",
+    "lan": "Jämtlands län",
+    "ort": "Stugun",
+    "tatortKod": "2303TB104"
+  },
+  "osm-ovriga/osm-1305281225": {
+    "kommun": "Värmdö",
+    "kommunKod": "0120",
+    "lan": "Stockholms län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "osm-ovriga/osm-1309357151": {
+    "kommun": "Vetlanda",
+    "kommunKod": "0685",
+    "lan": "Jönköpings län",
+    "ort": "Landsbro",
+    "tatortKod": "0685TB105"
+  },
+  "osm-ovriga/osm-1330472961": {
+    "kommun": "Tomelilla",
+    "kommunKod": "1270",
+    "lan": "Skåne län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "osm-ovriga/osm-1333318646": {
+    "kommun": "Varberg",
+    "kommunKod": "1383",
+    "lan": "Hallands län",
+    "ort": "Varberg",
+    "tatortKod": "1383TC119"
+  },
+  "osm-ovriga/osm-1335058191": {
+    "kommun": "Östra Göinge",
+    "kommunKod": "1256",
+    "lan": "Skåne län",
+    "ort": "Immeln",
+    "tatortKod": "1256TB105"
+  },
+  "osm-ovriga/osm-1348188051": {
+    "kommun": "Orust",
+    "kommunKod": "1421",
+    "lan": "Västra Götalands län",
+    "ort": "Svanesund",
+    "tatortKod": "1421TB106"
+  },
+  "osm-ovriga/osm-1348324932": {
+    "kommun": "Varberg",
+    "kommunKod": "1383",
+    "lan": "Hallands län",
+    "ort": "Varberg",
+    "tatortKod": "1383TC119"
+  },
+  "osm-ovriga/osm-1349752812": {
+    "kommun": "Gotland",
+    "kommunKod": "0980",
+    "lan": "Gotlands län",
+    "ort": "Visby",
+    "tatortKod": "0980TC119"
+  },
+  "osm-ovriga/osm-1358621827": {
+    "kommun": "Gotland",
+    "kommunKod": "0980",
+    "lan": "Gotlands län",
+    "ort": "Visby",
+    "tatortKod": "0980TC119"
+  },
+  "osm-ovriga/osm-1373107948": {
+    "kommun": "Ängelholm",
+    "kommunKod": "1292",
+    "lan": "Skåne län",
+    "ort": "Ängelholm",
+    "tatortKod": "1292TC111"
+  },
+  "osm-ovriga/osm-1378425797": {
+    "kommun": "Flen",
+    "kommunKod": "0482",
+    "lan": "Södermanlands län",
+    "ort": "Sparreholm",
+    "tatortKod": "0482TB108"
+  },
+  "osm-ovriga/osm-137848000": {
+    "kommun": "Emmaboda",
+    "kommunKod": "0862",
+    "lan": "Kalmar län",
+    "ort": "Emmaboda",
+    "tatortKod": "0862TC102"
+  },
+  "osm-ovriga/osm-1379263866": {
+    "kommun": "Hudiksvall",
+    "kommunKod": "2184",
+    "lan": "Gävleborgs län",
+    "ort": "Hudiksvall",
+    "tatortKod": "2184TC105"
+  },
+  "osm-ovriga/osm-1392188980": {
+    "kommun": "Kristianstad",
+    "kommunKod": "1290",
+    "lan": "Skåne län",
+    "ort": "Åhus",
+    "tatortKod": "1290TB126"
+  },
+  "osm-ovriga/osm-1394373778": {
+    "kommun": "Kungälv",
+    "kommunKod": "1482",
+    "lan": "Västra Götalands län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "osm-ovriga/osm-13962187850": {
+    "kommun": "Gotland",
+    "kommunKod": "0980",
+    "lan": "Gotlands län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "osm-ovriga/osm-1399955683": {
+    "kommun": "Borgholm",
+    "kommunKod": "0885",
+    "lan": "Kalmar län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "osm-ovriga/osm-14011028968": {
+    "kommun": "Jokkmokk",
+    "kommunKod": "2510",
+    "lan": "Norrbottens län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "osm-ovriga/osm-14066150271": {
+    "kommun": "Nyköping",
+    "kommunKod": "0480",
+    "lan": "Södermanlands län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "osm-ovriga/osm-1408159451": {
+    "kommun": "Kungsbacka",
+    "kommunKod": "1384",
+    "lan": "Hallands län",
+    "ort": "Åsa",
+    "tatortKod": "1384TB126"
+  },
+  "osm-ovriga/osm-1408233105": {
+    "kommun": "Östersund",
+    "kommunKod": "2380",
+    "lan": "Jämtlands län",
+    "ort": "Östersund",
+    "tatortKod": "2380TC114"
+  },
+  "osm-ovriga/osm-1415687609": {
+    "kommun": "Boden",
+    "kommunKod": "2582",
+    "lan": "Norrbottens län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "osm-ovriga/osm-1417386570": {
+    "kommun": "Uddevalla",
+    "kommunKod": "1485",
+    "lan": "Västra Götalands län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "osm-ovriga/osm-1418484617": {
+    "kommun": "Gotland",
+    "kommunKod": "0980",
+    "lan": "Gotlands län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "osm-ovriga/osm-1419970497": {
+    "kommun": "Tierp",
+    "kommunKod": "0360",
+    "lan": "Uppsala län",
+    "ort": "Tierp",
+    "tatortKod": "0360TC106"
+  },
+  "osm-ovriga/osm-14201335540": {
+    "kommun": "Falköping",
+    "kommunKod": "1499",
+    "lan": "Västra Götalands län",
+    "ort": "Falköping",
+    "tatortKod": "1499TC101"
+  },
+  "osm-ovriga/osm-1420186410": {
+    "kommun": "Tierp",
+    "kommunKod": "0360",
+    "lan": "Uppsala län",
+    "ort": "Tierp",
+    "tatortKod": "0360TC106"
+  },
+  "osm-ovriga/osm-142173854": {
+    "kommun": "Örnsköldsvik",
+    "kommunKod": "2284",
+    "lan": "Västernorrlands län",
+    "ort": "Örnsköldsvik",
+    "tatortKod": "2284TC120"
+  },
+  "osm-ovriga/osm-1423337069": {
+    "kommun": "Ängelholm",
+    "kommunKod": "1292",
+    "lan": "Skåne län",
+    "ort": "Ängelholm",
+    "tatortKod": "1292TC111"
+  },
+  "osm-ovriga/osm-1424109033": {
+    "kommun": "Sotenäs",
+    "kommunKod": "1427",
+    "lan": "Västra Götalands län",
+    "ort": "",
+    "tatortKod": "1427TC104"
+  },
+  "osm-ovriga/osm-1426037349": {
+    "kommun": "Nyköping",
+    "kommunKod": "0480",
+    "lan": "Södermanlands län",
+    "ort": "Enstaberga",
+    "tatortKod": "0480TB104"
+  },
+  "osm-ovriga/osm-142965990": {
+    "kommun": "Varberg",
+    "kommunKod": "1383",
+    "lan": "Hallands län",
+    "ort": "Varberg",
+    "tatortKod": "1383TC119"
+  },
+  "osm-ovriga/osm-1433618121": {
+    "kommun": "Uppvidinge",
+    "kommunKod": "0760",
+    "lan": "Kronobergs län",
+    "ort": "Alstermo",
+    "tatortKod": "0760TB101"
+  },
+  "osm-ovriga/osm-1456381689": {
+    "kommun": "Nynäshamn",
+    "kommunKod": "0192",
+    "lan": "Stockholms län",
+    "ort": "Nynäshamn",
+    "tatortKod": "0192TC103"
+  },
+  "osm-ovriga/osm-1460865598": {
+    "kommun": "Östhammar",
+    "kommunKod": "0382",
+    "lan": "Uppsala län",
+    "ort": "Östhammar",
+    "tatortKod": "0382TC109"
+  },
+  "osm-ovriga/osm-1462429195": {
+    "kommun": "Sundsvall",
+    "kommunKod": "2281",
+    "lan": "Västernorrlands län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "osm-ovriga/osm-1503983541": {
+    "kommun": "Lidköping",
+    "kommunKod": "1494",
+    "lan": "Västra Götalands län",
+    "ort": "Lidköping",
+    "tatortKod": "1494TC104"
+  },
+  "osm-ovriga/osm-1524182476": {
+    "kommun": "Jönköping",
+    "kommunKod": "0680",
+    "lan": "Jönköpings län",
+    "ort": "Gränna",
+    "tatortKod": "0680TB106"
+  },
+  "osm-ovriga/osm-1528893010": {
+    "kommun": "Älmhult",
+    "kommunKod": "0765",
+    "lan": "Kronobergs län",
+    "ort": "Älmhult",
+    "tatortKod": "0765TC106"
+  },
+  "osm-ovriga/osm-1529862670": {
+    "kommun": "Åre",
+    "kommunKod": "2321",
+    "lan": "Jämtlands län",
+    "ort": "Järpen",
+    "tatortKod": "2321TC104"
+  },
+  "osm-ovriga/osm-1532162620": {
+    "kommun": "Boxholm",
+    "kommunKod": "0560",
+    "lan": "Östergötlands län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "osm-ovriga/osm-1533092821": {
+    "kommun": "Nynäshamn",
+    "kommunKod": "0192",
+    "lan": "Stockholms län",
+    "ort": "Nynäshamn",
+    "tatortKod": "0192TC103"
+  },
+  "osm-ovriga/osm-1534397167": {
+    "kommun": "Vindeln",
+    "kommunKod": "2404",
+    "lan": "Västerbottens län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "osm-ovriga/osm-1537157377": {
+    "kommun": "Avesta",
+    "kommunKod": "2084",
+    "lan": "Dalarnas län",
+    "ort": "Avesta",
+    "tatortKod": "2084TC101"
+  },
+  "osm-ovriga/osm-1537800366": {
+    "kommun": "Skellefteå",
+    "kommunKod": "2482",
+    "lan": "Västerbottens län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "osm-ovriga/osm-1540229614": {
+    "kommun": "Värnamo",
+    "kommunKod": "0683",
+    "lan": "Jönköpings län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "osm-ovriga/osm-1542839873": {
+    "kommun": "Båstad",
+    "kommunKod": "1278",
+    "lan": "Skåne län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "osm-ovriga/osm-1546406102": {
+    "kommun": "Norrköping",
+    "kommunKod": "0581",
+    "lan": "Östergötlands län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "osm-ovriga/osm-1548282635": {
+    "kommun": "Kalmar",
+    "kommunKod": "0880",
+    "lan": "Kalmar län",
+    "ort": "Påryd",
+    "tatortKod": "0880TB109"
+  },
+  "osm-ovriga/osm-1550242653": {
+    "kommun": "Vallentuna",
+    "kommunKod": "0115",
+    "lan": "Stockholms län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "osm-ovriga/osm-1551312115": {
+    "kommun": "Flen",
+    "kommunKod": "0482",
+    "lan": "Södermanlands län",
+    "ort": "Flen",
+    "tatortKod": "0482TC102"
+  },
+  "osm-ovriga/osm-157414335": {
+    "kommun": "Trollhättan",
+    "kommunKod": "1488",
+    "lan": "Västra Götalands län",
+    "ort": "Trollhättan",
+    "tatortKod": "1488TC105"
+  },
+  "osm-ovriga/osm-169121273": {
+    "kommun": "Skövde",
+    "kommunKod": "1496",
+    "lan": "Västra Götalands län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "osm-ovriga/osm-170973802": {
+    "kommun": "Vänersborg",
+    "kommunKod": "1487",
+    "lan": "Västra Götalands län",
+    "ort": "Vänersborg",
+    "tatortKod": "1487TC106"
+  },
+  "osm-ovriga/osm-171950845": {
+    "kommun": "Simrishamn",
+    "kommunKod": "1291",
+    "lan": "Skåne län",
+    "ort": "Brantevik",
+    "tatortKod": "1291TB103"
+  },
+  "osm-ovriga/osm-172586437": {
+    "kommun": "Färgelanda",
+    "kommunKod": "1439",
+    "lan": "Västra Götalands län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "osm-ovriga/osm-173961619": {
+    "kommun": "Sotenäs",
+    "kommunKod": "1427",
+    "lan": "Västra Götalands län",
+    "ort": "",
+    "tatortKod": "1427TC104"
+  },
+  "osm-ovriga/osm-177730245": {
+    "kommun": "Varberg",
+    "kommunKod": "1383",
+    "lan": "Hallands län",
+    "ort": "Varberg",
+    "tatortKod": "1383TC119"
+  },
+  "osm-ovriga/osm-177730778": {
+    "kommun": "Varberg",
+    "kommunKod": "1383",
+    "lan": "Hallands län",
+    "ort": "Varberg",
+    "tatortKod": "1383TC119"
+  },
+  "osm-ovriga/osm-186962693": {
+    "kommun": "Nässjö",
+    "kommunKod": "0682",
+    "lan": "Jönköpings län",
+    "ort": "Anneberg",
+    "tatortKod": "0682TB101"
+  },
+  "osm-ovriga/osm-229289391": {
+    "kommun": "Hedemora",
+    "kommunKod": "2083",
+    "lan": "Dalarnas län",
+    "ort": "Långshyttan",
+    "tatortKod": "2083TB104"
+  },
+  "osm-ovriga/osm-232458527": {
+    "kommun": "Karlstad",
+    "kommunKod": "1780",
+    "lan": "Värmlands län",
+    "ort": "Karlstad",
+    "tatortKod": "1780TC106"
+  },
+  "osm-ovriga/osm-233870109": {
+    "kommun": "Nybro",
+    "kommunKod": "0881",
+    "lan": "Kalmar län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "osm-ovriga/osm-246147275": {
+    "kommun": "Eksjö",
+    "kommunKod": "0686",
+    "lan": "Jönköpings län",
+    "ort": "Ingatorp",
+    "tatortKod": "0686TB105"
+  },
+  "osm-ovriga/osm-250887377": {
+    "kommun": "Nynäshamn",
+    "kommunKod": "0192",
+    "lan": "Stockholms län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "osm-ovriga/osm-266033771": {
+    "kommun": "Karlskrona",
+    "kommunKod": "1080",
+    "lan": "Blekinge län",
+    "ort": "Karlskrona",
+    "tatortKod": "1080TC109"
+  },
+  "osm-ovriga/osm-271276463": {
+    "kommun": "Färgelanda",
+    "kommunKod": "1439",
+    "lan": "Västra Götalands län",
+    "ort": "Färgelanda",
+    "tatortKod": "1439TC101"
+  },
+  "osm-ovriga/osm-273707391": {
+    "kommun": "Sundsvall",
+    "kommunKod": "2281",
+    "lan": "Västernorrlands län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "osm-ovriga/osm-275524537": {
+    "kommun": "Vallentuna",
+    "kommunKod": "0115",
+    "lan": "Stockholms län",
+    "ort": "Kårsta",
+    "tatortKod": "0115TB106"
+  },
+  "osm-ovriga/osm-276728665": {
+    "kommun": "Kungälv",
+    "kommunKod": "1482",
+    "lan": "Västra Götalands län",
+    "ort": "Arvidsvik",
+    "tatortKod": "1482TB111"
+  },
+  "osm-ovriga/osm-281701382": {
+    "kommun": "Ockelbo",
+    "kommunKod": "2101",
+    "lan": "Gävleborgs län",
+    "ort": "Åmot",
+    "tatortKod": "2101TB104"
+  },
+  "osm-ovriga/osm-287727590": {
+    "kommun": "Laholm",
+    "kommunKod": "1381",
+    "lan": "Hallands län",
+    "ort": "Knäred",
+    "tatortKod": "1381TB104"
+  },
+  "osm-ovriga/osm-293744370": {
+    "kommun": "Mark",
+    "kommunKod": "1463",
+    "lan": "Västra Götalands län",
+    "ort": "Kinna",
+    "tatortKod": "1463TC107"
+  },
+  "osm-ovriga/osm-300921933": {
+    "kommun": "Hudiksvall",
+    "kommunKod": "2184",
+    "lan": "Gävleborgs län",
+    "ort": "Delsbo",
+    "tatortKod": "2184TB101"
+  },
+  "osm-ovriga/osm-309052134": {
+    "kommun": "Orust",
+    "kommunKod": "1421",
+    "lan": "Västra Götalands län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "osm-ovriga/osm-320215385": {
+    "kommun": "Norberg",
+    "kommunKod": "1962",
+    "lan": "Västmanlands län",
+    "ort": "Norberg",
+    "tatortKod": "1962TC101"
+  },
+  "osm-ovriga/osm-320312309": {
+    "kommun": "Härjedalen",
+    "kommunKod": "2361",
+    "lan": "Jämtlands län",
+    "ort": "Sveg",
+    "tatortKod": "2361TC105"
+  },
+  "osm-ovriga/osm-330646805": {
+    "kommun": "Härnösand",
+    "kommunKod": "2280",
+    "lan": "Västernorrlands län",
+    "ort": "Härnösand",
+    "tatortKod": "2280TC101"
+  },
+  "osm-ovriga/osm-332038055": {
+    "kommun": "Nordmaling",
+    "kommunKod": "2401",
+    "lan": "Västerbottens län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "osm-ovriga/osm-341586933": {
+    "kommun": "Varberg",
+    "kommunKod": "1383",
+    "lan": "Hallands län",
+    "ort": "Varberg",
+    "tatortKod": "1383TC119"
+  },
+  "osm-ovriga/osm-342812873": {
+    "kommun": "Skinnskatteberg",
+    "kommunKod": "1904",
+    "lan": "Västmanlands län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "osm-ovriga/osm-357258551": {
+    "kommun": "Norrtälje",
+    "kommunKod": "0188",
+    "lan": "Stockholms län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "osm-ovriga/osm-359756158": {
+    "kommun": "Östersund",
+    "kommunKod": "2380",
+    "lan": "Jämtlands län",
+    "ort": "Östersund",
+    "tatortKod": "2380TC114"
+  },
+  "osm-ovriga/osm-361559228": {
+    "kommun": "Varberg",
+    "kommunKod": "1383",
+    "lan": "Hallands län",
+    "ort": "Getterön",
+    "tatortKod": "1383TB102"
+  },
+  "osm-ovriga/osm-3768714734": {
+    "kommun": "Tanum",
+    "kommunKod": "1435",
+    "lan": "Västra Götalands län",
+    "ort": "Grebbestad",
+    "tatortKod": "1435TB102"
+  },
+  "osm-ovriga/osm-386610282": {
+    "kommun": "Nynäshamn",
+    "kommunKod": "0192",
+    "lan": "Stockholms län",
+    "ort": "Nynäshamn",
+    "tatortKod": "0192TC103"
+  },
+  "osm-ovriga/osm-38721904": {
+    "kommun": "Norrtälje",
+    "kommunKod": "0188",
+    "lan": "Stockholms län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "osm-ovriga/osm-400107524": {
+    "kommun": "Hedemora",
+    "kommunKod": "2083",
+    "lan": "Dalarnas län",
+    "ort": "Vikmanshyttan",
+    "tatortKod": "2083TB105"
+  },
+  "osm-ovriga/osm-406071786": {
+    "kommun": "Tanum",
+    "kommunKod": "1435",
+    "lan": "Västra Götalands län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "osm-ovriga/osm-40771708": {
+    "kommun": "Västervik",
+    "kommunKod": "0883",
+    "lan": "Kalmar län",
+    "ort": "Loftahammar",
+    "tatortKod": "0883TB109"
+  },
+  "osm-ovriga/osm-410659090": {
+    "kommun": "Säter",
+    "kommunKod": "2082",
+    "lan": "Dalarnas län",
+    "ort": "Säter",
+    "tatortKod": "2082TC108"
+  },
+  "osm-ovriga/osm-417638694": {
+    "kommun": "Ljungby",
+    "kommunKod": "0781",
+    "lan": "Kronobergs län",
+    "ort": "Ljungby",
+    "tatortKod": "0781TC106"
+  },
+  "osm-ovriga/osm-419844001": {
+    "kommun": "Ljungby",
+    "kommunKod": "0781",
+    "lan": "Kronobergs län",
+    "ort": "Ljungby",
+    "tatortKod": "0781TC106"
+  },
+  "osm-ovriga/osm-427733836": {
+    "kommun": "Laholm",
+    "kommunKod": "1381",
+    "lan": "Hallands län",
+    "ort": "Vallberga",
+    "tatortKod": "1381TB111"
+  },
+  "osm-ovriga/osm-431690541": {
+    "kommun": "Härnösand",
+    "kommunKod": "2280",
+    "lan": "Västernorrlands län",
+    "ort": "Härnösand",
+    "tatortKod": "2280TC101"
+  },
+  "osm-ovriga/osm-437665118": {
+    "kommun": "Nyköping",
+    "kommunKod": "0480",
+    "lan": "Södermanlands län",
+    "ort": "Nyköping",
+    "tatortKod": "0480TC107"
+  },
+  "osm-ovriga/osm-443247475": {
+    "kommun": "Gotland",
+    "kommunKod": "0980",
+    "lan": "Gotlands län",
+    "ort": "Tingstäde",
+    "tatortKod": "0980TB116"
+  },
+  "osm-ovriga/osm-444466548": {
+    "kommun": "Bengtsfors",
+    "kommunKod": "1460",
+    "lan": "Västra Götalands län",
+    "ort": "Billingsfors",
+    "tatortKod": "1460TB102"
+  },
+  "osm-ovriga/osm-454643734": {
+    "kommun": "Tingsryd",
+    "kommunKod": "0763",
+    "lan": "Kronobergs län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "osm-ovriga/osm-457725280": {
+    "kommun": "Gotland",
+    "kommunKod": "0980",
+    "lan": "Gotlands län",
+    "ort": "Visby",
+    "tatortKod": "0980TC119"
+  },
+  "osm-ovriga/osm-464312915": {
+    "kommun": "Umeå",
+    "kommunKod": "2480",
+    "lan": "Västerbottens län",
+    "ort": "Bullmark",
+    "tatortKod": "2480TB104"
+  },
+  "osm-ovriga/osm-482305531": {
+    "kommun": "Tranås",
+    "kommunKod": "0687",
+    "lan": "Jönköpings län",
+    "ort": "Tranås",
+    "tatortKod": "0687TC104"
+  },
+  "osm-ovriga/osm-486120204": {
+    "kommun": "Bengtsfors",
+    "kommunKod": "1460",
+    "lan": "Västra Götalands län",
+    "ort": "Bengtsfors",
+    "tatortKod": "1460TC101"
+  },
+  "osm-ovriga/osm-492623834": {
+    "kommun": "Nybro",
+    "kommunKod": "0881",
+    "lan": "Kalmar län",
+    "ort": "Nybro",
+    "tatortKod": "0881TC107"
+  },
+  "osm-ovriga/osm-493402867": {
+    "kommun": "Höganäs",
+    "kommunKod": "1284",
+    "lan": "Skåne län",
+    "ort": "Mölle",
+    "tatortKod": "1284TB108"
+  },
+  "osm-ovriga/osm-498104467": {
+    "kommun": "Lidköping",
+    "kommunKod": "1494",
+    "lan": "Västra Götalands län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "osm-ovriga/osm-511905320": {
+    "kommun": "Haninge",
+    "kommunKod": "0136",
+    "lan": "Stockholms län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "osm-ovriga/osm-513681822": {
+    "kommun": "Finspång",
+    "kommunKod": "0562",
+    "lan": "Östergötlands län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "osm-ovriga/osm-518743798": {
+    "kommun": "Östersund",
+    "kommunKod": "2380",
+    "lan": "Jämtlands län",
+    "ort": "Östersund",
+    "tatortKod": "2380TC114"
+  },
+  "osm-ovriga/osm-536328550": {
+    "kommun": "Storfors",
+    "kommunKod": "1760",
+    "lan": "Värmlands län",
+    "ort": "Storfors",
+    "tatortKod": "1760TC102"
+  },
+  "osm-ovriga/osm-551487001": {
+    "kommun": "Linköping",
+    "kommunKod": "0580",
+    "lan": "Östergötlands län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "osm-ovriga/osm-556542216": {
+    "kommun": "Värnamo",
+    "kommunKod": "0683",
+    "lan": "Jönköpings län",
+    "ort": "Värnamo",
+    "tatortKod": "0683TC110"
+  },
+  "osm-ovriga/osm-558032936": {
+    "kommun": "Simrishamn",
+    "kommunKod": "1291",
+    "lan": "Skåne län",
+    "ort": "Sankt Olof",
+    "tatortKod": "1291TB107"
+  },
+  "osm-ovriga/osm-5610845692": {
+    "kommun": "Älvkarleby",
+    "kommunKod": "0319",
+    "lan": "Uppsala län",
+    "ort": "Marma",
+    "tatortKod": "0319TB102"
+  },
+  "osm-ovriga/osm-569407228": {
+    "kommun": "Herrljunga",
+    "kommunKod": "1466",
+    "lan": "Västra Götalands län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "osm-ovriga/osm-574855999": {
+    "kommun": "Borgholm",
+    "kommunKod": "0885",
+    "lan": "Kalmar län",
+    "ort": "Borgholm",
+    "tatortKod": "0885TC102"
+  },
+  "osm-ovriga/osm-5769769757": {
+    "kommun": "Kristinehamn",
+    "kommunKod": "1781",
+    "lan": "Värmlands län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "osm-ovriga/osm-578045730": {
+    "kommun": "Strömstad",
+    "kommunKod": "1486",
+    "lan": "Västra Götalands län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "osm-ovriga/osm-5790701339": {
+    "kommun": "Skövde",
+    "kommunKod": "1496",
+    "lan": "Västra Götalands län",
+    "ort": "Skultorp",
+    "tatortKod": "1496TB103"
+  },
+  "osm-ovriga/osm-583609722": {
+    "kommun": "Sotenäs",
+    "kommunKod": "1427",
+    "lan": "Västra Götalands län",
+    "ort": "",
+    "tatortKod": "1427TC104"
+  },
+  "osm-ovriga/osm-591006598": {
+    "kommun": "Aneby",
+    "kommunKod": "0604",
+    "lan": "Jönköpings län",
+    "ort": "Aneby",
+    "tatortKod": "0604TC101"
+  },
+  "osm-ovriga/osm-599170355": {
+    "kommun": "Sala",
+    "kommunKod": "1981",
+    "lan": "Västmanlands län",
+    "ort": "Sala",
+    "tatortKod": "1981TC104"
+  },
+  "osm-ovriga/osm-606729854": {
+    "kommun": "Ovanåker",
+    "kommunKod": "2121",
+    "lan": "Gävleborgs län",
+    "ort": "Edsbyn",
+    "tatortKod": "2121TC102"
+  },
+  "osm-ovriga/osm-60725479": {
+    "kommun": "Nordanstig",
+    "kommunKod": "2132",
+    "lan": "Gävleborgs län",
+    "ort": "Strömsbruk",
+    "tatortKod": "2132TB109"
+  },
+  "osm-ovriga/osm-608725080": {
+    "kommun": "Hagfors",
+    "kommunKod": "1783",
+    "lan": "Värmlands län",
+    "ort": "Ekshärad",
+    "tatortKod": "1783TB105"
+  },
+  "osm-ovriga/osm-614212033": {
+    "kommun": "Karlstad",
+    "kommunKod": "1780",
+    "lan": "Värmlands län",
+    "ort": "Karlstad",
+    "tatortKod": "1780TC106"
+  },
+  "osm-ovriga/osm-614596246": {
+    "kommun": "Hammarö",
+    "kommunKod": "1761",
+    "lan": "Värmlands län",
+    "ort": "Skoghall",
+    "tatortKod": "1761TC102"
+  },
+  "osm-ovriga/osm-62036435": {
+    "kommun": "Sölvesborg",
+    "kommunKod": "1083",
+    "lan": "Blekinge län",
+    "ort": "",
+    "tatortKod": "1083TB129"
+  },
+  "osm-ovriga/osm-629921452": {
+    "kommun": "Falköping",
+    "kommunKod": "1499",
+    "lan": "Västra Götalands län",
+    "ort": "Falköping",
+    "tatortKod": "1499TC101"
+  },
+  "osm-ovriga/osm-633995825": {
+    "kommun": "Uppvidinge",
+    "kommunKod": "0760",
+    "lan": "Kronobergs län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "osm-ovriga/osm-638537959": {
+    "kommun": "Falköping",
+    "kommunKod": "1499",
+    "lan": "Västra Götalands län",
+    "ort": "Falköping",
+    "tatortKod": "1499TC101"
+  },
+  "osm-ovriga/osm-653345676": {
+    "kommun": "Forshaga",
+    "kommunKod": "1763",
+    "lan": "Värmlands län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "osm-ovriga/osm-655585283": {
+    "kommun": "Forshaga",
+    "kommunKod": "1763",
+    "lan": "Värmlands län",
+    "ort": "Forshaga",
+    "tatortKod": "1763TC103"
+  },
+  "osm-ovriga/osm-6621898864": {
+    "kommun": "Österåker",
+    "kommunKod": "0117",
+    "lan": "Stockholms län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "osm-ovriga/osm-6655398401": {
+    "kommun": "Bjurholm",
+    "kommunKod": "2403",
+    "lan": "Västerbottens län",
+    "ort": "Bjurholm",
+    "tatortKod": "2403TC101"
+  },
+  "osm-ovriga/osm-674628431": {
+    "kommun": "Hylte",
+    "kommunKod": "1315",
+    "lan": "Hallands län",
+    "ort": "Unnaryd",
+    "tatortKod": "1315TB106"
+  },
+  "osm-ovriga/osm-675800119": {
+    "kommun": "Trollhättan",
+    "kommunKod": "1488",
+    "lan": "Västra Götalands län",
+    "ort": "Trollhättan",
+    "tatortKod": "1488TC105"
+  },
+  "osm-ovriga/osm-678300841": {
+    "kommun": "Kinda",
+    "kommunKod": "0513",
+    "lan": "Östergötlands län",
+    "ort": "Rimforsa",
+    "tatortKod": "0513TB103"
+  },
+  "osm-ovriga/osm-683954735": {
+    "kommun": "Emmaboda",
+    "kommunKod": "0862",
+    "lan": "Kalmar län",
+    "ort": "Emmaboda",
+    "tatortKod": "0862TC102"
+  },
+  "osm-ovriga/osm-684786851": {
+    "kommun": "Hässleholm",
+    "kommunKod": "1293",
+    "lan": "Skåne län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "osm-ovriga/osm-689473298": {
+    "kommun": "Örnsköldsvik",
+    "kommunKod": "2284",
+    "lan": "Västernorrlands län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "osm-ovriga/osm-692585315": {
+    "kommun": "Karlskrona",
+    "kommunKod": "1080",
+    "lan": "Blekinge län",
+    "ort": "Karlskrona",
+    "tatortKod": "1080TC109"
+  },
+  "osm-ovriga/osm-701829383": {
+    "kommun": "Svenljunga",
+    "kommunKod": "1465",
+    "lan": "Västra Götalands län",
+    "ort": "Östra Frölunda",
+    "tatortKod": "1465TB107"
+  },
+  "osm-ovriga/osm-703878344": {
+    "kommun": "Sollefteå",
+    "kommunKod": "2283",
+    "lan": "Västernorrlands län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "osm-ovriga/osm-705706194": {
+    "kommun": "Gotland",
+    "kommunKod": "0980",
+    "lan": "Gotlands län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "osm-ovriga/osm-724531291": {
+    "kommun": "Skövde",
+    "kommunKod": "1496",
+    "lan": "Västra Götalands län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "osm-ovriga/osm-724792492": {
+    "kommun": "Mariestad",
+    "kommunKod": "1493",
+    "lan": "Västra Götalands län",
+    "ort": "Mariestad",
+    "tatortKod": "1493TC103"
+  },
+  "osm-ovriga/osm-727305262": {
+    "kommun": "Mark",
+    "kommunKod": "1463",
+    "lan": "Västra Götalands län",
+    "ort": "Kinna",
+    "tatortKod": "1463TC107"
+  },
+  "osm-ovriga/osm-734387399": {
+    "kommun": "Karlstad",
+    "kommunKod": "1780",
+    "lan": "Värmlands län",
+    "ort": "Väse",
+    "tatortKod": "1780TB114"
+  },
+  "osm-ovriga/osm-735266246": {
+    "kommun": "Sala",
+    "kommunKod": "1981",
+    "lan": "Västmanlands län",
+    "ort": "Sala",
+    "tatortKod": "1981TC104"
+  },
+  "osm-ovriga/osm-736318048": {
+    "kommun": "Tanum",
+    "kommunKod": "1435",
+    "lan": "Västra Götalands län",
+    "ort": "Grebbestad",
+    "tatortKod": "1435TB102"
+  },
+  "osm-ovriga/osm-739156749": {
+    "kommun": "Gotland",
+    "kommunKod": "0980",
+    "lan": "Gotlands län",
+    "ort": "Lärbro",
+    "tatortKod": "0980TB109"
+  },
+  "osm-ovriga/osm-742471030": {
+    "kommun": "Bräcke",
+    "kommunKod": "2305",
+    "lan": "Jämtlands län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "osm-ovriga/osm-746233251": {
+    "kommun": "Malung-Sälen",
+    "kommunKod": "2023",
+    "lan": "Dalarnas län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "osm-ovriga/osm-749049880": {
+    "kommun": "Värnamo",
+    "kommunKod": "0683",
+    "lan": "Jönköpings län",
+    "ort": "Värnamo",
+    "tatortKod": "0683TC110"
+  },
+  "osm-ovriga/osm-766572571": {
+    "kommun": "Herrljunga",
+    "kommunKod": "1466",
+    "lan": "Västra Götalands län",
+    "ort": "Herrljunga",
+    "tatortKod": "1466TC103"
+  },
+  "osm-ovriga/osm-770387457": {
+    "kommun": "Åtvidaberg",
+    "kommunKod": "0561",
+    "lan": "Östergötlands län",
+    "ort": "Åtvidaberg",
+    "tatortKod": "0561TC105"
+  },
+  "osm-ovriga/osm-7737713753": {
+    "kommun": "Storuman",
+    "kommunKod": "2421",
+    "lan": "Västerbottens län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "osm-ovriga/osm-7797977511": {
+    "kommun": "Åsele",
+    "kommunKod": "2463",
+    "lan": "Västerbottens län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "osm-ovriga/osm-785782171": {
+    "kommun": "Mariestad",
+    "kommunKod": "1493",
+    "lan": "Västra Götalands län",
+    "ort": "Mariestad",
+    "tatortKod": "1493TC103"
+  },
+  "osm-ovriga/osm-791511081": {
+    "kommun": "Tierp",
+    "kommunKod": "0360",
+    "lan": "Uppsala län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "osm-ovriga/osm-793428111": {
+    "kommun": "Östra Göinge",
+    "kommunKod": "1256",
+    "lan": "Skåne län",
+    "ort": "Broby",
+    "tatortKod": "1256TC101"
+  },
+  "osm-ovriga/osm-816862871": {
+    "kommun": "Heby",
+    "kommunKod": "0331",
+    "lan": "Uppsala län",
+    "ort": "Heby",
+    "tatortKod": "0331TC102"
+  },
+  "osm-ovriga/osm-828575570": {
+    "kommun": "Nordanstig",
+    "kommunKod": "2132",
+    "lan": "Gävleborgs län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "osm-ovriga/osm-841380380": {
+    "kommun": "Skövde",
+    "kommunKod": "1496",
+    "lan": "Västra Götalands län",
+    "ort": "Skövde",
+    "tatortKod": "1496TC104"
+  },
+  "osm-ovriga/osm-841723152": {
+    "kommun": "Skövde",
+    "kommunKod": "1496",
+    "lan": "Västra Götalands län",
+    "ort": "Skövde",
+    "tatortKod": "1496TC104"
+  },
+  "osm-ovriga/osm-852048301": {
+    "kommun": "Kristianstad",
+    "kommunKod": "1290",
+    "lan": "Skåne län",
+    "ort": "Åhus",
+    "tatortKod": "1290TB126"
+  },
+  "osm-ovriga/osm-8551596053": {
+    "kommun": "Norrköping",
+    "kommunKod": "0581",
+    "lan": "Östergötlands län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "osm-ovriga/osm-8558289451": {
+    "kommun": "Hällefors",
+    "kommunKod": "1863",
+    "lan": "Örebro län",
+    "ort": "Hällefors",
+    "tatortKod": "1863TC103"
+  },
+  "osm-ovriga/osm-871067141": {
+    "kommun": "Uddevalla",
+    "kommunKod": "1485",
+    "lan": "Västra Götalands län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "osm-ovriga/osm-875268141": {
+    "kommun": "Skövde",
+    "kommunKod": "1496",
+    "lan": "Västra Götalands län",
+    "ort": "Skövde",
+    "tatortKod": "1496TC104"
+  },
+  "osm-ovriga/osm-919698624": {
+    "kommun": "Borgholm",
+    "kommunKod": "0885",
+    "lan": "Kalmar län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "osm-ovriga/osm-924742450": {
+    "kommun": "Båstad",
+    "kommunKod": "1278",
+    "lan": "Skåne län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "osm-ovriga/osm-947441457": {
+    "kommun": "Uddevalla",
+    "kommunKod": "1485",
+    "lan": "Västra Götalands län",
+    "ort": "Uddevalla",
+    "tatortKod": "1485TC111"
+  },
+  "osm-ovriga/osm-9596984443": {
+    "kommun": "Degerfors",
+    "kommunKod": "1862",
+    "lan": "Örebro län",
+    "ort": "Degerfors",
+    "tatortKod": "1862TC101"
+  },
+  "osm-ovriga/osm-962822830": {
+    "kommun": "Askersund",
+    "kommunKod": "1882",
+    "lan": "Örebro län",
+    "ort": "Askersund",
+    "tatortKod": "1882TC101"
+  },
+  "osm-ovriga/osm-965039745": {
+    "kommun": "Leksand",
+    "kommunKod": "2029",
+    "lan": "Dalarnas län",
+    "ort": "Insjön",
+    "tatortKod": "2029TB105"
+  },
+  "osm-ovriga/osm-965965816": {
+    "kommun": "Härjedalen",
+    "kommunKod": "2361",
+    "lan": "Jämtlands län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "osm-ovriga/osm-975633175": {
+    "kommun": "Mönsterås",
+    "kommunKod": "0861",
+    "lan": "Kalmar län",
+    "ort": "Timmernabben",
+    "tatortKod": "0861TB106"
+  },
+  "osm-ovriga/osm-980193537": {
+    "kommun": "Trollhättan",
+    "kommunKod": "1488",
+    "lan": "Västra Götalands län",
+    "ort": "Trollhättan",
+    "tatortKod": "1488TC105"
+  },
+  "osm-ovriga/osm-983519904": {
+    "kommun": "Nässjö",
+    "kommunKod": "0682",
+    "lan": "Jönköpings län",
+    "ort": "Nässjö",
+    "tatortKod": "0682TC108"
+  },
+  "osm-ovriga/osm-986795330": {
+    "kommun": "Värnamo",
+    "kommunKod": "0683",
+    "lan": "Jönköpings län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "osm-ovriga/osm-98809685": {
+    "kommun": "Sävsjö",
+    "kommunKod": "0684",
+    "lan": "Jönköpings län",
+    "ort": "Vrigstad",
+    "tatortKod": "0684TB104"
+  },
+  "osm-ovriga/osm-991024660": {
+    "kommun": "Falkenberg",
+    "kommunKod": "1382",
+    "lan": "Hallands län",
+    "ort": "Älvsered",
+    "tatortKod": "1382TB120"
+  },
+  "osm-ovriga/osm-9947265901": {
+    "kommun": "Ljusnarsberg",
+    "kommunKod": "1864",
+    "lan": "Örebro län",
+    "ort": "Kopparberg",
+    "tatortKod": "1864TC102"
+  },
+  "osm-ovriga/osm-996626660": {
+    "kommun": "Tanum",
+    "kommunKod": "1435",
+    "lan": "Västra Götalands län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "pitea/norrstrand-boulebanor": {
+    "kommun": "Piteå",
+    "kommunKod": "2581",
+    "lan": "Norrbottens län",
+    "ort": "Piteå",
+    "tatortKod": "2581TC112"
+  },
+  "pitea/osm-553340608": {
+    "kommun": "Piteå",
+    "kommunKod": "2581",
+    "lan": "Norrbottens län",
+    "ort": "Piteå",
+    "tatortKod": "2581TC112"
+  },
+  "pitea/osm-700686035": {
+    "kommun": "Piteå",
+    "kommunKod": "2581",
+    "lan": "Norrbottens län",
+    "ort": "Piteå",
+    "tatortKod": "2581TC112"
+  },
+  "pitea/osm-700978318": {
+    "kommun": "Piteå",
+    "kommunKod": "2581",
+    "lan": "Norrbottens län",
+    "ort": "Piteå",
+    "tatortKod": "2581TC112"
+  },
+  "pitea/piteenergi-arena-boulebanor": {
+    "kommun": "Piteå",
+    "kommunKod": "2581",
+    "lan": "Norrbottens län",
+    "ort": "Piteå",
+    "tatortKod": "2581TC112"
+  },
+  "rattvik/hedslund": {
+    "kommun": "Rättvik",
+    "kommunKod": "2031",
+    "lan": "Dalarnas län",
+    "ort": "Rättvik",
+    "tatortKod": "2031TC106"
+  },
+  "rattvik/osm-1167564601": {
+    "kommun": "Leksand",
+    "kommunKod": "2029",
+    "lan": "Dalarnas län",
+    "ort": "Tällberg",
+    "tatortKod": "2029TB108"
+  },
+  "rattvik/osm-727814102": {
+    "kommun": "Falun",
+    "kommunKod": "2080",
+    "lan": "Dalarnas län",
+    "ort": "Sågmyra",
+    "tatortKod": "2080TB116"
+  },
+  "rattvik/osm-989077482": {
+    "kommun": "Leksand",
+    "kommunKod": "2029",
+    "lan": "Dalarnas län",
+    "ort": "Siljansnäs",
+    "tatortKod": "2029TB107"
+  },
+  "robertsfors/osm-1061737546": {
+    "kommun": "Robertsfors",
+    "kommunKod": "2409",
+    "lan": "Västerbottens län",
+    "ort": "Ånäset",
+    "tatortKod": "2409TB103"
+  },
+  "robertsfors/osm-1064013216": {
+    "kommun": "Robertsfors",
+    "kommunKod": "2409",
+    "lan": "Västerbottens län",
+    "ort": "Robertsfors",
+    "tatortKod": "2409TC102"
+  },
+  "robertsfors/osm-1112695285": {
+    "kommun": "Robertsfors",
+    "kommunKod": "2409",
+    "lan": "Västerbottens län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "robertsfors/stenmyrparken-boulebana": {
+    "kommun": "Robertsfors",
+    "kommunKod": "2409",
+    "lan": "Västerbottens län",
+    "ort": "Bygdeå",
+    "tatortKod": "2409TB101"
+  },
+  "salem/osm-1064946096": {
+    "kommun": "Salem",
+    "kommunKod": "0128",
+    "lan": "Stockholms län",
+    "ort": "",
+    "tatortKod": "0127TC103"
+  },
+  "salem/osm-1288343364": {
+    "kommun": "Ekerö",
+    "kommunKod": "0125",
+    "lan": "Stockholms län",
+    "ort": "Stenhamra",
+    "tatortKod": "0125TB111"
+  },
+  "salem/osm-128979698": {
+    "kommun": "Huddinge",
+    "kommunKod": "0126",
+    "lan": "Stockholms län",
+    "ort": "",
+    "tatortKod": "0180TC101"
+  },
+  "salem/osm-1535773974": {
+    "kommun": "Järfälla",
+    "kommunKod": "0123",
+    "lan": "Stockholms län",
+    "ort": "",
+    "tatortKod": "0125TB114"
+  },
+  "salem/osm-1550504072": {
+    "kommun": "Ekerö",
+    "kommunKod": "0125",
+    "lan": "Stockholms län",
+    "ort": "",
+    "tatortKod": "0125TB157"
+  },
+  "salem/osm-17984594": {
+    "kommun": "Stockholm",
+    "kommunKod": "0180",
+    "lan": "Stockholms län",
+    "ort": "Stockholm",
+    "tatortKod": "0180TC101"
+  },
+  "salem/osm-397935526": {
+    "kommun": "Sundbyberg",
+    "kommunKod": "0183",
+    "lan": "Stockholms län",
+    "ort": "",
+    "tatortKod": "0125TB104"
+  },
+  "salem/osm-53331941": {
+    "kommun": "Salem",
+    "kommunKod": "0128",
+    "lan": "Stockholms län",
+    "ort": "",
+    "tatortKod": "0127TC103"
+  },
+  "salem/osm-777560916": {
+    "kommun": "Botkyrka",
+    "kommunKod": "0127",
+    "lan": "Stockholms län",
+    "ort": "",
+    "tatortKod": "0180TC101"
+  },
+  "salem/osm-777563780": {
+    "kommun": "Botkyrka",
+    "kommunKod": "0127",
+    "lan": "Stockholms län",
+    "ort": "Tumba",
+    "tatortKod": "0127TC103"
+  },
+  "salem/osm-821975160": {
+    "kommun": "Södertälje",
+    "kommunKod": "0181",
+    "lan": "Stockholms län",
+    "ort": "Södertälje",
+    "tatortKod": "0181TC108"
+  },
+  "salem/ronningevagen-boulebana": {
+    "kommun": "Salem",
+    "kommunKod": "0128",
+    "lan": "Stockholms län",
+    "ort": "",
+    "tatortKod": "0127TC103"
+  },
+  "salem/sabytorgsvagen-boulebana": {
+    "kommun": "Salem",
+    "kommunKod": "0128",
+    "lan": "Stockholms län",
+    "ort": "",
+    "tatortKod": "0127TC103"
+  },
+  "sigtuna/liljevagen-boulebana": {
+    "kommun": "Sigtuna",
+    "kommunKod": "0191",
+    "lan": "Stockholms län",
+    "ort": "Märsta",
+    "tatortKod": "0191TC102"
+  },
+  "sjobo/osm-182384144": {
+    "kommun": "Lund",
+    "kommunKod": "1281",
+    "lan": "Skåne län",
+    "ort": "Revinge",
+    "tatortKod": "1281TB106"
+  },
+  "sjobo/sjobo-aktivitetspark-boulebana": {
+    "kommun": "Sjöbo",
+    "kommunKod": "1265",
+    "lan": "Skåne län",
+    "ort": "Sjöbo",
+    "tatortKod": "1265TC105"
+  },
+  "skelleftea/alund-byagard-boule": {
+    "kommun": "Skellefteå",
+    "kommunKod": "2482",
+    "lan": "Västerbottens län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "skelleftea/osm-202956084": {
+    "kommun": "Skellefteå",
+    "kommunKod": "2482",
+    "lan": "Västerbottens län",
+    "ort": "Skellefteå",
+    "tatortKod": "2482TC119"
+  },
+  "skelleftea/osm-365175383": {
+    "kommun": "Skellefteå",
+    "kommunKod": "2482",
+    "lan": "Västerbottens län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "skelleftea/osm-436724052": {
+    "kommun": "Skellefteå",
+    "kommunKod": "2482",
+    "lan": "Västerbottens län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "skelleftea/osm-551973076": {
+    "kommun": "Skellefteå",
+    "kommunKod": "2482",
+    "lan": "Västerbottens län",
+    "ort": "Skellefteå",
+    "tatortKod": "2482TC119"
+  },
+  "skelleftea/skogslekparken-sjungande-dalen-boule": {
+    "kommun": "Skellefteå",
+    "kommunKod": "2482",
+    "lan": "Västerbottens län",
+    "ort": "Skellefteå",
+    "tatortKod": "2482TC119"
+  },
+  "smedjebacken/barkevallen": {
+    "kommun": "Smedjebacken",
+    "kommunKod": "2061",
+    "lan": "Dalarnas län",
+    "ort": "Söderbärke",
+    "tatortKod": "2061TB104"
+  },
+  "smedjebacken/harnas-ip": {
+    "kommun": "Smedjebacken",
+    "kommunKod": "2061",
+    "lan": "Dalarnas län",
+    "ort": "",
+    "tatortKod": "2085TC110"
+  },
+  "smedjebacken/heros": {
+    "kommun": "Smedjebacken",
+    "kommunKod": "2061",
+    "lan": "Dalarnas län",
+    "ort": "Smedjebacken",
+    "tatortKod": "2061TC103"
+  },
+  "smedjebacken/osm-678115514": {
+    "kommun": "Smedjebacken",
+    "kommunKod": "2061",
+    "lan": "Dalarnas län",
+    "ort": "Smedjebacken",
+    "tatortKod": "2061TC103"
+  },
+  "solleftea/erstaparken-boulebana": {
+    "kommun": "Sollefteå",
+    "kommunKod": "2283",
+    "lan": "Västernorrlands län",
+    "ort": "Långsele",
+    "tatortKod": "2283TB103"
+  },
+  "solleftea/helgum-boulebana": {
+    "kommun": "Sollefteå",
+    "kommunKod": "2283",
+    "lan": "Västernorrlands län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "solleftea/nipanomradet-boulebana": {
+    "kommun": "Sollefteå",
+    "kommunKod": "2283",
+    "lan": "Västernorrlands län",
+    "ort": "Sollefteå",
+    "tatortKod": "2283TC107"
+  },
+  "solleftea/stadsparken-boulebana": {
+    "kommun": "Sollefteå",
+    "kommunKod": "2283",
+    "lan": "Västernorrlands län",
+    "ort": "Sollefteå",
+    "tatortKod": "2283TC107"
+  },
+  "sollentuna/edsbergs-sportfalt-boulebana": {
+    "kommun": "Sollentuna",
+    "kommunKod": "0163",
+    "lan": "Stockholms län",
+    "ort": "",
+    "tatortKod": "0163TC103"
+  },
+  "sollentuna/osm-1060576187": {
+    "kommun": "Järfälla",
+    "kommunKod": "0123",
+    "lan": "Stockholms län",
+    "ort": "",
+    "tatortKod": "0180TC101"
+  },
+  "sollentuna/osm-10937037125": {
+    "kommun": "Vallentuna",
+    "kommunKod": "0115",
+    "lan": "Stockholms län",
+    "ort": "Vallentuna",
+    "tatortKod": "0115TC108"
+  },
+  "sollentuna/osm-1163710966": {
+    "kommun": "Upplands Väsby",
+    "kommunKod": "0114",
+    "lan": "Stockholms län",
+    "ort": "",
+    "tatortKod": "0163TC103"
+  },
+  "sollentuna/osm-127608667": {
+    "kommun": "Stockholm",
+    "kommunKod": "0180",
+    "lan": "Stockholms län",
+    "ort": "Stockholm",
+    "tatortKod": "0180TC101"
+  },
+  "sollentuna/osm-1315929020": {
+    "kommun": "Vallentuna",
+    "kommunKod": "0115",
+    "lan": "Stockholms län",
+    "ort": "Vallentuna",
+    "tatortKod": "0115TC108"
+  },
+  "sollentuna/osm-136866939": {
+    "kommun": "Järfälla",
+    "kommunKod": "0123",
+    "lan": "Stockholms län",
+    "ort": "",
+    "tatortKod": "0180TC101"
+  },
+  "sollentuna/osm-1536252721": {
+    "kommun": "Järfälla",
+    "kommunKod": "0123",
+    "lan": "Stockholms län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "sollentuna/osm-174581234": {
+    "kommun": "Danderyd",
+    "kommunKod": "0162",
+    "lan": "Stockholms län",
+    "ort": "",
+    "tatortKod": "0180TC101"
+  },
+  "sollentuna/osm-204239674": {
+    "kommun": "Stockholm",
+    "kommunKod": "0180",
+    "lan": "Stockholms län",
+    "ort": "",
+    "tatortKod": "0163TC103"
+  },
+  "sollentuna/osm-315771316": {
+    "kommun": "Vallentuna",
+    "kommunKod": "0115",
+    "lan": "Stockholms län",
+    "ort": "Vallentuna",
+    "tatortKod": "0115TC108"
+  },
+  "sollentuna/osm-344339015": {
+    "kommun": "Järfälla",
+    "kommunKod": "0123",
+    "lan": "Stockholms län",
+    "ort": "",
+    "tatortKod": "0180TC101"
+  },
+  "sollentuna/osm-490582062": {
+    "kommun": "Sollentuna",
+    "kommunKod": "0163",
+    "lan": "Stockholms län",
+    "ort": "",
+    "tatortKod": "0163TC103"
+  },
+  "sollentuna/osm-571475685": {
+    "kommun": "Täby",
+    "kommunKod": "0160",
+    "lan": "Stockholms län",
+    "ort": "",
+    "tatortKod": "0115TC108"
+  },
+  "sollentuna/osm-662903642": {
+    "kommun": "Upplands Väsby",
+    "kommunKod": "0114",
+    "lan": "Stockholms län",
+    "ort": "",
+    "tatortKod": "0163TC103"
+  },
+  "sollentuna/osm-678897330": {
+    "kommun": "Upplands Väsby",
+    "kommunKod": "0114",
+    "lan": "Stockholms län",
+    "ort": "",
+    "tatortKod": "0163TC103"
+  },
+  "sollentuna/osm-718416092": {
+    "kommun": "Järfälla",
+    "kommunKod": "0123",
+    "lan": "Stockholms län",
+    "ort": "",
+    "tatortKod": "0180TC101"
+  },
+  "sollentuna/osm-734429270": {
+    "kommun": "Sollentuna",
+    "kommunKod": "0163",
+    "lan": "Stockholms län",
+    "ort": "",
+    "tatortKod": "0163TC103"
+  },
+  "sollentuna/osm-748787166": {
+    "kommun": "Järfälla",
+    "kommunKod": "0123",
+    "lan": "Stockholms län",
+    "ort": "",
+    "tatortKod": "0180TC101"
+  },
+  "sollentuna/osm-752936600": {
+    "kommun": "Järfälla",
+    "kommunKod": "0123",
+    "lan": "Stockholms län",
+    "ort": "",
+    "tatortKod": "0180TC101"
+  },
+  "sollentuna/osm-822949333": {
+    "kommun": "Sollentuna",
+    "kommunKod": "0163",
+    "lan": "Stockholms län",
+    "ort": "",
+    "tatortKod": "0163TC103"
+  },
+  "sollentuna/osm-843466983": {
+    "kommun": "Täby",
+    "kommunKod": "0160",
+    "lan": "Stockholms län",
+    "ort": "",
+    "tatortKod": "0115TC108"
+  },
+  "sollentuna/osm-9609128794": {
+    "kommun": "Danderyd",
+    "kommunKod": "0162",
+    "lan": "Stockholms län",
+    "ort": "",
+    "tatortKod": "0180TC101"
+  },
+  "sollentuna/tegelhagens-gronomrade-boulebana": {
+    "kommun": "Sundbyberg",
+    "kommunKod": "0183",
+    "lan": "Stockholms län",
+    "ort": "",
+    "tatortKod": "0163TC103"
+  },
+  "solna/bakom-olle-olsson-huset-bouleplan": {
+    "kommun": "Solna",
+    "kommunKod": "0184",
+    "lan": "Stockholms län",
+    "ort": "",
+    "tatortKod": "0180TC101"
+  },
+  "solna/byparken-bouleplaner": {
+    "kommun": "Solna",
+    "kommunKod": "0184",
+    "lan": "Stockholms län",
+    "ort": "",
+    "tatortKod": "0180TC101"
+  },
+  "solna/hagalund-vattentornet-bouleplan": {
+    "kommun": "Solna",
+    "kommunKod": "0184",
+    "lan": "Stockholms län",
+    "ort": "",
+    "tatortKod": "0180TC101"
+  },
+  "solna/osm-1069183402": {
+    "kommun": "Stockholm",
+    "kommunKod": "0180",
+    "lan": "Stockholms län",
+    "ort": "Stockholm",
+    "tatortKod": "0180TC101"
+  },
+  "solna/osm-138634763": {
+    "kommun": "Stockholm",
+    "kommunKod": "0180",
+    "lan": "Stockholms län",
+    "ort": "Stockholm",
+    "tatortKod": "0180TC101"
+  },
+  "solna/osm-1395322917": {
+    "kommun": "Solna",
+    "kommunKod": "0184",
+    "lan": "Stockholms län",
+    "ort": "",
+    "tatortKod": "0180TC101"
+  },
+  "solna/osm-1458527284": {
+    "kommun": "Sundbyberg",
+    "kommunKod": "0183",
+    "lan": "Stockholms län",
+    "ort": "",
+    "tatortKod": "0180TC101"
+  },
+  "solna/osm-1515389597": {
+    "kommun": "Sundbyberg",
+    "kommunKod": "0183",
+    "lan": "Stockholms län",
+    "ort": "",
+    "tatortKod": "0180TC101"
+  },
+  "solna/osm-155447172": {
+    "kommun": "Solna",
+    "kommunKod": "0184",
+    "lan": "Stockholms län",
+    "ort": "",
+    "tatortKod": "0180TC101"
+  },
+  "solna/osm-328466324": {
+    "kommun": "Solna",
+    "kommunKod": "0184",
+    "lan": "Stockholms län",
+    "ort": "",
+    "tatortKod": "0180TC101"
+  },
+  "solna/osm-38157084": {
+    "kommun": "Stockholm",
+    "kommunKod": "0180",
+    "lan": "Stockholms län",
+    "ort": "Stockholm",
+    "tatortKod": "0180TC101"
+  },
+  "solna/osm-443030839": {
+    "kommun": "Stockholm",
+    "kommunKod": "0180",
+    "lan": "Stockholms län",
+    "ort": "Stockholm",
+    "tatortKod": "0180TC101"
+  },
+  "solna/osm-553033961": {
+    "kommun": "Stockholm",
+    "kommunKod": "0180",
+    "lan": "Stockholms län",
+    "ort": "Stockholm",
+    "tatortKod": "0180TC101"
+  },
+  "solna/osm-602700212": {
+    "kommun": "Solna",
+    "kommunKod": "0184",
+    "lan": "Stockholms län",
+    "ort": "",
+    "tatortKod": "0180TC101"
+  },
+  "solna/osm-608654590": {
+    "kommun": "Stockholm",
+    "kommunKod": "0180",
+    "lan": "Stockholms län",
+    "ort": "Stockholm",
+    "tatortKod": "0180TC101"
+  },
+  "solna/osm-683743391": {
+    "kommun": "Solna",
+    "kommunKod": "0184",
+    "lan": "Stockholms län",
+    "ort": "",
+    "tatortKod": "0180TC101"
+  },
+  "solna/osm-758396271": {
+    "kommun": "Solna",
+    "kommunKod": "0184",
+    "lan": "Stockholms län",
+    "ort": "",
+    "tatortKod": "0180TC101"
+  },
+  "solna/osm-776092400": {
+    "kommun": "Stockholm",
+    "kommunKod": "0180",
+    "lan": "Stockholms län",
+    "ort": "Stockholm",
+    "tatortKod": "0180TC101"
+  },
+  "solna/vasalundshallen-bouleplan": {
+    "kommun": "Solna",
+    "kommunKod": "0184",
+    "lan": "Stockholms län",
+    "ort": "",
+    "tatortKod": "0180TC101"
+  },
+  "stockholm/alvsborgsparken": {
+    "kommun": "Stockholm",
+    "kommunKod": "0180",
+    "lan": "Stockholms län",
+    "ort": "Stockholm",
+    "tatortKod": "0180TC101"
+  },
+  "stockholm/arstaliden": {
+    "kommun": "Stockholm",
+    "kommunKod": "0180",
+    "lan": "Stockholms län",
+    "ort": "Stockholm",
+    "tatortKod": "0180TC101"
+  },
+  "stockholm/bjorksundsslingan": {
+    "kommun": "Stockholm",
+    "kommunKod": "0180",
+    "lan": "Stockholms län",
+    "ort": "Stockholm",
+    "tatortKod": "0180TC101"
+  },
+  "stockholm/bjorns-tradgard": {
+    "kommun": "Stockholm",
+    "kommunKod": "0180",
+    "lan": "Stockholms län",
+    "ort": "Stockholm",
+    "tatortKod": "0180TC101"
+  },
+  "stockholm/blasutparken": {
+    "kommun": "Stockholm",
+    "kommunKod": "0180",
+    "lan": "Stockholms län",
+    "ort": "Stockholm",
+    "tatortKod": "0180TC101"
+  },
+  "stockholm/dalbotten": {
+    "kommun": "Stockholm",
+    "kommunKod": "0180",
+    "lan": "Stockholms län",
+    "ort": "Stockholm",
+    "tatortKod": "0180TC101"
+  },
+  "stockholm/enskedefaltet": {
+    "kommun": "Stockholm",
+    "kommunKod": "0180",
+    "lan": "Stockholms län",
+    "ort": "Stockholm",
+    "tatortKod": "0180TC101"
+  },
+  "stockholm/flatenbadet": {
+    "kommun": "Stockholm",
+    "kommunKod": "0180",
+    "lan": "Stockholms län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "stockholm/gotaforsvagen": {
+    "kommun": "Stockholm",
+    "kommunKod": "0180",
+    "lan": "Stockholms län",
+    "ort": "Stockholm",
+    "tatortKod": "0180TC101"
+  },
+  "stockholm/gransatra-satradalsparken": {
+    "kommun": "Stockholm",
+    "kommunKod": "0180",
+    "lan": "Stockholms län",
+    "ort": "Stockholm",
+    "tatortKod": "0180TC101"
+  },
+  "stockholm/grynkvarnsparken": {
+    "kommun": "Stockholm",
+    "kommunKod": "0180",
+    "lan": "Stockholms län",
+    "ort": "Stockholm",
+    "tatortKod": "0180TC101"
+  },
+  "stockholm/lindeparken": {
+    "kommun": "Stockholm",
+    "kommunKod": "0180",
+    "lan": "Stockholms län",
+    "ort": "Stockholm",
+    "tatortKod": "0180TC101"
+  },
+  "stockholm/minneberg": {
+    "kommun": "Stockholm",
+    "kommunKod": "0180",
+    "lan": "Stockholms län",
+    "ort": "Stockholm",
+    "tatortKod": "0180TC101"
+  },
+  "stockholm/olympiaplan": {
+    "kommun": "Stockholm",
+    "kommunKod": "0180",
+    "lan": "Stockholms län",
+    "ort": "Stockholm",
+    "tatortKod": "0180TC101"
+  },
+  "stockholm/osm-1049742529": {
+    "kommun": "Stockholm",
+    "kommunKod": "0180",
+    "lan": "Stockholms län",
+    "ort": "Stockholm",
+    "tatortKod": "0180TC101"
+  },
+  "stockholm/osm-1205851276": {
+    "kommun": "Stockholm",
+    "kommunKod": "0180",
+    "lan": "Stockholms län",
+    "ort": "Stockholm",
+    "tatortKod": "0180TC101"
+  },
+  "stockholm/osm-1253275293": {
+    "kommun": "Stockholm",
+    "kommunKod": "0180",
+    "lan": "Stockholms län",
+    "ort": "Stockholm",
+    "tatortKod": "0180TC101"
+  },
+  "stockholm/osm-127409439": {
+    "kommun": "Stockholm",
+    "kommunKod": "0180",
+    "lan": "Stockholms län",
+    "ort": "Stockholm",
+    "tatortKod": "0180TC101"
+  },
+  "stockholm/osm-13758761": {
+    "kommun": "Stockholm",
+    "kommunKod": "0180",
+    "lan": "Stockholms län",
+    "ort": "Stockholm",
+    "tatortKod": "0180TC101"
+  },
+  "stockholm/osm-1414619895": {
+    "kommun": "Stockholm",
+    "kommunKod": "0180",
+    "lan": "Stockholms län",
+    "ort": "Stockholm",
+    "tatortKod": "0180TC101"
+  },
+  "stockholm/osm-1430043920": {
+    "kommun": "Huddinge",
+    "kommunKod": "0126",
+    "lan": "Stockholms län",
+    "ort": "",
+    "tatortKod": "0180TC101"
+  },
+  "stockholm/osm-232381117": {
+    "kommun": "Stockholm",
+    "kommunKod": "0180",
+    "lan": "Stockholms län",
+    "ort": "Stockholm",
+    "tatortKod": "0180TC101"
+  },
+  "stockholm/osm-310364870": {
+    "kommun": "Stockholm",
+    "kommunKod": "0180",
+    "lan": "Stockholms län",
+    "ort": "Stockholm",
+    "tatortKod": "0180TC101"
+  },
+  "stockholm/osm-310364915": {
+    "kommun": "Stockholm",
+    "kommunKod": "0180",
+    "lan": "Stockholms län",
+    "ort": "Stockholm",
+    "tatortKod": "0180TC101"
+  },
+  "stockholm/osm-377754697": {
+    "kommun": "Stockholm",
+    "kommunKod": "0180",
+    "lan": "Stockholms län",
+    "ort": "Stockholm",
+    "tatortKod": "0180TC101"
+  },
+  "stockholm/osm-42038914": {
+    "kommun": "Stockholm",
+    "kommunKod": "0180",
+    "lan": "Stockholms län",
+    "ort": "Stockholm",
+    "tatortKod": "0180TC101"
+  },
+  "stockholm/osm-422647245": {
+    "kommun": "Stockholm",
+    "kommunKod": "0180",
+    "lan": "Stockholms län",
+    "ort": "Stockholm",
+    "tatortKod": "0180TC101"
+  },
+  "stockholm/osm-42374763": {
+    "kommun": "Stockholm",
+    "kommunKod": "0180",
+    "lan": "Stockholms län",
+    "ort": "Stockholm",
+    "tatortKod": "0180TC101"
+  },
+  "stockholm/osm-493761488": {
+    "kommun": "Stockholm",
+    "kommunKod": "0180",
+    "lan": "Stockholms län",
+    "ort": "Stockholm",
+    "tatortKod": "0180TC101"
+  },
+  "stockholm/osm-549406069": {
+    "kommun": "Stockholm",
+    "kommunKod": "0180",
+    "lan": "Stockholms län",
+    "ort": "Stockholm",
+    "tatortKod": "0180TC101"
+  },
+  "stockholm/osm-6575035221": {
+    "kommun": "Stockholm",
+    "kommunKod": "0180",
+    "lan": "Stockholms län",
+    "ort": "Stockholm",
+    "tatortKod": "0180TC101"
+  },
+  "stockholm/osm-751731571": {
+    "kommun": "Stockholm",
+    "kommunKod": "0180",
+    "lan": "Stockholms län",
+    "ort": "Stockholm",
+    "tatortKod": "0180TC101"
+  },
+  "stockholm/osm-765972308": {
+    "kommun": "Stockholm",
+    "kommunKod": "0180",
+    "lan": "Stockholms län",
+    "ort": "Stockholm",
+    "tatortKod": "0180TC101"
+  },
+  "stockholm/osm-772949911": {
+    "kommun": "Stockholm",
+    "kommunKod": "0180",
+    "lan": "Stockholms län",
+    "ort": "Stockholm",
+    "tatortKod": "0180TC101"
+  },
+  "stockholm/osm-95422996": {
+    "kommun": "Huddinge",
+    "kommunKod": "0126",
+    "lan": "Stockholms län",
+    "ort": "",
+    "tatortKod": "0180TC101"
+  },
+  "stockholm/osm-9784891344": {
+    "kommun": "Stockholm",
+    "kommunKod": "0180",
+    "lan": "Stockholms län",
+    "ort": "Stockholm",
+    "tatortKod": "0180TC101"
+  },
+  "stockholm/osm-980565931": {
+    "kommun": "Stockholm",
+    "kommunKod": "0180",
+    "lan": "Stockholms län",
+    "ort": "Stockholm",
+    "tatortKod": "0180TC101"
+  },
+  "stockholm/ostbergahojden": {
+    "kommun": "Stockholm",
+    "kommunKod": "0180",
+    "lan": "Stockholms län",
+    "ort": "Stockholm",
+    "tatortKod": "0180TC101"
+  },
+  "stockholm/sodermalmsallen": {
+    "kommun": "Stockholm",
+    "kommunKod": "0180",
+    "lan": "Stockholms län",
+    "ort": "Stockholm",
+    "tatortKod": "0180TC101"
+  },
+  "stockholm/spanga-kronofogdevagen": {
+    "kommun": "Stockholm",
+    "kommunKod": "0180",
+    "lan": "Stockholms län",
+    "ort": "Stockholm",
+    "tatortKod": "0180TC101"
+  },
+  "stockholm/stamparken": {
+    "kommun": "Stockholm",
+    "kommunKod": "0180",
+    "lan": "Stockholms län",
+    "ort": "Stockholm",
+    "tatortKod": "0180TC101"
+  },
+  "stockholm/teaterparken": {
+    "kommun": "Stockholm",
+    "kommunKod": "0180",
+    "lan": "Stockholms län",
+    "ort": "Stockholm",
+    "tatortKod": "0180TC101"
+  },
+  "stockholm/vallingby-kanngjutargrand": {
+    "kommun": "Stockholm",
+    "kommunKod": "0180",
+    "lan": "Stockholms län",
+    "ort": "Stockholm",
+    "tatortKod": "0180TC101"
+  },
+  "stockholm/vasaparken": {
+    "kommun": "Stockholm",
+    "kommunKod": "0180",
+    "lan": "Stockholms län",
+    "ort": "Stockholm",
+    "tatortKod": "0180TC101"
+  },
+  "stockholm/vippan": {
+    "kommun": "Stockholm",
+    "kommunKod": "0180",
+    "lan": "Stockholms län",
+    "ort": "Stockholm",
+    "tatortKod": "0180TC101"
+  },
+  "strangnas/larslunda-sport-och-fritidscenter-boulebana": {
+    "kommun": "Strängnäs",
+    "kommunKod": "0486",
+    "lan": "Södermanlands län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "strangnas/osm-1308638338": {
+    "kommun": "Strängnäs",
+    "kommunKod": "0486",
+    "lan": "Södermanlands län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "strangnas/osm-144390991": {
+    "kommun": "Strängnäs",
+    "kommunKod": "0486",
+    "lan": "Södermanlands län",
+    "ort": "Strängnäs",
+    "tatortKod": "0486TC109"
+  },
+  "strangnas/osm-1547426546": {
+    "kommun": "Strängnäs",
+    "kommunKod": "0486",
+    "lan": "Södermanlands län",
+    "ort": "Merlänna",
+    "tatortKod": "0486TB107"
+  },
+  "strangnas/osm-209759155": {
+    "kommun": "Strängnäs",
+    "kommunKod": "0486",
+    "lan": "Södermanlands län",
+    "ort": "Stallarholmen",
+    "tatortKod": "0486TB108"
+  },
+  "strangnas/visholmen-boulebana": {
+    "kommun": "Strängnäs",
+    "kommunKod": "0486",
+    "lan": "Södermanlands län",
+    "ort": "Strängnäs",
+    "tatortKod": "0486TC109"
+  },
+  "sundsvall/granloholm-boulebanor": {
+    "kommun": "Sundsvall",
+    "kommunKod": "2281",
+    "lan": "Västernorrlands län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "sundsvall/osm-215532451": {
+    "kommun": "Sundsvall",
+    "kommunKod": "2281",
+    "lan": "Västernorrlands län",
+    "ort": "",
+    "tatortKod": "2281TC127"
+  },
+  "sundsvall/osm-219934327": {
+    "kommun": "Sundsvall",
+    "kommunKod": "2281",
+    "lan": "Västernorrlands län",
+    "ort": "Kvissleby",
+    "tatortKod": "2281TB114"
+  },
+  "sundsvall/osm-44580152": {
+    "kommun": "Sundsvall",
+    "kommunKod": "2281",
+    "lan": "Västernorrlands län",
+    "ort": "",
+    "tatortKod": "2281TC127"
+  },
+  "sundsvall/osm-619980585": {
+    "kommun": "Sundsvall",
+    "kommunKod": "2281",
+    "lan": "Västernorrlands län",
+    "ort": "Njurundabommen",
+    "tatortKod": "2281TB120"
+  },
+  "svalov/artillerigatan-boulebanor": {
+    "kommun": "Svalöv",
+    "kommunKod": "1214",
+    "lan": "Skåne län",
+    "ort": "Svalöv",
+    "tatortKod": "1214TC104"
+  },
+  "svalov/billeberga-boulebanor": {
+    "kommun": "Svalöv",
+    "kommunKod": "1214",
+    "lan": "Skåne län",
+    "ort": "Billeberga",
+    "tatortKod": "1214TB101"
+  },
+  "svalov/kagerod-boulebanor": {
+    "kommun": "Svalöv",
+    "kommunKod": "1214",
+    "lan": "Skåne län",
+    "ort": "Kågeröd",
+    "tatortKod": "1214TB102"
+  },
+  "svalov/osm-234111925": {
+    "kommun": "Klippan",
+    "kommunKod": "1276",
+    "lan": "Skåne län",
+    "ort": "Ljungbyhed",
+    "tatortKod": "1276TB103"
+  },
+  "svalov/osm-25590666": {
+    "kommun": "Eslöv",
+    "kommunKod": "1285",
+    "lan": "Skåne län",
+    "ort": "Stockamöllan",
+    "tatortKod": "1285TB111"
+  },
+  "svalov/osm-977944215": {
+    "kommun": "Kävlinge",
+    "kommunKod": "1261",
+    "lan": "Skåne län",
+    "ort": "Kävlinge",
+    "tatortKod": "1261TC107"
+  },
+  "svalov/rostanga-boulebanor": {
+    "kommun": "Svalöv",
+    "kommunKod": "1214",
+    "lan": "Skåne län",
+    "ort": "Röstånga",
+    "tatortKod": "1214TB103"
+  },
+  "svalov/tagarp-fritidsgarden-boulebanor": {
+    "kommun": "Svalöv",
+    "kommunKod": "1214",
+    "lan": "Skåne län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "svalov/teckomatorp-torgskolan-boulebanor": {
+    "kommun": "Svalöv",
+    "kommunKod": "1214",
+    "lan": "Skåne län",
+    "ort": "Teckomatorp",
+    "tatortKod": "1214TB105"
+  },
+  "timra/arenaomradet-boule": {
+    "kommun": "Timrå",
+    "kommunKod": "2262",
+    "lan": "Västernorrlands län",
+    "ort": "",
+    "tatortKod": "2281TC127"
+  },
+  "timra/bergeforsen-boule": {
+    "kommun": "Timrå",
+    "kommunKod": "2262",
+    "lan": "Västernorrlands län",
+    "ort": "",
+    "tatortKod": "2281TC127"
+  },
+  "timra/ljustorp-boule": {
+    "kommun": "Timrå",
+    "kommunKod": "2262",
+    "lan": "Västernorrlands län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "timra/osm-974966648": {
+    "kommun": "Sundsvall",
+    "kommunKod": "2281",
+    "lan": "Västernorrlands län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "timra/skonviksberget-boule": {
+    "kommun": "Sundsvall",
+    "kommunKod": "2281",
+    "lan": "Västernorrlands län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "timra/soraker-boule": {
+    "kommun": "Timrå",
+    "kommunKod": "2262",
+    "lan": "Västernorrlands län",
+    "ort": "Söråker",
+    "tatortKod": "2262TB105"
+  },
+  "torsby/torsby-skidtunnel-sportcenter-boulebana": {
+    "kommun": "Torsby",
+    "kommunKod": "1737",
+    "lan": "Värmlands län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "tranemo/grimsas-boulebanytor": {
+    "kommun": "Tranemo",
+    "kommunKod": "1452",
+    "lan": "Västra Götalands län",
+    "ort": "Grimsås",
+    "tatortKod": "1452TB103"
+  },
+  "tranemo/osm-1382112039": {
+    "kommun": "Gislaved",
+    "kommunKod": "0662",
+    "lan": "Jönköpings län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "trelleborg/generationsparken-boulebanor": {
+    "kommun": "Trelleborg",
+    "kommunKod": "1287",
+    "lan": "Skåne län",
+    "ort": "Trelleborg",
+    "tatortKod": "1287TC110"
+  },
+  "trelleborg/osm-1084175600": {
+    "kommun": "Trelleborg",
+    "kommunKod": "1287",
+    "lan": "Skåne län",
+    "ort": "Beddingestrand",
+    "tatortKod": "1287TB103"
+  },
+  "trelleborg/osm-12138392792": {
+    "kommun": "Trelleborg",
+    "kommunKod": "1287",
+    "lan": "Skåne län",
+    "ort": "Trelleborg",
+    "tatortKod": "1287TC110"
+  },
+  "trelleborg/osm-229072534": {
+    "kommun": "Vellinge",
+    "kommunKod": "1233",
+    "lan": "Skåne län",
+    "ort": "",
+    "tatortKod": "1233TB104"
+  },
+  "trelleborg/osm-229166826": {
+    "kommun": "Vellinge",
+    "kommunKod": "1233",
+    "lan": "Skåne län",
+    "ort": "",
+    "tatortKod": "1233TB104"
+  },
+  "trelleborg/osm-231803902": {
+    "kommun": "Vellinge",
+    "kommunKod": "1233",
+    "lan": "Skåne län",
+    "ort": "",
+    "tatortKod": "1233TB104"
+  },
+  "trelleborg/osm-44405613": {
+    "kommun": "Vellinge",
+    "kommunKod": "1233",
+    "lan": "Skåne län",
+    "ort": "Vellinge",
+    "tatortKod": "1233TC108"
+  },
+  "trelleborg/osm-485878236": {
+    "kommun": "Vellinge",
+    "kommunKod": "1233",
+    "lan": "Skåne län",
+    "ort": "Vellinge",
+    "tatortKod": "1233TC108"
+  },
+  "trelleborg/osm-673224874": {
+    "kommun": "Vellinge",
+    "kommunKod": "1233",
+    "lan": "Skåne län",
+    "ort": "Vellinge",
+    "tatortKod": "1233TC108"
+  },
+  "trelleborg/osm-806511023": {
+    "kommun": "Vellinge",
+    "kommunKod": "1233",
+    "lan": "Skåne län",
+    "ort": "",
+    "tatortKod": "1233TB104"
+  },
+  "trelleborg/osm-93463301": {
+    "kommun": "Vellinge",
+    "kommunKod": "1233",
+    "lan": "Skåne län",
+    "ort": "Skanör med Falsterbo",
+    "tatortKod": "1233TB107"
+  },
+  "tyreso/amaryllisparken-bouleplaner": {
+    "kommun": "Tyresö",
+    "kommunKod": "0138",
+    "lan": "Stockholms län",
+    "ort": "",
+    "tatortKod": "0180TC101"
+  },
+  "tyreso/osm-1050848688": {
+    "kommun": "Värmdö",
+    "kommunKod": "0120",
+    "lan": "Stockholms län",
+    "ort": "",
+    "tatortKod": "0120TB108"
+  },
+  "tyreso/osm-1315974922": {
+    "kommun": "Tyresö",
+    "kommunKod": "0138",
+    "lan": "Stockholms län",
+    "ort": "",
+    "tatortKod": "0180TC101"
+  },
+  "tyreso/osm-1356382090": {
+    "kommun": "Nacka",
+    "kommunKod": "0182",
+    "lan": "Stockholms län",
+    "ort": "Saltsjöbaden",
+    "tatortKod": "0182TB106"
+  },
+  "tyreso/osm-151488229": {
+    "kommun": "Tyresö",
+    "kommunKod": "0138",
+    "lan": "Stockholms län",
+    "ort": "",
+    "tatortKod": "0180TC101"
+  },
+  "tyreso/osm-191040700": {
+    "kommun": "Värmdö",
+    "kommunKod": "0120",
+    "lan": "Stockholms län",
+    "ort": "Gustavsberg",
+    "tatortKod": "0120TC109"
+  },
+  "tyreso/osm-229439316": {
+    "kommun": "Värmdö",
+    "kommunKod": "0120",
+    "lan": "Stockholms län",
+    "ort": "Gustavsberg",
+    "tatortKod": "0120TC109"
+  },
+  "tyreso/osm-315245375": {
+    "kommun": "Värmdö",
+    "kommunKod": "0120",
+    "lan": "Stockholms län",
+    "ort": "Gustavsberg",
+    "tatortKod": "0120TC109"
+  },
+  "tyreso/osm-353873656": {
+    "kommun": "Värmdö",
+    "kommunKod": "0120",
+    "lan": "Stockholms län",
+    "ort": "Gustavsberg",
+    "tatortKod": "0120TC109"
+  },
+  "tyreso/osm-684411235": {
+    "kommun": "Värmdö",
+    "kommunKod": "0120",
+    "lan": "Stockholms län",
+    "ort": "Gustavsberg",
+    "tatortKod": "0120TC109"
+  },
+  "tyreso/osm-768163264": {
+    "kommun": "Värmdö",
+    "kommunKod": "0120",
+    "lan": "Stockholms län",
+    "ort": "Gustavsberg",
+    "tatortKod": "0120TC109"
+  },
+  "tyreso/osm-803834016": {
+    "kommun": "Tyresö",
+    "kommunKod": "0138",
+    "lan": "Stockholms län",
+    "ort": "",
+    "tatortKod": "0180TC101"
+  },
+  "tyreso/osm-870430230": {
+    "kommun": "Värmdö",
+    "kommunKod": "0120",
+    "lan": "Stockholms län",
+    "ort": "",
+    "tatortKod": "0120TB113"
+  },
+  "ulricehamn/lassalyckan-boulebanor": {
+    "kommun": "Ulricehamn",
+    "kommunKod": "1491",
+    "lan": "Västra Götalands län",
+    "ort": "Ulricehamn",
+    "tatortKod": "1491TC111"
+  },
+  "ulricehamn/osm-1234280354": {
+    "kommun": "Ulricehamn",
+    "kommunKod": "1491",
+    "lan": "Västra Götalands län",
+    "ort": "Nitta",
+    "tatortKod": "1491TB107"
+  },
+  "ulricehamn/osm-1428536021": {
+    "kommun": "Ulricehamn",
+    "kommunKod": "1491",
+    "lan": "Västra Götalands län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "umea/nordahlsvallen": {
+    "kommun": "Umeå",
+    "kommunKod": "2480",
+    "lan": "Västerbottens län",
+    "ort": "Hörnefors",
+    "tatortKod": "2480TB108"
+  },
+  "umea/nydala": {
+    "kommun": "Umeå",
+    "kommunKod": "2480",
+    "lan": "Västerbottens län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "umea/osm-121820078": {
+    "kommun": "Umeå",
+    "kommunKod": "2480",
+    "lan": "Västerbottens län",
+    "ort": "Umeå",
+    "tatortKod": "2480TC122"
+  },
+  "umea/osm-1312624212": {
+    "kommun": "Umeå",
+    "kommunKod": "2480",
+    "lan": "Västerbottens län",
+    "ort": "Umeå",
+    "tatortKod": "2480TC122"
+  },
+  "umea/osm-1312624213": {
+    "kommun": "Umeå",
+    "kommunKod": "2480",
+    "lan": "Västerbottens län",
+    "ort": "Umeå",
+    "tatortKod": "2480TC122"
+  },
+  "umea/osm-629050231": {
+    "kommun": "Umeå",
+    "kommunKod": "2480",
+    "lan": "Västerbottens län",
+    "ort": "Sävar",
+    "tatortKod": "2480TB115"
+  },
+  "umea/osm-661046620": {
+    "kommun": "Umeå",
+    "kommunKod": "2480",
+    "lan": "Västerbottens län",
+    "ort": "Umeå",
+    "tatortKod": "2480TC122"
+  },
+  "umea/osm-725947061": {
+    "kommun": "Umeå",
+    "kommunKod": "2480",
+    "lan": "Västerbottens län",
+    "ort": "Umeå",
+    "tatortKod": "2480TC122"
+  },
+  "umea/osm-837130080": {
+    "kommun": "Umeå",
+    "kommunKod": "2480",
+    "lan": "Västerbottens län",
+    "ort": "Umeå",
+    "tatortKod": "2480TC122"
+  },
+  "umea/skogsvallen": {
+    "kommun": "Umeå",
+    "kommunKod": "2480",
+    "lan": "Västerbottens län",
+    "ort": "Sävar",
+    "tatortKod": "2480TB115"
+  },
+  "umea/varvsparken": {
+    "kommun": "Umeå",
+    "kommunKod": "2480",
+    "lan": "Västerbottens län",
+    "ort": "Umeå",
+    "tatortKod": "2480TC122"
+  },
+  "upplands-bro/aktivitetscontainer-bro-centrum-boulebana": {
+    "kommun": "Upplands-Bro",
+    "kommunKod": "0139",
+    "lan": "Stockholms län",
+    "ort": "Bro",
+    "tatortKod": "0139TB101"
+  },
+  "upplands-bro/bakom-malarvagen-boulebana": {
+    "kommun": "Upplands-Bro",
+    "kommunKod": "0139",
+    "lan": "Stockholms län",
+    "ort": "Bro",
+    "tatortKod": "0139TB101"
+  },
+  "upplands-bro/gamla-ip-boulebana": {
+    "kommun": "Upplands-Bro",
+    "kommunKod": "0139",
+    "lan": "Stockholms län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "upplands-bro/osm-1235088542": {
+    "kommun": "Upplands-Bro",
+    "kommunKod": "0139",
+    "lan": "Stockholms län",
+    "ort": "Rättarboda",
+    "tatortKod": "0139TB106"
+  },
+  "upplands-bro/osm-1323711549": {
+    "kommun": "Upplands-Bro",
+    "kommunKod": "0139",
+    "lan": "Stockholms län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "upplands-bro/osm-1533848420": {
+    "kommun": "Järfälla",
+    "kommunKod": "0123",
+    "lan": "Stockholms län",
+    "ort": "",
+    "tatortKod": "0180TC101"
+  },
+  "upplands-bro/osm-347261144": {
+    "kommun": "Upplands-Bro",
+    "kommunKod": "0139",
+    "lan": "Stockholms län",
+    "ort": "",
+    "tatortKod": "0139TC104"
+  },
+  "upplands-bro/osm-368109065": {
+    "kommun": "Håbo",
+    "kommunKod": "0305",
+    "lan": "Uppsala län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "upplands-bro/osm-733412472": {
+    "kommun": "Upplands-Bro",
+    "kommunKod": "0139",
+    "lan": "Stockholms län",
+    "ort": "",
+    "tatortKod": "0139TC104"
+  },
+  "upplands-bro/osm-960096519": {
+    "kommun": "Håbo",
+    "kommunKod": "0305",
+    "lan": "Uppsala län",
+    "ort": "Bålsta",
+    "tatortKod": "0305TC101"
+  },
+  "upplands-bro/prasthagsvagen-boulebana": {
+    "kommun": "Upplands-Bro",
+    "kommunKod": "0139",
+    "lan": "Stockholms län",
+    "ort": "",
+    "tatortKod": "0139TC104"
+  },
+  "uppsala/balinge-ip": {
+    "kommun": "Uppsala",
+    "kommunKod": "0380",
+    "lan": "Uppsala län",
+    "ort": "Bälinge",
+    "tatortKod": "0380TB105"
+  },
+  "uppsala/bjorkvallen": {
+    "kommun": "Uppsala",
+    "kommunKod": "0380",
+    "lan": "Uppsala län",
+    "ort": "Björklinge",
+    "tatortKod": "0380TB102"
+  },
+  "uppsala/falhagen": {
+    "kommun": "Uppsala",
+    "kommunKod": "0380",
+    "lan": "Uppsala län",
+    "ort": "Uppsala",
+    "tatortKod": "0380TC125"
+  },
+  "uppsala/hospitalstradgarden": {
+    "kommun": "Uppsala",
+    "kommunKod": "0380",
+    "lan": "Uppsala län",
+    "ort": "Uppsala",
+    "tatortKod": "0380TC125"
+  },
+  "uppsala/osm-1199261279": {
+    "kommun": "Uppsala",
+    "kommunKod": "0380",
+    "lan": "Uppsala län",
+    "ort": "Bälinge",
+    "tatortKod": "0380TB105"
+  },
+  "uppsala/osm-1313089446": {
+    "kommun": "Uppsala",
+    "kommunKod": "0380",
+    "lan": "Uppsala län",
+    "ort": "Uppsala",
+    "tatortKod": "0380TC125"
+  },
+  "uppsala/osm-1492098067": {
+    "kommun": "Uppsala",
+    "kommunKod": "0380",
+    "lan": "Uppsala län",
+    "ort": "Uppsala",
+    "tatortKod": "0380TC125"
+  },
+  "uppsala/osm-547252149": {
+    "kommun": "Uppsala",
+    "kommunKod": "0380",
+    "lan": "Uppsala län",
+    "ort": "Vänge",
+    "tatortKod": "0380TB104"
+  },
+  "uppsala/osm-594767776": {
+    "kommun": "Uppsala",
+    "kommunKod": "0380",
+    "lan": "Uppsala län",
+    "ort": "Uppsala",
+    "tatortKod": "0380TC125"
+  },
+  "uppsala/osm-719973854": {
+    "kommun": "Uppsala",
+    "kommunKod": "0380",
+    "lan": "Uppsala län",
+    "ort": "Uppsala",
+    "tatortKod": "0380TC125"
+  },
+  "uppsala/osm-721302627": {
+    "kommun": "Uppsala",
+    "kommunKod": "0380",
+    "lan": "Uppsala län",
+    "ort": "Uppsala",
+    "tatortKod": "0380TC125"
+  },
+  "uppsala/osm-721308034": {
+    "kommun": "Uppsala",
+    "kommunKod": "0380",
+    "lan": "Uppsala län",
+    "ort": "Uppsala",
+    "tatortKod": "0380TC125"
+  },
+  "uppsala/osm-799232171": {
+    "kommun": "Uppsala",
+    "kommunKod": "0380",
+    "lan": "Uppsala län",
+    "ort": "Uppsala",
+    "tatortKod": "0380TC125"
+  },
+  "uppsala/osm-83009759": {
+    "kommun": "Uppsala",
+    "kommunKod": "0380",
+    "lan": "Uppsala län",
+    "ort": "Uppsala",
+    "tatortKod": "0380TC125"
+  },
+  "uppsala/osm-884502741": {
+    "kommun": "Uppsala",
+    "kommunKod": "0380",
+    "lan": "Uppsala län",
+    "ort": "Storvreta",
+    "tatortKod": "0380TB121"
+  },
+  "uppsala/osm-97558526": {
+    "kommun": "Uppsala",
+    "kommunKod": "0380",
+    "lan": "Uppsala län",
+    "ort": "Uppsala",
+    "tatortKod": "0380TC125"
+  },
+  "uppsala/valsatraparken": {
+    "kommun": "Uppsala",
+    "kommunKod": "0380",
+    "lan": "Uppsala län",
+    "ort": "Uppsala",
+    "tatortKod": "0380TC125"
+  },
+  "vansbro/aktivitetsparken-jarnvagsgatan-boulebana": {
+    "kommun": "Vansbro",
+    "kommunKod": "2021",
+    "lan": "Dalarnas län",
+    "ort": "Vansbro",
+    "tatortKod": "2021TC105"
+  },
+  "vasteras/backby-fritidspark": {
+    "kommun": "Västerås",
+    "kommunKod": "1980",
+    "lan": "Västmanlands län",
+    "ort": "Västerås",
+    "tatortKod": "1980TC116"
+  },
+  "vasteras/ekbergaplan": {
+    "kommun": "Västerås",
+    "kommunKod": "1980",
+    "lan": "Västmanlands län",
+    "ort": "Västerås",
+    "tatortKod": "1980TC116"
+  },
+  "vasteras/osm-10089774997": {
+    "kommun": "Västerås",
+    "kommunKod": "1980",
+    "lan": "Västmanlands län",
+    "ort": "Västerås",
+    "tatortKod": "1980TC116"
+  },
+  "vasteras/osm-1173157318": {
+    "kommun": "Västerås",
+    "kommunKod": "1980",
+    "lan": "Västmanlands län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "vasteras/osm-1418382405": {
+    "kommun": "Västerås",
+    "kommunKod": "1980",
+    "lan": "Västmanlands län",
+    "ort": "Enhagen-Ekbacken",
+    "tatortKod": "1980TB104"
+  },
+  "vasteras/osm-1419197609": {
+    "kommun": "Västerås",
+    "kommunKod": "1980",
+    "lan": "Västmanlands län",
+    "ort": "Tidö-Lindö",
+    "tatortKod": "1980TB112"
+  },
+  "vasteras/osm-154038740": {
+    "kommun": "Västerås",
+    "kommunKod": "1980",
+    "lan": "Västmanlands län",
+    "ort": "Västerås",
+    "tatortKod": "1980TC116"
+  },
+  "vasteras/osm-506769233": {
+    "kommun": "Västerås",
+    "kommunKod": "1980",
+    "lan": "Västmanlands län",
+    "ort": "Västerås",
+    "tatortKod": "1980TC116"
+  },
+  "vasteras/osm-735055038": {
+    "kommun": "Västerås",
+    "kommunKod": "1980",
+    "lan": "Västmanlands län",
+    "ort": "Västerås",
+    "tatortKod": "1980TC116"
+  },
+  "vaxjo/boulehallen-arenastaden-utomhus": {
+    "kommun": "Växjö",
+    "kommunKod": "0780",
+    "lan": "Kronobergs län",
+    "ort": "Växjö",
+    "tatortKod": "0780TC110"
+  },
+  "vaxjo/osm-171791072": {
+    "kommun": "Alvesta",
+    "kommunKod": "0764",
+    "lan": "Kronobergs län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "vaxjo/osm-183267830": {
+    "kommun": "Växjö",
+    "kommunKod": "0780",
+    "lan": "Kronobergs län",
+    "ort": "Växjö",
+    "tatortKod": "0780TC110"
+  },
+  "vaxjo/osm-540197733": {
+    "kommun": "Växjö",
+    "kommunKod": "0780",
+    "lan": "Kronobergs län",
+    "ort": "Växjö",
+    "tatortKod": "0780TC110"
+  },
+  "vaxjo/osm-799590222": {
+    "kommun": "Växjö",
+    "kommunKod": "0780",
+    "lan": "Kronobergs län",
+    "ort": "Växjö",
+    "tatortKod": "0780TC110"
+  },
+  "vimmerby/osm-1192144773": {
+    "kommun": "Vimmerby",
+    "kommunKod": "0884",
+    "lan": "Kalmar län",
+    "ort": "Vimmerby",
+    "tatortKod": "0884TC107"
+  },
+  "vimmerby/osm-717309111": {
+    "kommun": "Västervik",
+    "kommunKod": "0883",
+    "lan": "Kalmar län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "vimmerby/osm-739545458": {
+    "kommun": "Vimmerby",
+    "kommunKod": "0884",
+    "lan": "Kalmar län",
+    "ort": "Vimmerby",
+    "tatortKod": "0884TC107"
+  },
+  "vimmerby/sodra-vi-boulebanor": {
+    "kommun": "Vimmerby",
+    "kommunKod": "0884",
+    "lan": "Kalmar län",
+    "ort": "Södra Vi",
+    "tatortKod": "0884TB105"
+  },
+  "vimmerby/storebro-boulebanor": {
+    "kommun": "Vimmerby",
+    "kommunKod": "0884",
+    "lan": "Kalmar län",
+    "ort": "Storebro",
+    "tatortKod": "0884TB104"
+  },
+  "ystad/marinan-smabatshamnen-boulebanor": {
+    "kommun": "Ystad",
+    "kommunKod": "1286",
+    "lan": "Skåne län",
+    "ort": "Ystad",
+    "tatortKod": "1286TC110"
+  },
+  "ystad/osm-123559496": {
+    "kommun": "Ystad",
+    "kommunKod": "1286",
+    "lan": "Skåne län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "ystad/osm-1455724005": {
+    "kommun": "Ystad",
+    "kommunKod": "1286",
+    "lan": "Skåne län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "ystad/osm-1553121274": {
+    "kommun": "Ystad",
+    "kommunKod": "1286",
+    "lan": "Skåne län",
+    "ort": "",
+    "tatortKod": ""
+  },
+  "ystad/osm-856937940": {
+    "kommun": "Ystad",
+    "kommunKod": "1286",
+    "lan": "Skåne län",
+    "ort": "",
+    "tatortKod": ""
+  }
+}
