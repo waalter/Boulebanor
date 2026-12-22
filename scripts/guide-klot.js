@@ -157,7 +157,13 @@ function renderGuide(site, jsonLdScript) {
 <meta name="theme-color" content="#f7f5f2">
 <title>${escapeHtml(GUIDE.title)}</title>
 <meta name="description" content="${escapeHtml(GUIDE.description)}">
+<link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
 <link rel="canonical" href="${url}">
 <meta property="og:type" content="article">
 <meta property="og:locale" content="sv_SE">
