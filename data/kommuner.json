@@ -1,0 +1,1745 @@
+{
+  "kalla": "SCB kommun- och länsindelning, 290 kommuner",
+  "kommuner": [
+    {
+      "kod": "0114",
+      "namn": "Upplands Väsby",
+      "lanKod": "01",
+      "lan": "Stockholms län"
+    },
+    {
+      "kod": "0115",
+      "namn": "Vallentuna",
+      "lanKod": "01",
+      "lan": "Stockholms län"
+    },
+    {
+      "kod": "0117",
+      "namn": "Österåker",
+      "lanKod": "01",
+      "lan": "Stockholms län"
+    },
+    {
+      "kod": "0120",
+      "namn": "Värmdö",
+      "lanKod": "01",
+      "lan": "Stockholms län"
+    },
+    {
+      "kod": "0123",
+      "namn": "Järfälla",
+      "lanKod": "01",
+      "lan": "Stockholms län"
+    },
+    {
+      "kod": "0125",
+      "namn": "Ekerö",
+      "lanKod": "01",
+      "lan": "Stockholms län"
+    },
+    {
+      "kod": "0126",
+      "namn": "Huddinge",
+      "lanKod": "01",
+      "lan": "Stockholms län"
+    },
+    {
+      "kod": "0127",
+      "namn": "Botkyrka",
+      "lanKod": "01",
+      "lan": "Stockholms län"
+    },
+    {
+      "kod": "0128",
+      "namn": "Salem",
+      "lanKod": "01",
+      "lan": "Stockholms län"
+    },
+    {
+      "kod": "0136",
+      "namn": "Haninge",
+      "lanKod": "01",
+      "lan": "Stockholms län"
+    },
+    {
+      "kod": "0138",
+      "namn": "Tyresö",
+      "lanKod": "01",
+      "lan": "Stockholms län"
+    },
+    {
+      "kod": "0139",
+      "namn": "Upplands-Bro",
+      "lanKod": "01",
+      "lan": "Stockholms län"
+    },
+    {
+      "kod": "0140",
+      "namn": "Nykvarn",
+      "lanKod": "01",
+      "lan": "Stockholms län"
+    },
+    {
+      "kod": "0160",
+      "namn": "Täby",
+      "lanKod": "01",
+      "lan": "Stockholms län"
+    },
+    {
+      "kod": "0162",
+      "namn": "Danderyd",
+      "lanKod": "01",
+      "lan": "Stockholms län"
+    },
+    {
+      "kod": "0163",
+      "namn": "Sollentuna",
+      "lanKod": "01",
+      "lan": "Stockholms län"
+    },
+    {
+      "kod": "0180",
+      "namn": "Stockholm",
+      "lanKod": "01",
+      "lan": "Stockholms län"
+    },
+    {
+      "kod": "0181",
+      "namn": "Södertälje",
+      "lanKod": "01",
+      "lan": "Stockholms län"
+    },
+    {
+      "kod": "0182",
+      "namn": "Nacka",
+      "lanKod": "01",
+      "lan": "Stockholms län"
+    },
+    {
+      "kod": "0183",
+      "namn": "Sundbyberg",
+      "lanKod": "01",
+      "lan": "Stockholms län"
+    },
+    {
+      "kod": "0184",
+      "namn": "Solna",
+      "lanKod": "01",
+      "lan": "Stockholms län"
+    },
+    {
+      "kod": "0186",
+      "namn": "Lidingö",
+      "lanKod": "01",
+      "lan": "Stockholms län"
+    },
+    {
+      "kod": "0187",
+      "namn": "Vaxholm",
+      "lanKod": "01",
+      "lan": "Stockholms län"
+    },
+    {
+      "kod": "0188",
+      "namn": "Norrtälje",
+      "lanKod": "01",
+      "lan": "Stockholms län"
+    },
+    {
+      "kod": "0191",
+      "namn": "Sigtuna",
+      "lanKod": "01",
+      "lan": "Stockholms län"
+    },
+    {
+      "kod": "0192",
+      "namn": "Nynäshamn",
+      "lanKod": "01",
+      "lan": "Stockholms län"
+    },
+    {
+      "kod": "0305",
+      "namn": "Håbo",
+      "lanKod": "03",
+      "lan": "Uppsala län"
+    },
+    {
+      "kod": "0319",
+      "namn": "Älvkarleby",
+      "lanKod": "03",
+      "lan": "Uppsala län"
+    },
+    {
+      "kod": "0330",
+      "namn": "Knivsta",
+      "lanKod": "03",
+      "lan": "Uppsala län"
+    },
+    {
+      "kod": "0331",
+      "namn": "Heby",
+      "lanKod": "03",
+      "lan": "Uppsala län"
+    },
+    {
+      "kod": "0360",
+      "namn": "Tierp",
+      "lanKod": "03",
+      "lan": "Uppsala län"
+    },
+    {
+      "kod": "0380",
+      "namn": "Uppsala",
+      "lanKod": "03",
+      "lan": "Uppsala län"
+    },
+    {
+      "kod": "0381",
+      "namn": "Enköping",
+      "lanKod": "03",
+      "lan": "Uppsala län"
+    },
+    {
+      "kod": "0382",
+      "namn": "Östhammar",
+      "lanKod": "03",
+      "lan": "Uppsala län"
+    },
+    {
+      "kod": "0428",
+      "namn": "Vingåker",
+      "lanKod": "04",
+      "lan": "Södermanlands län"
+    },
+    {
+      "kod": "0461",
+      "namn": "Gnesta",
+      "lanKod": "04",
+      "lan": "Södermanlands län"
+    },
+    {
+      "kod": "0480",
+      "namn": "Nyköping",
+      "lanKod": "04",
+      "lan": "Södermanlands län"
+    },
+    {
+      "kod": "0481",
+      "namn": "Oxelösund",
+      "lanKod": "04",
+      "lan": "Södermanlands län"
+    },
+    {
+      "kod": "0482",
+      "namn": "Flen",
+      "lanKod": "04",
+      "lan": "Södermanlands län"
+    },
+    {
+      "kod": "0483",
+      "namn": "Katrineholm",
+      "lanKod": "04",
+      "lan": "Södermanlands län"
+    },
+    {
+      "kod": "0484",
+      "namn": "Eskilstuna",
+      "lanKod": "04",
+      "lan": "Södermanlands län"
+    },
+    {
+      "kod": "0486",
+      "namn": "Strängnäs",
+      "lanKod": "04",
+      "lan": "Södermanlands län"
+    },
+    {
+      "kod": "0488",
+      "namn": "Trosa",
+      "lanKod": "04",
+      "lan": "Södermanlands län"
+    },
+    {
+      "kod": "0509",
+      "namn": "Ödeshög",
+      "lanKod": "05",
+      "lan": "Östergötlands län"
+    },
+    {
+      "kod": "0512",
+      "namn": "Ydre",
+      "lanKod": "05",
+      "lan": "Östergötlands län"
+    },
+    {
+      "kod": "0513",
+      "namn": "Kinda",
+      "lanKod": "05",
+      "lan": "Östergötlands län"
+    },
+    {
+      "kod": "0560",
+      "namn": "Boxholm",
+      "lanKod": "05",
+      "lan": "Östergötlands län"
+    },
+    {
+      "kod": "0561",
+      "namn": "Åtvidaberg",
+      "lanKod": "05",
+      "lan": "Östergötlands län"
+    },
+    {
+      "kod": "0562",
+      "namn": "Finspång",
+      "lanKod": "05",
+      "lan": "Östergötlands län"
+    },
+    {
+      "kod": "0563",
+      "namn": "Valdemarsvik",
+      "lanKod": "05",
+      "lan": "Östergötlands län"
+    },
+    {
+      "kod": "0580",
+      "namn": "Linköping",
+      "lanKod": "05",
+      "lan": "Östergötlands län"
+    },
+    {
+      "kod": "0581",
+      "namn": "Norrköping",
+      "lanKod": "05",
+      "lan": "Östergötlands län"
+    },
+    {
+      "kod": "0582",
+      "namn": "Söderköping",
+      "lanKod": "05",
+      "lan": "Östergötlands län"
+    },
+    {
+      "kod": "0583",
+      "namn": "Motala",
+      "lanKod": "05",
+      "lan": "Östergötlands län"
+    },
+    {
+      "kod": "0584",
+      "namn": "Vadstena",
+      "lanKod": "05",
+      "lan": "Östergötlands län"
+    },
+    {
+      "kod": "0586",
+      "namn": "Mjölby",
+      "lanKod": "05",
+      "lan": "Östergötlands län"
+    },
+    {
+      "kod": "0604",
+      "namn": "Aneby",
+      "lanKod": "06",
+      "lan": "Jönköpings län"
+    },
+    {
+      "kod": "0617",
+      "namn": "Gnosjö",
+      "lanKod": "06",
+      "lan": "Jönköpings län"
+    },
+    {
+      "kod": "0642",
+      "namn": "Mullsjö",
+      "lanKod": "06",
+      "lan": "Jönköpings län"
+    },
+    {
+      "kod": "0643",
+      "namn": "Habo",
+      "lanKod": "06",
+      "lan": "Jönköpings län"
+    },
+    {
+      "kod": "0662",
+      "namn": "Gislaved",
+      "lanKod": "06",
+      "lan": "Jönköpings län"
+    },
+    {
+      "kod": "0665",
+      "namn": "Vaggeryd",
+      "lanKod": "06",
+      "lan": "Jönköpings län"
+    },
+    {
+      "kod": "0680",
+      "namn": "Jönköping",
+      "lanKod": "06",
+      "lan": "Jönköpings län"
+    },
+    {
+      "kod": "0682",
+      "namn": "Nässjö",
+      "lanKod": "06",
+      "lan": "Jönköpings län"
+    },
+    {
+      "kod": "0683",
+      "namn": "Värnamo",
+      "lanKod": "06",
+      "lan": "Jönköpings län"
+    },
+    {
+      "kod": "0684",
+      "namn": "Sävsjö",
+      "lanKod": "06",
+      "lan": "Jönköpings län"
+    },
+    {
+      "kod": "0685",
+      "namn": "Vetlanda",
+      "lanKod": "06",
+      "lan": "Jönköpings län"
+    },
+    {
+      "kod": "0686",
+      "namn": "Eksjö",
+      "lanKod": "06",
+      "lan": "Jönköpings län"
+    },
+    {
+      "kod": "0687",
+      "namn": "Tranås",
+      "lanKod": "06",
+      "lan": "Jönköpings län"
+    },
+    {
+      "kod": "0760",
+      "namn": "Uppvidinge",
+      "lanKod": "07",
+      "lan": "Kronobergs län"
+    },
+    {
+      "kod": "0761",
+      "namn": "Lessebo",
+      "lanKod": "07",
+      "lan": "Kronobergs län"
+    },
+    {
+      "kod": "0763",
+      "namn": "Tingsryd",
+      "lanKod": "07",
+      "lan": "Kronobergs län"
+    },
+    {
+      "kod": "0764",
+      "namn": "Alvesta",
+      "lanKod": "07",
+      "lan": "Kronobergs län"
+    },
+    {
+      "kod": "0765",
+      "namn": "Älmhult",
+      "lanKod": "07",
+      "lan": "Kronobergs län"
+    },
+    {
+      "kod": "0767",
+      "namn": "Markaryd",
+      "lanKod": "07",
+      "lan": "Kronobergs län"
+    },
+    {
+      "kod": "0780",
+      "namn": "Växjö",
+      "lanKod": "07",
+      "lan": "Kronobergs län"
+    },
+    {
+      "kod": "0781",
+      "namn": "Ljungby",
+      "lanKod": "07",
+      "lan": "Kronobergs län"
+    },
+    {
+      "kod": "0821",
+      "namn": "Högsby",
+      "lanKod": "08",
+      "lan": "Kalmar län"
+    },
+    {
+      "kod": "0834",
+      "namn": "Torsås",
+      "lanKod": "08",
+      "lan": "Kalmar län"
+    },
+    {
+      "kod": "0840",
+      "namn": "Mörbylånga",
+      "lanKod": "08",
+      "lan": "Kalmar län"
+    },
+    {
+      "kod": "0860",
+      "namn": "Hultsfred",
+      "lanKod": "08",
+      "lan": "Kalmar län"
+    },
+    {
+      "kod": "0861",
+      "namn": "Mönsterås",
+      "lanKod": "08",
+      "lan": "Kalmar län"
+    },
+    {
+      "kod": "0862",
+      "namn": "Emmaboda",
+      "lanKod": "08",
+      "lan": "Kalmar län"
+    },
+    {
+      "kod": "0880",
+      "namn": "Kalmar",
+      "lanKod": "08",
+      "lan": "Kalmar län"
+    },
+    {
+      "kod": "0881",
+      "namn": "Nybro",
+      "lanKod": "08",
+      "lan": "Kalmar län"
+    },
+    {
+      "kod": "0882",
+      "namn": "Oskarshamn",
+      "lanKod": "08",
+      "lan": "Kalmar län"
+    },
+    {
+      "kod": "0883",
+      "namn": "Västervik",
+      "lanKod": "08",
+      "lan": "Kalmar län"
+    },
+    {
+      "kod": "0884",
+      "namn": "Vimmerby",
+      "lanKod": "08",
+      "lan": "Kalmar län"
+    },
+    {
+      "kod": "0885",
+      "namn": "Borgholm",
+      "lanKod": "08",
+      "lan": "Kalmar län"
+    },
+    {
+      "kod": "0980",
+      "namn": "Gotland",
+      "lanKod": "09",
+      "lan": "Gotlands län"
+    },
+    {
+      "kod": "1060",
+      "namn": "Olofström",
+      "lanKod": "10",
+      "lan": "Blekinge län"
+    },
+    {
+      "kod": "1080",
+      "namn": "Karlskrona",
+      "lanKod": "10",
+      "lan": "Blekinge län"
+    },
+    {
+      "kod": "1081",
+      "namn": "Ronneby",
+      "lanKod": "10",
+      "lan": "Blekinge län"
+    },
+    {
+      "kod": "1082",
+      "namn": "Karlshamn",
+      "lanKod": "10",
+      "lan": "Blekinge län"
+    },
+    {
+      "kod": "1083",
+      "namn": "Sölvesborg",
+      "lanKod": "10",
+      "lan": "Blekinge län"
+    },
+    {
+      "kod": "1214",
+      "namn": "Svalöv",
+      "lanKod": "12",
+      "lan": "Skåne län"
+    },
+    {
+      "kod": "1230",
+      "namn": "Staffanstorp",
+      "lanKod": "12",
+      "lan": "Skåne län"
+    },
+    {
+      "kod": "1231",
+      "namn": "Burlöv",
+      "lanKod": "12",
+      "lan": "Skåne län"
+    },
+    {
+      "kod": "1233",
+      "namn": "Vellinge",
+      "lanKod": "12",
+      "lan": "Skåne län"
+    },
+    {
+      "kod": "1256",
+      "namn": "Östra Göinge",
+      "lanKod": "12",
+      "lan": "Skåne län"
+    },
+    {
+      "kod": "1257",
+      "namn": "Örkelljunga",
+      "lanKod": "12",
+      "lan": "Skåne län"
+    },
+    {
+      "kod": "1260",
+      "namn": "Bjuv",
+      "lanKod": "12",
+      "lan": "Skåne län"
+    },
+    {
+      "kod": "1261",
+      "namn": "Kävlinge",
+      "lanKod": "12",
+      "lan": "Skåne län"
+    },
+    {
+      "kod": "1262",
+      "namn": "Lomma",
+      "lanKod": "12",
+      "lan": "Skåne län"
+    },
+    {
+      "kod": "1263",
+      "namn": "Svedala",
+      "lanKod": "12",
+      "lan": "Skåne län"
+    },
+    {
+      "kod": "1264",
+      "namn": "Skurup",
+      "lanKod": "12",
+      "lan": "Skåne län"
+    },
+    {
+      "kod": "1265",
+      "namn": "Sjöbo",
+      "lanKod": "12",
+      "lan": "Skåne län"
+    },
+    {
+      "kod": "1266",
+      "namn": "Hörby",
+      "lanKod": "12",
+      "lan": "Skåne län"
+    },
+    {
+      "kod": "1267",
+      "namn": "Höör",
+      "lanKod": "12",
+      "lan": "Skåne län"
+    },
+    {
+      "kod": "1270",
+      "namn": "Tomelilla",
+      "lanKod": "12",
+      "lan": "Skåne län"
+    },
+    {
+      "kod": "1272",
+      "namn": "Bromölla",
+      "lanKod": "12",
+      "lan": "Skåne län"
+    },
+    {
+      "kod": "1273",
+      "namn": "Osby",
+      "lanKod": "12",
+      "lan": "Skåne län"
+    },
+    {
+      "kod": "1275",
+      "namn": "Perstorp",
+      "lanKod": "12",
+      "lan": "Skåne län"
+    },
+    {
+      "kod": "1276",
+      "namn": "Klippan",
+      "lanKod": "12",
+      "lan": "Skåne län"
+    },
+    {
+      "kod": "1277",
+      "namn": "Åstorp",
+      "lanKod": "12",
+      "lan": "Skåne län"
+    },
+    {
+      "kod": "1278",
+      "namn": "Båstad",
+      "lanKod": "12",
+      "lan": "Skåne län"
+    },
+    {
+      "kod": "1280",
+      "namn": "Malmö",
+      "lanKod": "12",
+      "lan": "Skåne län"
+    },
+    {
+      "kod": "1281",
+      "namn": "Lund",
+      "lanKod": "12",
+      "lan": "Skåne län"
+    },
+    {
+      "kod": "1282",
+      "namn": "Landskrona",
+      "lanKod": "12",
+      "lan": "Skåne län"
+    },
+    {
+      "kod": "1283",
+      "namn": "Helsingborg",
+      "lanKod": "12",
+      "lan": "Skåne län"
+    },
+    {
+      "kod": "1284",
+      "namn": "Höganäs",
+      "lanKod": "12",
+      "lan": "Skåne län"
+    },
+    {
+      "kod": "1285",
+      "namn": "Eslöv",
+      "lanKod": "12",
+      "lan": "Skåne län"
+    },
+    {
+      "kod": "1286",
+      "namn": "Ystad",
+      "lanKod": "12",
+      "lan": "Skåne län"
+    },
+    {
+      "kod": "1287",
+      "namn": "Trelleborg",
+      "lanKod": "12",
+      "lan": "Skåne län"
+    },
+    {
+      "kod": "1290",
+      "namn": "Kristianstad",
+      "lanKod": "12",
+      "lan": "Skåne län"
+    },
+    {
+      "kod": "1291",
+      "namn": "Simrishamn",
+      "lanKod": "12",
+      "lan": "Skåne län"
+    },
+    {
+      "kod": "1292",
+      "namn": "Ängelholm",
+      "lanKod": "12",
+      "lan": "Skåne län"
+    },
+    {
+      "kod": "1293",
+      "namn": "Hässleholm",
+      "lanKod": "12",
+      "lan": "Skåne län"
+    },
+    {
+      "kod": "1315",
+      "namn": "Hylte",
+      "lanKod": "13",
+      "lan": "Hallands län"
+    },
+    {
+      "kod": "1380",
+      "namn": "Halmstad",
+      "lanKod": "13",
+      "lan": "Hallands län"
+    },
+    {
+      "kod": "1381",
+      "namn": "Laholm",
+      "lanKod": "13",
+      "lan": "Hallands län"
+    },
+    {
+      "kod": "1382",
+      "namn": "Falkenberg",
+      "lanKod": "13",
+      "lan": "Hallands län"
+    },
+    {
+      "kod": "1383",
+      "namn": "Varberg",
+      "lanKod": "13",
+      "lan": "Hallands län"
+    },
+    {
+      "kod": "1384",
+      "namn": "Kungsbacka",
+      "lanKod": "13",
+      "lan": "Hallands län"
+    },
+    {
+      "kod": "1401",
+      "namn": "Härryda",
+      "lanKod": "14",
+      "lan": "Västra Götalands län"
+    },
+    {
+      "kod": "1402",
+      "namn": "Partille",
+      "lanKod": "14",
+      "lan": "Västra Götalands län"
+    },
+    {
+      "kod": "1407",
+      "namn": "Öckerö",
+      "lanKod": "14",
+      "lan": "Västra Götalands län"
+    },
+    {
+      "kod": "1415",
+      "namn": "Stenungsund",
+      "lanKod": "14",
+      "lan": "Västra Götalands län"
+    },
+    {
+      "kod": "1419",
+      "namn": "Tjörn",
+      "lanKod": "14",
+      "lan": "Västra Götalands län"
+    },
+    {
+      "kod": "1421",
+      "namn": "Orust",
+      "lanKod": "14",
+      "lan": "Västra Götalands län"
+    },
+    {
+      "kod": "1427",
+      "namn": "Sotenäs",
+      "lanKod": "14",
+      "lan": "Västra Götalands län"
+    },
+    {
+      "kod": "1430",
+      "namn": "Munkedal",
+      "lanKod": "14",
+      "lan": "Västra Götalands län"
+    },
+    {
+      "kod": "1435",
+      "namn": "Tanum",
+      "lanKod": "14",
+      "lan": "Västra Götalands län"
+    },
+    {
+      "kod": "1438",
+      "namn": "Dals-Ed",
+      "lanKod": "14",
+      "lan": "Västra Götalands län"
+    },
+    {
+      "kod": "1439",
+      "namn": "Färgelanda",
+      "lanKod": "14",
+      "lan": "Västra Götalands län"
+    },
+    {
+      "kod": "1440",
+      "namn": "Ale",
+      "lanKod": "14",
+      "lan": "Västra Götalands län"
+    },
+    {
+      "kod": "1441",
+      "namn": "Lerum",
+      "lanKod": "14",
+      "lan": "Västra Götalands län"
+    },
+    {
+      "kod": "1442",
+      "namn": "Vårgårda",
+      "lanKod": "14",
+      "lan": "Västra Götalands län"
+    },
+    {
+      "kod": "1443",
+      "namn": "Bollebygd",
+      "lanKod": "14",
+      "lan": "Västra Götalands län"
+    },
+    {
+      "kod": "1444",
+      "namn": "Grästorp",
+      "lanKod": "14",
+      "lan": "Västra Götalands län"
+    },
+    {
+      "kod": "1445",
+      "namn": "Essunga",
+      "lanKod": "14",
+      "lan": "Västra Götalands län"
+    },
+    {
+      "kod": "1446",
+      "namn": "Karlsborg",
+      "lanKod": "14",
+      "lan": "Västra Götalands län"
+    },
+    {
+      "kod": "1447",
+      "namn": "Gullspång",
+      "lanKod": "14",
+      "lan": "Västra Götalands län"
+    },
+    {
+      "kod": "1452",
+      "namn": "Tranemo",
+      "lanKod": "14",
+      "lan": "Västra Götalands län"
+    },
+    {
+      "kod": "1460",
+      "namn": "Bengtsfors",
+      "lanKod": "14",
+      "lan": "Västra Götalands län"
+    },
+    {
+      "kod": "1461",
+      "namn": "Mellerud",
+      "lanKod": "14",
+      "lan": "Västra Götalands län"
+    },
+    {
+      "kod": "1462",
+      "namn": "Lilla Edet",
+      "lanKod": "14",
+      "lan": "Västra Götalands län"
+    },
+    {
+      "kod": "1463",
+      "namn": "Mark",
+      "lanKod": "14",
+      "lan": "Västra Götalands län"
+    },
+    {
+      "kod": "1465",
+      "namn": "Svenljunga",
+      "lanKod": "14",
+      "lan": "Västra Götalands län"
+    },
+    {
+      "kod": "1466",
+      "namn": "Herrljunga",
+      "lanKod": "14",
+      "lan": "Västra Götalands län"
+    },
+    {
+      "kod": "1470",
+      "namn": "Vara",
+      "lanKod": "14",
+      "lan": "Västra Götalands län"
+    },
+    {
+      "kod": "1471",
+      "namn": "Götene",
+      "lanKod": "14",
+      "lan": "Västra Götalands län"
+    },
+    {
+      "kod": "1472",
+      "namn": "Tibro",
+      "lanKod": "14",
+      "lan": "Västra Götalands län"
+    },
+    {
+      "kod": "1473",
+      "namn": "Töreboda",
+      "lanKod": "14",
+      "lan": "Västra Götalands län"
+    },
+    {
+      "kod": "1480",
+      "namn": "Göteborg",
+      "lanKod": "14",
+      "lan": "Västra Götalands län"
+    },
+    {
+      "kod": "1481",
+      "namn": "Mölndal",
+      "lanKod": "14",
+      "lan": "Västra Götalands län"
+    },
+    {
+      "kod": "1482",
+      "namn": "Kungälv",
+      "lanKod": "14",
+      "lan": "Västra Götalands län"
+    },
+    {
+      "kod": "1484",
+      "namn": "Lysekil",
+      "lanKod": "14",
+      "lan": "Västra Götalands län"
+    },
+    {
+      "kod": "1485",
+      "namn": "Uddevalla",
+      "lanKod": "14",
+      "lan": "Västra Götalands län"
+    },
+    {
+      "kod": "1486",
+      "namn": "Strömstad",
+      "lanKod": "14",
+      "lan": "Västra Götalands län"
+    },
+    {
+      "kod": "1487",
+      "namn": "Vänersborg",
+      "lanKod": "14",
+      "lan": "Västra Götalands län"
+    },
+    {
+      "kod": "1488",
+      "namn": "Trollhättan",
+      "lanKod": "14",
+      "lan": "Västra Götalands län"
+    },
+    {
+      "kod": "1489",
+      "namn": "Alingsås",
+      "lanKod": "14",
+      "lan": "Västra Götalands län"
+    },
+    {
+      "kod": "1490",
+      "namn": "Borås",
+      "lanKod": "14",
+      "lan": "Västra Götalands län"
+    },
+    {
+      "kod": "1491",
+      "namn": "Ulricehamn",
+      "lanKod": "14",
+      "lan": "Västra Götalands län"
+    },
+    {
+      "kod": "1492",
+      "namn": "Åmål",
+      "lanKod": "14",
+      "lan": "Västra Götalands län"
+    },
+    {
+      "kod": "1493",
+      "namn": "Mariestad",
+      "lanKod": "14",
+      "lan": "Västra Götalands län"
+    },
+    {
+      "kod": "1494",
+      "namn": "Lidköping",
+      "lanKod": "14",
+      "lan": "Västra Götalands län"
+    },
+    {
+      "kod": "1495",
+      "namn": "Skara",
+      "lanKod": "14",
+      "lan": "Västra Götalands län"
+    },
+    {
+      "kod": "1496",
+      "namn": "Skövde",
+      "lanKod": "14",
+      "lan": "Västra Götalands län"
+    },
+    {
+      "kod": "1497",
+      "namn": "Hjo",
+      "lanKod": "14",
+      "lan": "Västra Götalands län"
+    },
+    {
+      "kod": "1498",
+      "namn": "Tidaholm",
+      "lanKod": "14",
+      "lan": "Västra Götalands län"
+    },
+    {
+      "kod": "1499",
+      "namn": "Falköping",
+      "lanKod": "14",
+      "lan": "Västra Götalands län"
+    },
+    {
+      "kod": "1715",
+      "namn": "Kil",
+      "lanKod": "17",
+      "lan": "Värmlands län"
+    },
+    {
+      "kod": "1730",
+      "namn": "Eda",
+      "lanKod": "17",
+      "lan": "Värmlands län"
+    },
+    {
+      "kod": "1737",
+      "namn": "Torsby",
+      "lanKod": "17",
+      "lan": "Värmlands län"
+    },
+    {
+      "kod": "1760",
+      "namn": "Storfors",
+      "lanKod": "17",
+      "lan": "Värmlands län"
+    },
+    {
+      "kod": "1761",
+      "namn": "Hammarö",
+      "lanKod": "17",
+      "lan": "Värmlands län"
+    },
+    {
+      "kod": "1762",
+      "namn": "Munkfors",
+      "lanKod": "17",
+      "lan": "Värmlands län"
+    },
+    {
+      "kod": "1763",
+      "namn": "Forshaga",
+      "lanKod": "17",
+      "lan": "Värmlands län"
+    },
+    {
+      "kod": "1764",
+      "namn": "Grums",
+      "lanKod": "17",
+      "lan": "Värmlands län"
+    },
+    {
+      "kod": "1765",
+      "namn": "Årjäng",
+      "lanKod": "17",
+      "lan": "Värmlands län"
+    },
+    {
+      "kod": "1766",
+      "namn": "Sunne",
+      "lanKod": "17",
+      "lan": "Värmlands län"
+    },
+    {
+      "kod": "1780",
+      "namn": "Karlstad",
+      "lanKod": "17",
+      "lan": "Värmlands län"
+    },
+    {
+      "kod": "1781",
+      "namn": "Kristinehamn",
+      "lanKod": "17",
+      "lan": "Värmlands län"
+    },
+    {
+      "kod": "1782",
+      "namn": "Filipstad",
+      "lanKod": "17",
+      "lan": "Värmlands län"
+    },
+    {
+      "kod": "1783",
+      "namn": "Hagfors",
+      "lanKod": "17",
+      "lan": "Värmlands län"
+    },
+    {
+      "kod": "1784",
+      "namn": "Arvika",
+      "lanKod": "17",
+      "lan": "Värmlands län"
+    },
+    {
+      "kod": "1785",
+      "namn": "Säffle",
+      "lanKod": "17",
+      "lan": "Värmlands län"
+    },
+    {
+      "kod": "1814",
+      "namn": "Lekeberg",
+      "lanKod": "18",
+      "lan": "Örebro län"
+    },
+    {
+      "kod": "1860",
+      "namn": "Laxå",
+      "lanKod": "18",
+      "lan": "Örebro län"
+    },
+    {
+      "kod": "1861",
+      "namn": "Hallsberg",
+      "lanKod": "18",
+      "lan": "Örebro län"
+    },
+    {
+      "kod": "1862",
+      "namn": "Degerfors",
+      "lanKod": "18",
+      "lan": "Örebro län"
+    },
+    {
+      "kod": "1863",
+      "namn": "Hällefors",
+      "lanKod": "18",
+      "lan": "Örebro län"
+    },
+    {
+      "kod": "1864",
+      "namn": "Ljusnarsberg",
+      "lanKod": "18",
+      "lan": "Örebro län"
+    },
+    {
+      "kod": "1880",
+      "namn": "Örebro",
+      "lanKod": "18",
+      "lan": "Örebro län"
+    },
+    {
+      "kod": "1881",
+      "namn": "Kumla",
+      "lanKod": "18",
+      "lan": "Örebro län"
+    },
+    {
+      "kod": "1882",
+      "namn": "Askersund",
+      "lanKod": "18",
+      "lan": "Örebro län"
+    },
+    {
+      "kod": "1883",
+      "namn": "Karlskoga",
+      "lanKod": "18",
+      "lan": "Örebro län"
+    },
+    {
+      "kod": "1884",
+      "namn": "Nora",
+      "lanKod": "18",
+      "lan": "Örebro län"
+    },
+    {
+      "kod": "1885",
+      "namn": "Lindesberg",
+      "lanKod": "18",
+      "lan": "Örebro län"
+    },
+    {
+      "kod": "1904",
+      "namn": "Skinnskatteberg",
+      "lanKod": "19",
+      "lan": "Västmanlands län"
+    },
+    {
+      "kod": "1907",
+      "namn": "Surahammar",
+      "lanKod": "19",
+      "lan": "Västmanlands län"
+    },
+    {
+      "kod": "1960",
+      "namn": "Kungsör",
+      "lanKod": "19",
+      "lan": "Västmanlands län"
+    },
+    {
+      "kod": "1961",
+      "namn": "Hallstahammar",
+      "lanKod": "19",
+      "lan": "Västmanlands län"
+    },
+    {
+      "kod": "1962",
+      "namn": "Norberg",
+      "lanKod": "19",
+      "lan": "Västmanlands län"
+    },
+    {
+      "kod": "1980",
+      "namn": "Västerås",
+      "lanKod": "19",
+      "lan": "Västmanlands län"
+    },
+    {
+      "kod": "1981",
+      "namn": "Sala",
+      "lanKod": "19",
+      "lan": "Västmanlands län"
+    },
+    {
+      "kod": "1982",
+      "namn": "Fagersta",
+      "lanKod": "19",
+      "lan": "Västmanlands län"
+    },
+    {
+      "kod": "1983",
+      "namn": "Köping",
+      "lanKod": "19",
+      "lan": "Västmanlands län"
+    },
+    {
+      "kod": "1984",
+      "namn": "Arboga",
+      "lanKod": "19",
+      "lan": "Västmanlands län"
+    },
+    {
+      "kod": "2021",
+      "namn": "Vansbro",
+      "lanKod": "20",
+      "lan": "Dalarnas län"
+    },
+    {
+      "kod": "2023",
+      "namn": "Malung-Sälen",
+      "lanKod": "20",
+      "lan": "Dalarnas län"
+    },
+    {
+      "kod": "2026",
+      "namn": "Gagnef",
+      "lanKod": "20",
+      "lan": "Dalarnas län"
+    },
+    {
+      "kod": "2029",
+      "namn": "Leksand",
+      "lanKod": "20",
+      "lan": "Dalarnas län"
+    },
+    {
+      "kod": "2031",
+      "namn": "Rättvik",
+      "lanKod": "20",
+      "lan": "Dalarnas län"
+    },
+    {
+      "kod": "2034",
+      "namn": "Orsa",
+      "lanKod": "20",
+      "lan": "Dalarnas län"
+    },
+    {
+      "kod": "2039",
+      "namn": "Älvdalen",
+      "lanKod": "20",
+      "lan": "Dalarnas län"
+    },
+    {
+      "kod": "2061",
+      "namn": "Smedjebacken",
+      "lanKod": "20",
+      "lan": "Dalarnas län"
+    },
+    {
+      "kod": "2062",
+      "namn": "Mora",
+      "lanKod": "20",
+      "lan": "Dalarnas län"
+    },
+    {
+      "kod": "2080",
+      "namn": "Falun",
+      "lanKod": "20",
+      "lan": "Dalarnas län"
+    },
+    {
+      "kod": "2081",
+      "namn": "Borlänge",
+      "lanKod": "20",
+      "lan": "Dalarnas län"
+    },
+    {
+      "kod": "2082",
+      "namn": "Säter",
+      "lanKod": "20",
+      "lan": "Dalarnas län"
+    },
+    {
+      "kod": "2083",
+      "namn": "Hedemora",
+      "lanKod": "20",
+      "lan": "Dalarnas län"
+    },
+    {
+      "kod": "2084",
+      "namn": "Avesta",
+      "lanKod": "20",
+      "lan": "Dalarnas län"
+    },
+    {
+      "kod": "2085",
+      "namn": "Ludvika",
+      "lanKod": "20",
+      "lan": "Dalarnas län"
+    },
+    {
+      "kod": "2101",
+      "namn": "Ockelbo",
+      "lanKod": "21",
+      "lan": "Gävleborgs län"
+    },
+    {
+      "kod": "2104",
+      "namn": "Hofors",
+      "lanKod": "21",
+      "lan": "Gävleborgs län"
+    },
+    {
+      "kod": "2121",
+      "namn": "Ovanåker",
+      "lanKod": "21",
+      "lan": "Gävleborgs län"
+    },
+    {
+      "kod": "2132",
+      "namn": "Nordanstig",
+      "lanKod": "21",
+      "lan": "Gävleborgs län"
+    },
+    {
+      "kod": "2161",
+      "namn": "Ljusdal",
+      "lanKod": "21",
+      "lan": "Gävleborgs län"
+    },
+    {
+      "kod": "2180",
+      "namn": "Gävle",
+      "lanKod": "21",
+      "lan": "Gävleborgs län"
+    },
+    {
+      "kod": "2181",
+      "namn": "Sandviken",
+      "lanKod": "21",
+      "lan": "Gävleborgs län"
+    },
+    {
+      "kod": "2182",
+      "namn": "Söderhamn",
+      "lanKod": "21",
+      "lan": "Gävleborgs län"
+    },
+    {
+      "kod": "2183",
+      "namn": "Bollnäs",
+      "lanKod": "21",
+      "lan": "Gävleborgs län"
+    },
+    {
+      "kod": "2184",
+      "namn": "Hudiksvall",
+      "lanKod": "21",
+      "lan": "Gävleborgs län"
+    },
+    {
+      "kod": "2260",
+      "namn": "Ånge",
+      "lanKod": "22",
+      "lan": "Västernorrlands län"
+    },
+    {
+      "kod": "2262",
+      "namn": "Timrå",
+      "lanKod": "22",
+      "lan": "Västernorrlands län"
+    },
+    {
+      "kod": "2280",
+      "namn": "Härnösand",
+      "lanKod": "22",
+      "lan": "Västernorrlands län"
+    },
+    {
+      "kod": "2281",
+      "namn": "Sundsvall",
+      "lanKod": "22",
+      "lan": "Västernorrlands län"
+    },
+    {
+      "kod": "2282",
+      "namn": "Kramfors",
+      "lanKod": "22",
+      "lan": "Västernorrlands län"
+    },
+    {
+      "kod": "2283",
+      "namn": "Sollefteå",
+      "lanKod": "22",
+      "lan": "Västernorrlands län"
+    },
+    {
+      "kod": "2284",
+      "namn": "Örnsköldsvik",
+      "lanKod": "22",
+      "lan": "Västernorrlands län"
+    },
+    {
+      "kod": "2303",
+      "namn": "Ragunda",
+      "lanKod": "23",
+      "lan": "Jämtlands län"
+    },
+    {
+      "kod": "2305",
+      "namn": "Bräcke",
+      "lanKod": "23",
+      "lan": "Jämtlands län"
+    },
+    {
+      "kod": "2309",
+      "namn": "Krokom",
+      "lanKod": "23",
+      "lan": "Jämtlands län"
+    },
+    {
+      "kod": "2313",
+      "namn": "Strömsund",
+      "lanKod": "23",
+      "lan": "Jämtlands län"
+    },
+    {
+      "kod": "2321",
+      "namn": "Åre",
+      "lanKod": "23",
+      "lan": "Jämtlands län"
+    },
+    {
+      "kod": "2326",
+      "namn": "Berg",
+      "lanKod": "23",
+      "lan": "Jämtlands län"
+    },
+    {
+      "kod": "2361",
+      "namn": "Härjedalen",
+      "lanKod": "23",
+      "lan": "Jämtlands län"
+    },
+    {
+      "kod": "2380",
+      "namn": "Östersund",
+      "lanKod": "23",
+      "lan": "Jämtlands län"
+    },
+    {
+      "kod": "2401",
+      "namn": "Nordmaling",
+      "lanKod": "24",
+      "lan": "Västerbottens län"
+    },
+    {
+      "kod": "2403",
+      "namn": "Bjurholm",
+      "lanKod": "24",
+      "lan": "Västerbottens län"
+    },
+    {
+      "kod": "2404",
+      "namn": "Vindeln",
+      "lanKod": "24",
+      "lan": "Västerbottens län"
+    },
+    {
+      "kod": "2409",
+      "namn": "Robertsfors",
+      "lanKod": "24",
+      "lan": "Västerbottens län"
+    },
+    {
+      "kod": "2417",
+      "namn": "Norsjö",
+      "lanKod": "24",
+      "lan": "Västerbottens län"
+    },
+    {
+      "kod": "2418",
+      "namn": "Malå",
+      "lanKod": "24",
+      "lan": "Västerbottens län"
+    },
+    {
+      "kod": "2421",
+      "namn": "Storuman",
+      "lanKod": "24",
+      "lan": "Västerbottens län"
+    },
+    {
+      "kod": "2422",
+      "namn": "Sorsele",
+      "lanKod": "24",
+      "lan": "Västerbottens län"
+    },
+    {
+      "kod": "2425",
+      "namn": "Dorotea",
+      "lanKod": "24",
+      "lan": "Västerbottens län"
+    },
+    {
+      "kod": "2460",
+      "namn": "Vännäs",
+      "lanKod": "24",
+      "lan": "Västerbottens län"
+    },
+    {
+      "kod": "2462",
+      "namn": "Vilhelmina",
+      "lanKod": "24",
+      "lan": "Västerbottens län"
+    },
+    {
+      "kod": "2463",
+      "namn": "Åsele",
+      "lanKod": "24",
+      "lan": "Västerbottens län"
+    },
+    {
+      "kod": "2480",
+      "namn": "Umeå",
+      "lanKod": "24",
+      "lan": "Västerbottens län"
+    },
+    {
+      "kod": "2481",
+      "namn": "Lycksele",
+      "lanKod": "24",
+      "lan": "Västerbottens län"
+    },
+    {
+      "kod": "2482",
+      "namn": "Skellefteå",
+      "lanKod": "24",
+      "lan": "Västerbottens län"
+    },
+    {
+      "kod": "2505",
+      "namn": "Arvidsjaur",
+      "lanKod": "25",
+      "lan": "Norrbottens län"
+    },
+    {
+      "kod": "2506",
+      "namn": "Arjeplog",
+      "lanKod": "25",
+      "lan": "Norrbottens län"
+    },
+    {
+      "kod": "2510",
+      "namn": "Jokkmokk",
+      "lanKod": "25",
+      "lan": "Norrbottens län"
+    },
+    {
+      "kod": "2513",
+      "namn": "Överkalix",
+      "lanKod": "25",
+      "lan": "Norrbottens län"
+    },
+    {
+      "kod": "2514",
+      "namn": "Kalix",
+      "lanKod": "25",
+      "lan": "Norrbottens län"
+    },
+    {
+      "kod": "2518",
+      "namn": "Övertorneå",
+      "lanKod": "25",
+      "lan": "Norrbottens län"
+    },
+    {
+      "kod": "2521",
+      "namn": "Pajala",
+      "lanKod": "25",
+      "lan": "Norrbottens län"
+    },
+    {
+      "kod": "2523",
+      "namn": "Gällivare",
+      "lanKod": "25",
+      "lan": "Norrbottens län"
+    },
+    {
+      "kod": "2560",
+      "namn": "Älvsbyn",
+      "lanKod": "25",
+      "lan": "Norrbottens län"
+    },
+    {
+      "kod": "2580",
+      "namn": "Luleå",
+      "lanKod": "25",
+      "lan": "Norrbottens län"
+    },
+    {
+      "kod": "2581",
+      "namn": "Piteå",
+      "lanKod": "25",
+      "lan": "Norrbottens län"
+    },
+    {
+      "kod": "2582",
+      "namn": "Boden",
+      "lanKod": "25",
+      "lan": "Norrbottens län"
+    },
+    {
+      "kod": "2583",
+      "namn": "Haparanda",
+      "lanKod": "25",
+      "lan": "Norrbottens län"
+    },
+    {
+      "kod": "2584",
+      "namn": "Kiruna",
+      "lanKod": "25",
+      "lan": "Norrbottens län"
+    }
+  ]
+}
