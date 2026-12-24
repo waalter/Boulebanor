@@ -92,23 +92,28 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <main>
 <h1>Boulebanor i Kvissleby</h1>
 <p class="sub">kommunen Sundsvall, Västernorrlands län.</p>
+<div class="explorer">
 <dialog open id="local-map" aria-label="Karta över banor i Kvissleby">
 <div class="map-bar"><strong>1 bana</strong><button type="button" aria-expanded="false" aria-controls="map-view" hidden>Visa karta i helskärm</button></div>
 <div id="map-view" hidden></div>
 <p role="status">Se banor och koordinater i listan nedan.</p>
 </dialog>
-<p class="aeo">I Kvissleby finns 1 gratis, allmän boulebana utomhus. Alla har grusunderlag där underlaget är angivet.</p>
-<p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
-<h2>Kommunen</h2>
-<p>Fler banor finns på sidan för <a href="/boulebanor/sundsvall/">kommunen Sundsvall</a>.</p>
-<h2>Banorna i Kvissleby</h2>
-<ol class="courts">
+<section class="results" aria-labelledby="results-title">
+<h2 id="results-title">Banorna i Kvissleby</h2>
+<ol class="courts" tabindex="0" aria-labelledby="results-title">
 <li id="osm-219934327" data-lat="62.296506" data-lng="17.392178">
 <h3>Boulevarden</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>62.296506, 17.392178</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/219934327" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=sundsvall%2Fosm-219934327">Visa på kartan</a>
 </li>
 </ol>
+</section>
+</div>
+<div class="details">
+<p class="aeo">I Kvissleby finns 1 gratis, allmän boulebana utomhus. Alla har grusunderlag där underlaget är angivet.</p>
+<p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
+<h2>Kommunen</h2>
+<p>Fler banor finns på sidan för <a href="/boulebanor/sundsvall/">kommunen Sundsvall</a>.</p>
 <h2>Närliggande sidor</h2>
 <p class="near"><a href="/boulebanor/njurundabommen/">Njurundabommen</a><a href="/boulebanor/soraker/">Söråker</a><a href="/boulebanor/harnosand/">Härnösand</a><a href="/boulebanor/stromsbruk/">Strömsbruk</a></p>
 <h2>Vanliga frågor</h2>
@@ -120,6 +125,7 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 </div>
 <h2>Välja bouleklot</h2>
 <p>Ska du köpa klot? Läs <a href="/guide/valja-bouleklot/">guiden om vilka bouleklot du ska välja</a>.</p>
+</div>
 </main>
 <footer class="foot">
 <a href="/">Till startsidan</a>

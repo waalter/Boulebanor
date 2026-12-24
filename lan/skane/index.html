@@ -92,17 +92,15 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <main>
 <h1>Boulebanor i Skåne län</h1>
 
+<div class="explorer">
 <dialog open id="local-map" aria-label="Karta över banor i Skåne län">
 <div class="map-bar"><strong>132 banor</strong><button type="button" aria-expanded="false" aria-controls="map-view" hidden>Visa karta i helskärm</button></div>
 <div id="map-view" hidden></div>
 <p role="status">Se banor och koordinater i listan nedan.</p>
 </dialog>
-<p class="aeo">I Skåne län finns 132 gratis, allmänna boulebanor utomhus i 24 kommuner. Flest banor finns i Malmö, Helsingborg, Lund. 97 av 132 har grusunderlag.</p>
-<p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
-<h2>Kommuner i Skåne län</h2>
-<p class="near"><a href="/boulebanor/bastad/">Båstad</a><a href="/boulebanor/eslov/">Eslöv</a><a href="/boulebanor/helsingborg/">Helsingborg</a><a href="/boulebanor/hassleholm/">Hässleholm</a><a href="/boulebanor/hoganas/">Höganäs</a><a href="/boulebanor/horby/">Hörby</a><a href="/boulebanor/hoor/">Höör</a><a href="/boulebanor/klippan/">Klippan</a><a href="/boulebanor/kristianstad/">Kristianstad</a><a href="/boulebanor/kavlinge/">Kävlinge</a><a href="/boulebanor/lomma/">Lomma</a><a href="/boulebanor/lund/">Lund</a><a href="/boulebanor/malmo/">Malmö</a><a href="/boulebanor/simrishamn/">Simrishamn</a><a href="/boulebanor/sjobo/">Sjöbo</a><a href="/boulebanor/staffanstorp/">Staffanstorp</a><a href="/boulebanor/svalov/">Svalöv</a><a href="/boulebanor/svedala/">Svedala</a><a href="/boulebanor/tomelilla/">Tomelilla</a><a href="/boulebanor/trelleborg/">Trelleborg</a><a href="/boulebanor/vellinge/">Vellinge</a><a href="/boulebanor/ystad/">Ystad</a><a href="/boulebanor/angelholm/">Ängelholm</a><a href="/boulebanor/ostra-goinge/">Östra Göinge</a></p>
-<h2>Banorna i Skåne län</h2>
-<ol class="courts">
+<section class="results" aria-labelledby="results-title">
+<h2 id="results-title">Banorna i Skåne län</h2>
+<ol class="courts" tabindex="0" aria-labelledby="results-title">
 <li id="almtorget" data-lat="55.576737" data-lng="13.023279">
 <h3>Almtorget boulebana</h3>
 <p class="addr">Almtorget</p>
@@ -871,6 +869,13 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <a class="map" href="/?bana=osm-ovriga%2Fosm-852048301">Visa på kartan</a>
 </li>
 </ol>
+</section>
+</div>
+<div class="details">
+<p class="aeo">I Skåne län finns 132 gratis, allmänna boulebanor utomhus i 24 kommuner. Flest banor finns i Malmö, Helsingborg, Lund. 97 av 132 har grusunderlag.</p>
+<p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
+<h2>Kommuner i Skåne län</h2>
+<p class="near"><a href="/boulebanor/bastad/">Båstad</a><a href="/boulebanor/eslov/">Eslöv</a><a href="/boulebanor/helsingborg/">Helsingborg</a><a href="/boulebanor/hassleholm/">Hässleholm</a><a href="/boulebanor/hoganas/">Höganäs</a><a href="/boulebanor/horby/">Hörby</a><a href="/boulebanor/hoor/">Höör</a><a href="/boulebanor/klippan/">Klippan</a><a href="/boulebanor/kristianstad/">Kristianstad</a><a href="/boulebanor/kavlinge/">Kävlinge</a><a href="/boulebanor/lomma/">Lomma</a><a href="/boulebanor/lund/">Lund</a><a href="/boulebanor/malmo/">Malmö</a><a href="/boulebanor/simrishamn/">Simrishamn</a><a href="/boulebanor/sjobo/">Sjöbo</a><a href="/boulebanor/staffanstorp/">Staffanstorp</a><a href="/boulebanor/svalov/">Svalöv</a><a href="/boulebanor/svedala/">Svedala</a><a href="/boulebanor/tomelilla/">Tomelilla</a><a href="/boulebanor/trelleborg/">Trelleborg</a><a href="/boulebanor/vellinge/">Vellinge</a><a href="/boulebanor/ystad/">Ystad</a><a href="/boulebanor/angelholm/">Ängelholm</a><a href="/boulebanor/ostra-goinge/">Östra Göinge</a></p>
 <h2>Närliggande sidor</h2>
 <p class="near"><a href="/lan/blekinge/">Blekinge län</a><a href="/lan/hallands/">Hallands län</a><a href="/lan/kronobergs/">Kronobergs län</a><a href="/lan/jonkopings/">Jönköpings län</a></p>
 <h2>Vanliga frågor</h2>
@@ -882,6 +887,7 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 </div>
 <h2>Välja bouleklot</h2>
 <p>Ska du köpa klot? Läs <a href="/guide/valja-bouleklot/">guiden om vilka bouleklot du ska välja</a>.</p>
+</div>
 </main>
 <footer class="foot">
 <a href="/">Till startsidan</a>

@@ -92,17 +92,15 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <main>
 <h1>Boulebanor i Luleå</h1>
 <p class="sub">Norrbottens län. Samlingssida för orterna i kommunen.</p>
+<div class="explorer">
 <dialog open id="local-map" aria-label="Karta över banor i Luleå">
 <div class="map-bar"><strong>3 banor</strong><button type="button" aria-expanded="false" aria-controls="map-view" hidden>Visa karta i helskärm</button></div>
 <div id="map-view" hidden></div>
 <p role="status">Se banor och koordinater i listan nedan.</p>
 </dialog>
-<p class="aeo">I kommunen Luleå finns 3 gratis, allmänna boulebanor utomhus. Banorna ligger bland annat i Bensbyn. Alla har grusunderlag där underlaget är angivet.</p>
-<p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
-<h2>Orter i kommunen Luleå</h2>
-<p class="near"><a href="/boulebanor/bensbyn/">Bensbyn</a></p>
-<h2>Banorna i Luleå</h2>
-<ol class="courts">
+<section class="results" aria-labelledby="results-title">
+<h2 id="results-title">Banorna i Luleå</h2>
+<ol class="courts" tabindex="0" aria-labelledby="results-title">
 <li id="aktivitetsplats-bensbyn-boulebana" data-lat="65.639826" data-lng="22.239666">
 <h3>Aktivitetsplats Bensbyn – boulebana</h3>
 <p class="addr">Bensbyn</p>
@@ -121,6 +119,13 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <a class="map" href="/?bana=lulea%2Fmorobadet-boulebana">Visa på kartan</a>
 </li>
 </ol>
+</section>
+</div>
+<div class="details">
+<p class="aeo">I kommunen Luleå finns 3 gratis, allmänna boulebanor utomhus. Banorna ligger bland annat i Bensbyn. Alla har grusunderlag där underlaget är angivet.</p>
+<p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
+<h2>Orter i kommunen Luleå</h2>
+<p class="near"><a href="/boulebanor/bensbyn/">Bensbyn</a></p>
 <h2>Närliggande sidor</h2>
 <p class="near"><a href="/boulebanor/pitea/">Piteå</a><a href="/boulebanor/kalix/">Kalix</a><a href="/boulebanor/boden/">Boden</a><a href="/boulebanor/skelleftea/">Skellefteå</a></p>
 <h2>Vanliga frågor</h2>
@@ -132,6 +137,7 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 </div>
 <h2>Välja bouleklot</h2>
 <p>Ska du köpa klot? Läs <a href="/guide/valja-bouleklot/">guiden om vilka bouleklot du ska välja</a>.</p>
+</div>
 </main>
 <footer class="foot">
 <a href="/">Till startsidan</a>

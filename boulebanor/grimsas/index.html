@@ -92,17 +92,15 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <main>
 <h1>Boulebanor i Grimsås</h1>
 <p class="sub">kommunen Tranemo, Västra Götalands län.</p>
+<div class="explorer">
 <dialog open id="local-map" aria-label="Karta över banor i Grimsås">
 <div class="map-bar"><strong>1 bana</strong><button type="button" aria-expanded="false" aria-controls="map-view" hidden>Visa karta i helskärm</button></div>
 <div id="map-view" hidden></div>
 <p role="status">Se banor och koordinater i listan nedan.</p>
 </dialog>
-<p class="aeo">I Grimsås finns 1 gratis, allmän boulebana utomhus. Alla har grusunderlag där underlaget är angivet.</p>
-<p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
-<h2>Kommunen</h2>
-<p>Fler banor finns på sidan för <a href="/boulebanor/tranemo/">kommunen Tranemo</a>.</p>
-<h2>Banorna i Grimsås</h2>
-<ol class="courts">
+<section class="results" aria-labelledby="results-title">
+<h2 id="results-title">Banorna i Grimsås</h2>
+<ol class="courts" tabindex="0" aria-labelledby="results-title">
 <li id="grimsas-boulebanytor" data-lat="57.484848" data-lng="13.551954">
 <h3>Grimsås – boulebanytor</h3>
 <p class="addr">Grimsås</p>
@@ -110,6 +108,13 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <a class="map" href="/?bana=tranemo%2Fgrimsas-boulebanytor">Visa på kartan</a>
 </li>
 </ol>
+</section>
+</div>
+<div class="details">
+<p class="aeo">I Grimsås finns 1 gratis, allmän boulebana utomhus. Alla har grusunderlag där underlaget är angivet.</p>
+<p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
+<h2>Kommunen</h2>
+<p>Fler banor finns på sidan för <a href="/boulebanor/tranemo/">kommunen Tranemo</a>.</p>
 <h2>Närliggande sidor</h2>
 <p class="near"><a href="/boulebanor/gislaved/">Gislaved</a><a href="/boulebanor/ostra-frolunda/">Östra Frölunda</a><a href="/boulebanor/vaggeryd/">Vaggeryd</a><a href="/boulebanor/taberg/">Taberg</a></p>
 <h2>Vanliga frågor</h2>
@@ -121,6 +126,7 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 </div>
 <h2>Välja bouleklot</h2>
 <p>Ska du köpa klot? Läs <a href="/guide/valja-bouleklot/">guiden om vilka bouleklot du ska välja</a>.</p>
+</div>
 </main>
 <footer class="foot">
 <a href="/">Till startsidan</a>

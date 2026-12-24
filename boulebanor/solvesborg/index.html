@@ -92,16 +92,15 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <main>
 <h1>Boulebanor i Sölvesborg</h1>
 <p class="sub">Orten och kommunen Sölvesborg, Blekinge län.</p>
+<div class="explorer">
 <dialog open id="local-map" aria-label="Karta över banor i Sölvesborg">
 <div class="map-bar"><strong>2 banor</strong><button type="button" aria-expanded="false" aria-controls="map-view" hidden>Visa karta i helskärm</button></div>
 <div id="map-view" hidden></div>
 <p role="status">Se banor och koordinater i listan nedan.</p>
 </dialog>
-<p class="aeo">I Sölvesborg finns 2 gratis, allmänna boulebanor utomhus. Sidan gäller både orten och kommunen Sölvesborg. Alla har grusunderlag där underlaget är angivet.</p>
-<p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
-
-<h2>Banorna i Sölvesborg</h2>
-<ol class="courts">
+<section class="results" aria-labelledby="results-title">
+<h2 id="results-title">Banorna i Sölvesborg</h2>
+<ol class="courts" tabindex="0" aria-labelledby="results-title">
 <li id="osm-1050591123" data-lat="56.049618" data-lng="14.553878">
 <h3>Boulebana i Sölvesborg</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>56.049618, 14.553878</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1050591123" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
@@ -113,6 +112,12 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <a class="map" href="/?bana=osm-ovriga%2Fosm-62036435">Visa på kartan</a>
 </li>
 </ol>
+</section>
+</div>
+<div class="details">
+<p class="aeo">I Sölvesborg finns 2 gratis, allmänna boulebanor utomhus. Sidan gäller både orten och kommunen Sölvesborg. Alla har grusunderlag där underlaget är angivet.</p>
+<p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
+
 <h2>Närliggande sidor</h2>
 <p class="near"><a href="/boulebanor/kristianstad/">Kristianstad</a><a href="/boulebanor/karlshamn/">Karlshamn</a><a href="/boulebanor/olofstrom/">Olofström</a><a href="/boulebanor/ostra-goinge/">Östra Göinge</a></p>
 <h2>Vanliga frågor</h2>
@@ -124,6 +129,7 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 </div>
 <h2>Välja bouleklot</h2>
 <p>Ska du köpa klot? Läs <a href="/guide/valja-bouleklot/">guiden om vilka bouleklot du ska välja</a>.</p>
+</div>
 </main>
 <footer class="foot">
 <a href="/">Till startsidan</a>

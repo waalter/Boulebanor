@@ -92,17 +92,15 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <main>
 <h1>Boulebanor i Halmstad</h1>
 <p class="sub">Hallands län. Samlingssida för orterna i kommunen.</p>
+<div class="explorer">
 <dialog open id="local-map" aria-label="Karta över banor i Halmstad">
 <div class="map-bar"><strong>13 banor</strong><button type="button" aria-expanded="false" aria-controls="map-view" hidden>Visa karta i helskärm</button></div>
 <div id="map-view" hidden></div>
 <p role="status">Se banor och koordinater i listan nedan.</p>
 </dialog>
-<p class="aeo">I kommunen Halmstad finns 13 gratis, allmänna boulebanor utomhus. Banorna ligger bland annat i Gullbranna, Harplinge, Haverdal, Simlångsdalen. Alla har grusunderlag där underlaget är angivet. 1 bana är belyst.</p>
-<p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
-<h2>Orter i kommunen Halmstad</h2>
-<p class="near"><a href="/boulebanor/gullbranna/">Gullbranna</a><a href="/boulebanor/harplinge/">Harplinge</a><a href="/boulebanor/haverdal/">Haverdal</a><a href="/boulebanor/simlangsdalen/">Simlångsdalen</a><a href="/boulebanor/aled/">Åled</a></p>
-<h2>Banorna i Halmstad</h2>
-<ol class="courts">
+<section class="results" aria-labelledby="results-title">
+<h2 id="results-title">Banorna i Halmstad</h2>
+<ol class="courts" tabindex="0" aria-labelledby="results-title">
 <li id="osm-331546999" data-lat="56.65028" data-lng="12.921253">
 <h3>Boulebana nära Braxenvägen</h3>
 <p class="addr">Braxenvägen</p>
@@ -182,6 +180,13 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <a class="map" href="/?bana=halmstad%2Fstahlhallen-utomhusbanor">Visa på kartan</a>
 </li>
 </ol>
+</section>
+</div>
+<div class="details">
+<p class="aeo">I kommunen Halmstad finns 13 gratis, allmänna boulebanor utomhus. Banorna ligger bland annat i Gullbranna, Harplinge, Haverdal, Simlångsdalen. Alla har grusunderlag där underlaget är angivet. 1 bana är belyst.</p>
+<p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
+<h2>Orter i kommunen Halmstad</h2>
+<p class="near"><a href="/boulebanor/gullbranna/">Gullbranna</a><a href="/boulebanor/harplinge/">Harplinge</a><a href="/boulebanor/haverdal/">Haverdal</a><a href="/boulebanor/simlangsdalen/">Simlångsdalen</a><a href="/boulebanor/aled/">Åled</a></p>
 <h2>Närliggande sidor</h2>
 <p class="near"><a href="/boulebanor/laholm/">Laholm</a><a href="/boulebanor/falkenberg/">Falkenberg</a><a href="/boulebanor/bastad/">Båstad</a><a href="/boulebanor/angelholm/">Ängelholm</a></p>
 <h2>Vanliga frågor</h2>
@@ -193,6 +198,7 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 </div>
 <h2>Välja bouleklot</h2>
 <p>Ska du köpa klot? Läs <a href="/guide/valja-bouleklot/">guiden om vilka bouleklot du ska välja</a>.</p>
+</div>
 </main>
 <footer class="foot">
 <a href="/">Till startsidan</a>

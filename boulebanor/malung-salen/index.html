@@ -92,22 +92,27 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <main>
 <h1>Boulebanor i Malung-Sälen</h1>
 <p class="sub">Orten och kommunen Malung-Sälen, Dalarnas län.</p>
+<div class="explorer">
 <dialog open id="local-map" aria-label="Karta över banor i Malung-Sälen">
 <div class="map-bar"><strong>1 bana</strong><button type="button" aria-expanded="false" aria-controls="map-view" hidden>Visa karta i helskärm</button></div>
 <div id="map-view" hidden></div>
 <p role="status">Se banor och koordinater i listan nedan.</p>
 </dialog>
-<p class="aeo">I Malung-Sälen finns 1 gratis, allmän boulebana utomhus. Sidan gäller både orten och kommunen Malung-Sälen. Alla har grusunderlag där underlaget är angivet.</p>
-<p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
-
-<h2>Banorna i Malung-Sälen</h2>
-<ol class="courts">
+<section class="results" aria-labelledby="results-title">
+<h2 id="results-title">Banorna i Malung-Sälen</h2>
+<ol class="courts" tabindex="0" aria-labelledby="results-title">
 <li id="osm-746233251" data-lat="60.809627" data-lng="13.86174">
 <h3>Boulebana i Malung-Sälen</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>60.809627, 13.86174</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/746233251" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-746233251">Visa på kartan</a>
 </li>
 </ol>
+</section>
+</div>
+<div class="details">
+<p class="aeo">I Malung-Sälen finns 1 gratis, allmän boulebana utomhus. Sidan gäller både orten och kommunen Malung-Sälen. Alla har grusunderlag där underlaget är angivet.</p>
+<p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
+
 <h2>Närliggande sidor</h2>
 <p class="near"><a href="/boulebanor/vansbro/">Vansbro</a><a href="/boulebanor/leksand/">Leksand</a><a href="/boulebanor/rattvik/">Rättvik</a><a href="/boulebanor/hagfors/">Hagfors</a></p>
 <h2>Vanliga frågor</h2>
@@ -119,6 +124,7 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 </div>
 <h2>Välja bouleklot</h2>
 <p>Ska du köpa klot? Läs <a href="/guide/valja-bouleklot/">guiden om vilka bouleklot du ska välja</a>.</p>
+</div>
 </main>
 <footer class="foot">
 <a href="/">Till startsidan</a>

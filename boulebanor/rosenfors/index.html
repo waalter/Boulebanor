@@ -92,23 +92,28 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <main>
 <h1>Boulebanor i Rosenfors</h1>
 <p class="sub">kommunen Hultsfred, Kalmar län.</p>
+<div class="explorer">
 <dialog open id="local-map" aria-label="Karta över banor i Rosenfors">
 <div class="map-bar"><strong>1 bana</strong><button type="button" aria-expanded="false" aria-controls="map-view" hidden>Visa karta i helskärm</button></div>
 <div id="map-view" hidden></div>
 <p role="status">Se banor och koordinater i listan nedan.</p>
 </dialog>
-<p class="aeo">I Rosenfors finns 1 gratis, allmän boulebana utomhus. Alla har grusunderlag där underlaget är angivet.</p>
-<p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
-<h2>Kommunen</h2>
-<p>Fler banor finns på sidan för <a href="/boulebanor/hultsfred/">kommunen Hultsfred</a>.</p>
-<h2>Banorna i Rosenfors</h2>
-<ol class="courts">
+<section class="results" aria-labelledby="results-title">
+<h2 id="results-title">Banorna i Rosenfors</h2>
+<ol class="courts" tabindex="0" aria-labelledby="results-title">
 <li id="osm-13860078085" data-lat="57.364618" data-lng="15.8406">
 <h3>Boulebana i Hultsfred</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>57.364618, 15.8406</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/13860078085" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=hultsfred%2Fosm-13860078085">Visa på kartan</a>
 </li>
 </ol>
+</section>
+</div>
+<div class="details">
+<p class="aeo">I Rosenfors finns 1 gratis, allmän boulebana utomhus. Alla har grusunderlag där underlaget är angivet.</p>
+<p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
+<h2>Kommunen</h2>
+<p>Fler banor finns på sidan för <a href="/boulebanor/hultsfred/">kommunen Hultsfred</a>.</p>
 <h2>Närliggande sidor</h2>
 <p class="near"><a href="/boulebanor/silverdalen/">Silverdalen</a><a href="/boulebanor/storebro/">Storebro</a><a href="/boulebanor/ingatorp/">Ingatorp</a><a href="/boulebanor/sodra-vi/">Södra Vi</a></p>
 <h2>Vanliga frågor</h2>
@@ -120,6 +125,7 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 </div>
 <h2>Välja bouleklot</h2>
 <p>Ska du köpa klot? Läs <a href="/guide/valja-bouleklot/">guiden om vilka bouleklot du ska välja</a>.</p>
+</div>
 </main>
 <footer class="foot">
 <a href="/">Till startsidan</a>

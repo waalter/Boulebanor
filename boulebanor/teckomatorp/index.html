@@ -92,17 +92,15 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <main>
 <h1>Boulebanor i Teckomatorp</h1>
 <p class="sub">kommunen Svalöv, Skåne län.</p>
+<div class="explorer">
 <dialog open id="local-map" aria-label="Karta över banor i Teckomatorp">
 <div class="map-bar"><strong>1 bana</strong><button type="button" aria-expanded="false" aria-controls="map-view" hidden>Visa karta i helskärm</button></div>
 <div id="map-view" hidden></div>
 <p role="status">Se banor och koordinater i listan nedan.</p>
 </dialog>
-<p class="aeo">I Teckomatorp finns 1 gratis, allmän boulebana utomhus. Banor finns bland annat vid Skolgatan. Alla har grusunderlag där underlaget är angivet.</p>
-<p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
-<h2>Kommunen</h2>
-<p>Fler banor finns på sidan för <a href="/boulebanor/svalov/">kommunen Svalöv</a>.</p>
-<h2>Banorna i Teckomatorp</h2>
-<ol class="courts">
+<section class="results" aria-labelledby="results-title">
+<h2 id="results-title">Banorna i Teckomatorp</h2>
+<ol class="courts" tabindex="0" aria-labelledby="results-title">
 <li id="teckomatorp-torgskolan-boulebanor" data-lat="55.871997" data-lng="13.086423">
 <h3>Teckomatorp Torgskolan – boulebanor</h3>
 <p class="addr">Skolgatan · Teckomatorp</p>
@@ -110,6 +108,13 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <a class="map" href="/?bana=svalov%2Fteckomatorp-torgskolan-boulebanor">Visa på kartan</a>
 </li>
 </ol>
+</section>
+</div>
+<div class="details">
+<p class="aeo">I Teckomatorp finns 1 gratis, allmän boulebana utomhus. Banor finns bland annat vid Skolgatan. Alla har grusunderlag där underlaget är angivet.</p>
+<p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
+<h2>Kommunen</h2>
+<p>Fler banor finns på sidan för <a href="/boulebanor/svalov/">kommunen Svalöv</a>.</p>
 <h2>Närliggande sidor</h2>
 <p class="near"><a href="/boulebanor/billeberga/">Billeberga</a><a href="/boulebanor/kavlinge/">Kävlinge</a><a href="/boulebanor/kagerod/">Kågeröd</a><a href="/boulebanor/stangby/">Stångby</a></p>
 <h2>Vanliga frågor</h2>
@@ -121,6 +126,7 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 </div>
 <h2>Välja bouleklot</h2>
 <p>Ska du köpa klot? Läs <a href="/guide/valja-bouleklot/">guiden om vilka bouleklot du ska välja</a>.</p>
+</div>
 </main>
 <footer class="foot">
 <a href="/">Till startsidan</a>

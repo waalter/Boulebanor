@@ -92,17 +92,15 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <main>
 <h1>Boulebanor i Hallands län</h1>
 
+<div class="explorer">
 <dialog open id="local-map" aria-label="Karta över banor i Hallands län">
 <div class="map-bar"><strong>41 banor</strong><button type="button" aria-expanded="false" aria-controls="map-view" hidden>Visa karta i helskärm</button></div>
 <div id="map-view" hidden></div>
 <p role="status">Se banor och koordinater i listan nedan.</p>
 </dialog>
-<p class="aeo">I Hallands län finns 41 gratis, allmänna boulebanor utomhus i 6 kommuner. Flest banor finns i Halmstad, Varberg, Falkenberg. Alla har grusunderlag där underlaget är angivet. 1 bana är belyst.</p>
-<p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
-<h2>Kommuner i Hallands län</h2>
-<p class="near"><a href="/boulebanor/falkenberg/">Falkenberg</a><a href="/boulebanor/halmstad/">Halmstad</a><a href="/boulebanor/hylte/">Hylte</a><a href="/boulebanor/kungsbacka/">Kungsbacka</a><a href="/boulebanor/laholm/">Laholm</a><a href="/boulebanor/varberg/">Varberg</a></p>
-<h2>Banorna i Hallands län</h2>
-<ol class="courts">
+<section class="results" aria-labelledby="results-title">
+<h2 id="results-title">Banorna i Hallands län</h2>
+<ol class="courts" tabindex="0" aria-labelledby="results-title">
 <li id="osm-738256447" data-lat="56.903832" data-lng="12.503658">
 <h3>Boule Center</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>56.903832, 12.503658</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/738256447" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
@@ -331,6 +329,13 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <a class="map" href="/?bana=halmstad%2Fstahlhallen-utomhusbanor">Visa på kartan</a>
 </li>
 </ol>
+</section>
+</div>
+<div class="details">
+<p class="aeo">I Hallands län finns 41 gratis, allmänna boulebanor utomhus i 6 kommuner. Flest banor finns i Halmstad, Varberg, Falkenberg. Alla har grusunderlag där underlaget är angivet. 1 bana är belyst.</p>
+<p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
+<h2>Kommuner i Hallands län</h2>
+<p class="near"><a href="/boulebanor/falkenberg/">Falkenberg</a><a href="/boulebanor/halmstad/">Halmstad</a><a href="/boulebanor/hylte/">Hylte</a><a href="/boulebanor/kungsbacka/">Kungsbacka</a><a href="/boulebanor/laholm/">Laholm</a><a href="/boulebanor/varberg/">Varberg</a></p>
 <h2>Närliggande sidor</h2>
 <p class="near"><a href="/lan/vastra-gotalands/">Västra Götalands län</a><a href="/lan/kronobergs/">Kronobergs län</a><a href="/lan/skane/">Skåne län</a><a href="/lan/jonkopings/">Jönköpings län</a></p>
 <h2>Vanliga frågor</h2>
@@ -342,6 +347,7 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 </div>
 <h2>Välja bouleklot</h2>
 <p>Ska du köpa klot? Läs <a href="/guide/valja-bouleklot/">guiden om vilka bouleklot du ska välja</a>.</p>
+</div>
 </main>
 <footer class="foot">
 <a href="/">Till startsidan</a>

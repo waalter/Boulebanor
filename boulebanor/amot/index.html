@@ -92,23 +92,28 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <main>
 <h1>Boulebanor i Åmot</h1>
 <p class="sub">kommunen Ockelbo, Gävleborgs län.</p>
+<div class="explorer">
 <dialog open id="local-map" aria-label="Karta över banor i Åmot">
 <div class="map-bar"><strong>1 bana</strong><button type="button" aria-expanded="false" aria-controls="map-view" hidden>Visa karta i helskärm</button></div>
 <div id="map-view" hidden></div>
 <p role="status">Se banor och koordinater i listan nedan.</p>
 </dialog>
-<p class="aeo">I Åmot finns 1 gratis, allmän boulebana utomhus. Alla har grusunderlag där underlaget är angivet.</p>
-<p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
-<h2>Kommunen</h2>
-<p>Fler banor finns på sidan för <a href="/boulebanor/ockelbo/">kommunen Ockelbo</a>.</p>
-<h2>Banorna i Åmot</h2>
-<ol class="courts">
+<section class="results" aria-labelledby="results-title">
+<h2 id="results-title">Banorna i Åmot</h2>
+<ol class="courts" tabindex="0" aria-labelledby="results-title">
 <li id="osm-281701382" data-lat="60.966985" data-lng="16.455758">
 <h3>Boulebana i Ockelbo</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>60.966985, 16.455758</dd><dt>Underlag</dt><dd>Grus</dd><dt>Antal banor</dt><dd>3</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/281701382" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-281701382">Visa på kartan</a>
 </li>
 </ol>
+</section>
+</div>
+<div class="details">
+<p class="aeo">I Åmot finns 1 gratis, allmän boulebana utomhus. Alla har grusunderlag där underlaget är angivet.</p>
+<p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
+<h2>Kommunen</h2>
+<p>Fler banor finns på sidan för <a href="/boulebanor/ockelbo/">kommunen Ockelbo</a>.</p>
 <h2>Närliggande sidor</h2>
 <p class="near"><a href="/boulebanor/sandviken/">Sandviken</a><a href="/boulebanor/bollnas/">Bollnäs</a><a href="/boulebanor/gavle/">Gävle</a><a href="/boulebanor/edsbyn/">Edsbyn</a></p>
 <h2>Vanliga frågor</h2>
@@ -120,6 +125,7 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 </div>
 <h2>Välja bouleklot</h2>
 <p>Ska du köpa klot? Läs <a href="/guide/valja-bouleklot/">guiden om vilka bouleklot du ska välja</a>.</p>
+</div>
 </main>
 <footer class="foot">
 <a href="/">Till startsidan</a>

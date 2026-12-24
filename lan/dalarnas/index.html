@@ -92,17 +92,15 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <main>
 <h1>Boulebanor i Dalarnas län</h1>
 
+<div class="explorer">
 <dialog open id="local-map" aria-label="Karta över banor i Dalarnas län">
 <div class="map-bar"><strong>39 banor</strong><button type="button" aria-expanded="false" aria-controls="map-view" hidden>Visa karta i helskärm</button></div>
 <div id="map-view" hidden></div>
 <p role="status">Se banor och koordinater i listan nedan.</p>
 </dialog>
-<p class="aeo">I Dalarnas län finns 39 gratis, allmänna boulebanor utomhus i 11 kommuner. Flest banor finns i Falun, Ludvika, Borlänge. Alla har grusunderlag där underlaget är angivet.</p>
-<p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
-<h2>Kommuner i Dalarnas län</h2>
-<p class="near"><a href="/boulebanor/avesta/">Avesta</a><a href="/boulebanor/borlange/">Borlänge</a><a href="/boulebanor/falun/">Falun</a><a href="/boulebanor/hedemora/">Hedemora</a><a href="/boulebanor/leksand/">Leksand</a><a href="/boulebanor/ludvika/">Ludvika</a><a href="/boulebanor/malung-salen/">Malung-Sälen</a><a href="/boulebanor/rattvik/">Rättvik</a><a href="/boulebanor/smedjebacken/">Smedjebacken</a><a href="/boulebanor/sater/">Säter</a><a href="/boulebanor/vansbro/">Vansbro</a></p>
-<h2>Banorna i Dalarnas län</h2>
-<ol class="courts">
+<section class="results" aria-labelledby="results-title">
+<h2 id="results-title">Banorna i Dalarnas län</h2>
+<ol class="courts" tabindex="0" aria-labelledby="results-title">
 <li id="aktivitetsparken-jarnvagsgatan-boulebana" data-lat="60.512483" data-lng="14.224859">
 <h3>Aktivitetsparken Järnvägsgatan – boulebana</h3>
 <p class="addr">Järnvägsgatan</p>
@@ -327,6 +325,13 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <a class="map" href="/?bana=falun%2Fvasaparken-bouleplan">Visa på kartan</a>
 </li>
 </ol>
+</section>
+</div>
+<div class="details">
+<p class="aeo">I Dalarnas län finns 39 gratis, allmänna boulebanor utomhus i 11 kommuner. Flest banor finns i Falun, Ludvika, Borlänge. Alla har grusunderlag där underlaget är angivet.</p>
+<p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
+<h2>Kommuner i Dalarnas län</h2>
+<p class="near"><a href="/boulebanor/avesta/">Avesta</a><a href="/boulebanor/borlange/">Borlänge</a><a href="/boulebanor/falun/">Falun</a><a href="/boulebanor/hedemora/">Hedemora</a><a href="/boulebanor/leksand/">Leksand</a><a href="/boulebanor/ludvika/">Ludvika</a><a href="/boulebanor/malung-salen/">Malung-Sälen</a><a href="/boulebanor/rattvik/">Rättvik</a><a href="/boulebanor/smedjebacken/">Smedjebacken</a><a href="/boulebanor/sater/">Säter</a><a href="/boulebanor/vansbro/">Vansbro</a></p>
 <h2>Närliggande sidor</h2>
 <p class="near"><a href="/lan/varmlands/">Värmlands län</a><a href="/lan/orebro/">Örebro län</a><a href="/lan/vastmanlands/">Västmanlands län</a><a href="/lan/gavleborgs/">Gävleborgs län</a></p>
 <h2>Vanliga frågor</h2>
@@ -338,6 +343,7 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 </div>
 <h2>Välja bouleklot</h2>
 <p>Ska du köpa klot? Läs <a href="/guide/valja-bouleklot/">guiden om vilka bouleklot du ska välja</a>.</p>
+</div>
 </main>
 <footer class="foot">
 <a href="/">Till startsidan</a>

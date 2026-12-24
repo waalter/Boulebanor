@@ -92,23 +92,28 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <main>
 <h1>Boulebanor i Valdemarsvik</h1>
 <p class="sub">Östergötlands län. Samlingssida för orterna i kommunen.</p>
+<div class="explorer">
 <dialog open id="local-map" aria-label="Karta över banor i Valdemarsvik">
 <div class="map-bar"><strong>1 bana</strong><button type="button" aria-expanded="false" aria-controls="map-view" hidden>Visa karta i helskärm</button></div>
 <div id="map-view" hidden></div>
 <p role="status">Se banor och koordinater i listan nedan.</p>
 </dialog>
-<p class="aeo">I kommunen Valdemarsvik finns 1 gratis, allmän boulebana utomhus. Banan ligger i Gryt. Alla har grusunderlag där underlaget är angivet.</p>
-<p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
-<h2>Orter i kommunen Valdemarsvik</h2>
-<p class="near"><a href="/boulebanor/gryt/">Gryt</a></p>
-<h2>Banorna i Valdemarsvik</h2>
-<ol class="courts">
+<section class="results" aria-labelledby="results-title">
+<h2 id="results-title">Banorna i Valdemarsvik</h2>
+<ol class="courts" tabindex="0" aria-labelledby="results-title">
 <li id="osm-1201797064" data-lat="58.185707" data-lng="16.803011">
 <h3>Boulebana i Valdemarsvik</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>58.185707, 16.803011</dd><dt>Underlag</dt><dd>Grus</dd><dt>Antal banor</dt><dd>3</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1201797064" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-1201797064">Visa på kartan</a>
 </li>
 </ol>
+</section>
+</div>
+<div class="details">
+<p class="aeo">I kommunen Valdemarsvik finns 1 gratis, allmän boulebana utomhus. Banan ligger i Gryt. Alla har grusunderlag där underlaget är angivet.</p>
+<p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
+<h2>Orter i kommunen Valdemarsvik</h2>
+<p class="near"><a href="/boulebanor/gryt/">Gryt</a></p>
 <h2>Närliggande sidor</h2>
 <p class="near"><a href="/boulebanor/soderkoping/">Söderköping</a><a href="/boulebanor/atvidaberg/">Åtvidaberg</a><a href="/boulebanor/vastervik/">Västervik</a><a href="/boulebanor/norrkoping/">Norrköping</a></p>
 <h2>Vanliga frågor</h2>
@@ -120,6 +125,7 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 </div>
 <h2>Välja bouleklot</h2>
 <p>Ska du köpa klot? Läs <a href="/guide/valja-bouleklot/">guiden om vilka bouleklot du ska välja</a>.</p>
+</div>
 </main>
 <footer class="foot">
 <a href="/">Till startsidan</a>
