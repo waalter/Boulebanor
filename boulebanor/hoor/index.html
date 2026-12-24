@@ -71,6 +71,16 @@ a.map:hover{filter:brightness(.97)}
 .foot a{font-weight:700;text-underline-offset:2px}
 a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 </style>
+<link rel="stylesheet" href="/lib/leaflet.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.Default.css">
+<link rel="stylesheet" href="/lib/maplibre-gl.css">
+<link rel="stylesheet" href="/lib/local-map.css">
+<script defer src="/lib/leaflet.js"></script>
+<script defer src="/lib/leaflet.markercluster.js"></script>
+<script defer src="/lib/maplibre-gl.js"></script>
+<script defer src="/lib/leaflet-maplibre-gl.js"></script>
+<script defer src="/lib/local-map.js"></script>
 </head>
 <body>
 <div class="wrap">
@@ -82,18 +92,23 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <main>
 <h1>Boulebanor i Höör</h1>
 <p class="sub">Orten och kommunen Höör, Skåne län.</p>
+<dialog open id="local-map" aria-label="Karta över banor i Höör">
+<div class="map-bar"><strong>2 banor</strong><button type="button" aria-expanded="false" aria-controls="map-view" hidden>Visa karta i helskärm</button></div>
+<div id="map-view" hidden></div>
+<p role="status">Se banor och koordinater i listan nedan.</p>
+</dialog>
 <p class="aeo">I Höör finns 2 gratis, allmänna boulebanor utomhus. Sidan gäller både orten och kommunen Höör. Banor finns bland annat vid Hörby. Alla har grusunderlag där underlaget är angivet.</p>
 <p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
 
 <h2>Banorna i Höör</h2>
 <ol class="courts">
-<li id="osm-1156901129">
+<li id="osm-1156901129" data-lat="55.943809" data-lng="13.53567">
 <h3>Boulebana i Höör</h3>
 <p class="addr">Hörby</p>
 <dl class="meta"><dt>Koordinater</dt><dd>55.943809, 13.53567</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1156901129" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=horby%2Fosm-1156901129">Visa på kartan</a>
 </li>
-<li id="osm-13569685710">
+<li id="osm-13569685710" data-lat="56.023801" data-lng="13.514923">
 <h3>Hammarforsen Boule</h3>
 <p class="addr">Hörby</p>
 <dl class="meta"><dt>Koordinater</dt><dd>56.023801, 13.514923</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/13569685710" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>

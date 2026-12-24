@@ -71,6 +71,16 @@ a.map:hover{filter:brightness(.97)}
 .foot a{font-weight:700;text-underline-offset:2px}
 a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 </style>
+<link rel="stylesheet" href="/lib/leaflet.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.Default.css">
+<link rel="stylesheet" href="/lib/maplibre-gl.css">
+<link rel="stylesheet" href="/lib/local-map.css">
+<script defer src="/lib/leaflet.js"></script>
+<script defer src="/lib/leaflet.markercluster.js"></script>
+<script defer src="/lib/maplibre-gl.js"></script>
+<script defer src="/lib/leaflet-maplibre-gl.js"></script>
+<script defer src="/lib/local-map.js"></script>
 </head>
 <body>
 <div class="wrap">
@@ -82,31 +92,36 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <main>
 <h1>Boulebanor i Timrå</h1>
 <p class="sub">Västernorrlands län. Samlingssida för orterna i kommunen.</p>
+<dialog open id="local-map" aria-label="Karta över banor i Timrå">
+<div class="map-bar"><strong>4 banor</strong><button type="button" aria-expanded="false" aria-controls="map-view" hidden>Visa karta i helskärm</button></div>
+<div id="map-view" hidden></div>
+<p role="status">Se banor och koordinater i listan nedan.</p>
+</dialog>
 <p class="aeo">I kommunen Timrå finns 4 gratis, allmänna boulebanor utomhus. Banorna ligger bland annat i Söråker. Alla har grusunderlag där underlaget är angivet.</p>
 <p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
 <h2>Orter i kommunen Timrå</h2>
 <p class="near"><a href="/boulebanor/soraker/">Söråker</a></p>
 <h2>Banorna i Timrå</h2>
 <ol class="courts">
-<li id="arenaomradet-boule">
+<li id="arenaomradet-boule" data-lat="62.506199" data-lng="17.349457">
 <h3>Arenaområdet – boule</h3>
 <p class="addr">Arenaområdet</p>
 <dl class="meta"><dt>Koordinater</dt><dd>62.506199, 17.349457</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.timra.se/upplevagora/idrottsochfriluftsliv/idrottsanlaggningar/boule.4.7c4ffd5a180466124ba7a.html" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=timra%2Farenaomradet-boule">Visa på kartan</a>
 </li>
-<li id="bergeforsen-boule">
+<li id="bergeforsen-boule" data-lat="62.526318" data-lng="17.373983">
 <h3>Bergeforsen – boule</h3>
 <p class="addr">Bergeforsen</p>
 <dl class="meta"><dt>Koordinater</dt><dd>62.526318, 17.373983</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.timra.se/upplevagora/idrottsochfriluftsliv/idrottsanlaggningar/idrottsplatser.4.714dad16d46439ef945af.html" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=timra%2Fbergeforsen-boule">Visa på kartan</a>
 </li>
-<li id="ljustorp-boule">
+<li id="ljustorp-boule" data-lat="62.713591" data-lng="17.190832">
 <h3>Ljustorp – boule</h3>
 <p class="addr">Ljustorp</p>
 <dl class="meta"><dt>Koordinater</dt><dd>62.713591, 17.190832</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.timra.se/upplevagora/idrottsochfriluftsliv/idrottsanlaggningar/idrottsplatser.4.714dad16d46439ef945af.html" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=timra%2Fljustorp-boule">Visa på kartan</a>
 </li>
-<li id="soraker-boule">
+<li id="soraker-boule" data-lat="62.504549" data-lng="17.508612">
 <h3>Söråker – boule</h3>
 <p class="addr">Söråker</p>
 <dl class="meta"><dt>Koordinater</dt><dd>62.504549, 17.508612</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.timra.se/upplevagora/idrottsochfriluftsliv/idrottsanlaggningar/idrottsplatser.4.714dad16d46439ef945af.html" rel="noopener noreferrer">Kommun</a></dd></dl>

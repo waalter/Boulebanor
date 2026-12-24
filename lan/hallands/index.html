@@ -71,6 +71,16 @@ a.map:hover{filter:brightness(.97)}
 .foot a{font-weight:700;text-underline-offset:2px}
 a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 </style>
+<link rel="stylesheet" href="/lib/leaflet.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.Default.css">
+<link rel="stylesheet" href="/lib/maplibre-gl.css">
+<link rel="stylesheet" href="/lib/local-map.css">
+<script defer src="/lib/leaflet.js"></script>
+<script defer src="/lib/leaflet.markercluster.js"></script>
+<script defer src="/lib/maplibre-gl.js"></script>
+<script defer src="/lib/leaflet-maplibre-gl.js"></script>
+<script defer src="/lib/local-map.js"></script>
 </head>
 <body>
 <div class="wrap">
@@ -82,234 +92,239 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <main>
 <h1>Boulebanor i Hallands län</h1>
 
+<dialog open id="local-map" aria-label="Karta över banor i Hallands län">
+<div class="map-bar"><strong>41 banor</strong><button type="button" aria-expanded="false" aria-controls="map-view" hidden>Visa karta i helskärm</button></div>
+<div id="map-view" hidden></div>
+<p role="status">Se banor och koordinater i listan nedan.</p>
+</dialog>
 <p class="aeo">I Hallands län finns 41 gratis, allmänna boulebanor utomhus i 6 kommuner. Flest banor finns i Halmstad, Varberg, Falkenberg. Alla har grusunderlag där underlaget är angivet. 1 bana är belyst.</p>
 <p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
 <h2>Kommuner i Hallands län</h2>
 <p class="near"><a href="/boulebanor/falkenberg/">Falkenberg</a><a href="/boulebanor/halmstad/">Halmstad</a><a href="/boulebanor/hylte/">Hylte</a><a href="/boulebanor/kungsbacka/">Kungsbacka</a><a href="/boulebanor/laholm/">Laholm</a><a href="/boulebanor/varberg/">Varberg</a></p>
 <h2>Banorna i Hallands län</h2>
 <ol class="courts">
-<li id="osm-738256447">
+<li id="osm-738256447" data-lat="56.903832" data-lng="12.503658">
 <h3>Boule Center</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>56.903832, 12.503658</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/738256447" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=falkenberg%2Fosm-738256447">Visa på kartan</a>
 </li>
-<li id="osm-1359908667">
+<li id="osm-1359908667" data-lat="56.837757" data-lng="12.601636">
 <h3>Boulebana i Falkenberg</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>56.837757, 12.601636</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1359908667" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=falkenberg%2Fosm-1359908667">Visa på kartan</a>
 </li>
-<li id="osm-553191684">
+<li id="osm-553191684" data-lat="56.98081" data-lng="12.659247">
 <h3>Boulebana i Falkenberg</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>56.98081, 12.659247</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/553191684" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=falkenberg%2Fosm-553191684">Visa på kartan</a>
 </li>
-<li id="osm-685000861">
+<li id="osm-685000861" data-lat="56.917656" data-lng="12.520927">
 <h3>Boulebana i Falkenberg</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>56.917656, 12.520927</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/685000861" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=falkenberg%2Fosm-685000861">Visa på kartan</a>
 </li>
-<li id="osm-722881598">
+<li id="osm-722881598" data-lat="56.884774" data-lng="12.522219">
 <h3>Boulebana i Falkenberg</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>56.884774, 12.522219</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/722881598" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=falkenberg%2Fosm-722881598">Visa på kartan</a>
 </li>
-<li id="osm-991024660">
+<li id="osm-991024660" data-lat="57.240037" data-lng="12.864229">
 <h3>Boulebana i Falkenberg</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>57.240037, 12.864229</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/991024660" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-991024660">Visa på kartan</a>
 </li>
-<li id="osm-674628431">
+<li id="osm-674628431" data-lat="56.952291" data-lng="13.531071">
 <h3>Boulebana i Hylte</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>56.952291, 13.531071</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/674628431" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-674628431">Visa på kartan</a>
 </li>
-<li id="osm-1408159451">
+<li id="osm-1408159451" data-lat="57.37131" data-lng="12.093932">
 <h3>Boulebana i Kungsbacka</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>57.37131, 12.093932</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1408159451" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-1408159451">Visa på kartan</a>
 </li>
-<li id="osm-12715877550">
+<li id="osm-12715877550" data-lat="56.454212" data-lng="12.920841">
 <h3>Boulebana i Laholm</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>56.454212, 12.920841</dd><dt>Underlag</dt><dd>Grus</dd><dt>Antal banor</dt><dd>2</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/12715877550" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-12715877550">Visa på kartan</a>
 </li>
-<li id="osm-1331693644">
+<li id="osm-1331693644" data-lat="57.057474" data-lng="12.292412">
 <h3>Boulebana i Varberg</h3>
 <p class="addr">Falkenberg</p>
 <dl class="meta"><dt>Koordinater</dt><dd>57.057474, 12.292412</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1331693644" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=falkenberg%2Fosm-1331693644">Visa på kartan</a>
 </li>
-<li id="osm-1193912969">
+<li id="osm-1193912969" data-lat="57.148971" data-lng="12.459256">
 <h3>Boulebana i Varberg</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>57.148971, 12.459256</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1193912969" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-1193912969">Visa på kartan</a>
 </li>
-<li id="osm-1333318646">
+<li id="osm-1333318646" data-lat="57.079232" data-lng="12.266349">
 <h3>Boulebana i Varberg</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>57.079232, 12.266349</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1333318646" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-1333318646">Visa på kartan</a>
 </li>
-<li id="osm-1348324932">
+<li id="osm-1348324932" data-lat="57.109712" data-lng="12.243385">
 <h3>Boulebana i Varberg</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>57.109712, 12.243385</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1348324932" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-1348324932">Visa på kartan</a>
 </li>
-<li id="osm-142965990">
+<li id="osm-142965990" data-lat="57.103763" data-lng="12.242837">
 <h3>Boulebana i Varberg</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>57.103763, 12.242837</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/142965990" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-142965990">Visa på kartan</a>
 </li>
-<li id="osm-177730245">
+<li id="osm-177730245" data-lat="57.116184" data-lng="12.265776">
 <h3>Boulebana i Varberg</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>57.116184, 12.265776</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/177730245" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-177730245">Visa på kartan</a>
 </li>
-<li id="osm-341586933">
+<li id="osm-341586933" data-lat="57.093491" data-lng="12.255457">
 <h3>Boulebana i Varberg</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>57.093491, 12.255457</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/341586933" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-341586933">Visa på kartan</a>
 </li>
-<li id="osm-361559228">
+<li id="osm-361559228" data-lat="57.11652" data-lng="12.214511">
 <h3>Boulebana i Varberg</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>57.11652, 12.214511</dd><dt>Underlag</dt><dd>Grus</dd><dt>Antal banor</dt><dd>2</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/361559228" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-361559228">Visa på kartan</a>
 </li>
-<li id="osm-331546999">
+<li id="osm-331546999" data-lat="56.65028" data-lng="12.921253">
 <h3>Boulebana nära Braxenvägen</h3>
 <p class="addr">Braxenvägen</p>
 <dl class="meta"><dt>Koordinater</dt><dd>56.65028, 12.921253</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/331546999" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=halmstad%2Fosm-331546999">Visa på kartan</a>
 </li>
-<li id="osm-1363106596">
+<li id="osm-1363106596" data-lat="56.502657" data-lng="13.03935">
 <h3>Boulebana nära Bättringsvägen</h3>
 <p class="addr">Bättringsvägen · Halmstad</p>
 <dl class="meta"><dt>Koordinater</dt><dd>56.502657, 13.03935</dd><dt>Underlag</dt><dd>Grus</dd><dt>Antal banor</dt><dd>3</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1363106596" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=halmstad%2Fosm-1363106596">Visa på kartan</a>
 </li>
-<li id="osm-90380289">
+<li id="osm-90380289" data-lat="56.682648" data-lng="12.87239">
 <h3>Boulebana nära Furuvägen</h3>
 <p class="addr">Furuvägen</p>
 <dl class="meta"><dt>Koordinater</dt><dd>56.682648, 12.87239</dd><dt>Underlag</dt><dd>Grus</dd><dt>Antal banor</dt><dd>2</dd><dt>Källa</dt><dd><a href="https://www.halmstad.se/upplevaochgora/idrottmotionochfriluftsliv/friluftslivochmotion/spontanaaktivitetertranaochspela.n1344.html" rel="noopener noreferrer">OpenStreetMap och kommun</a></dd></dl>
 <a class="map" href="/?bana=halmstad%2Fosm-90380289">Visa på kartan</a>
 </li>
-<li id="osm-1081798187">
+<li id="osm-1081798187" data-lat="56.721193" data-lng="13.129842">
 <h3>Boulebana nära Gästgivarevägen</h3>
 <p class="addr">Gästgivarevägen</p>
 <dl class="meta"><dt>Koordinater</dt><dd>56.721193, 13.129842</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1081798187" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=halmstad%2Fosm-1081798187">Visa på kartan</a>
 </li>
-<li id="osm-68283113">
+<li id="osm-68283113" data-lat="56.491459" data-lng="12.936336">
 <h3>Boulebana nära Kolonivägen</h3>
 <p class="addr">Kolonivägen · Halmstad</p>
 <dl class="meta"><dt>Koordinater</dt><dd>56.491459, 12.936336</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/68283113" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=halmstad%2Fosm-68283113">Visa på kartan</a>
 </li>
-<li id="osm-722277135">
+<li id="osm-722277135" data-lat="56.690092" data-lng="12.90631">
 <h3>Boulebana nära Kornhillsvägen</h3>
 <p class="addr">Kornhillsvägen</p>
 <dl class="meta"><dt>Koordinater</dt><dd>56.690092, 12.90631</dd><dt>Underlag</dt><dd>Grus</dd><dt>Antal banor</dt><dd>3</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/722277135" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=halmstad%2Fosm-722277135">Visa på kartan</a>
 </li>
-<li id="osm-37636511">
+<li id="osm-37636511" data-lat="56.74423" data-lng="12.733017">
 <h3>Boulebana nära Tranevallsvägen</h3>
 <p class="addr">Tranevallsvägen</p>
 <dl class="meta"><dt>Koordinater</dt><dd>56.74423, 12.733017</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/37636511" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=halmstad%2Fosm-37636511">Visa på kartan</a>
 </li>
-<li id="osm-1550016096">
+<li id="osm-1550016096" data-lat="56.721444" data-lng="12.673072">
 <h3>Boulebana vid Björkvägen</h3>
 <p class="addr">Björkvägen</p>
 <dl class="meta"><dt>Koordinater</dt><dd>56.721444, 12.673072</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1550016096" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=halmstad%2Fosm-1550016096">Visa på kartan</a>
 </li>
-<li id="osm-962281253">
+<li id="osm-962281253" data-lat="57.483055" data-lng="12.090104">
 <h3>Boulebana vid Forsvägen</h3>
 <p class="addr">Forsvägen · Mölndal</p>
 <dl class="meta"><dt>Koordinater</dt><dd>57.483055, 12.090104</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/962281253" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=molndal%2Fosm-962281253">Visa på kartan</a>
 </li>
-<li id="osm-1549085530">
+<li id="osm-1549085530" data-lat="56.724167" data-lng="12.652562">
 <h3>Boulebana vid Kustvaktsvägen</h3>
 <p class="addr">Kustvaktsvägen</p>
 <dl class="meta"><dt>Koordinater</dt><dd>56.724167, 12.652562</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1549085530" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=halmstad%2Fosm-1549085530">Visa på kartan</a>
 </li>
-<li id="osm-617764326">
+<li id="osm-617764326" data-lat="57.53693" data-lng="12.109208">
 <h3>Boulebana vid Lärkvägen</h3>
 <p class="addr">Lärkvägen · Mölndal</p>
 <dl class="meta"><dt>Koordinater</dt><dd>57.53693, 12.109208</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/617764326" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=molndal%2Fosm-617764326">Visa på kartan</a>
 </li>
-<li id="osm-1465725403">
+<li id="osm-1465725403" data-lat="57.517572" data-lng="12.073874">
 <h3>Boulebana vid Mor Marias väg</h3>
 <p class="addr">Mor Marias väg · Mölndal</p>
 <dl class="meta"><dt>Koordinater</dt><dd>57.517572, 12.073874</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1465725403" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=molndal%2Fosm-1465725403">Visa på kartan</a>
 </li>
-<li id="osm-1303883740">
+<li id="osm-1303883740" data-lat="57.483222" data-lng="12.074351">
 <h3>Boulebana vid Teatergatan</h3>
 <p class="addr">Teatergatan · Mölndal</p>
 <dl class="meta"><dt>Koordinater</dt><dd>57.483222, 12.074351</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1303883740" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=molndal%2Fosm-1303883740">Visa på kartan</a>
 </li>
-<li id="osm-1472972860">
+<li id="osm-1472972860" data-lat="56.590349" data-lng="12.942525">
 <h3>Boulebana vid Västermarksvägen</h3>
 <p class="addr">Västermarksvägen</p>
 <dl class="meta"><dt>Koordinater</dt><dd>56.590349, 12.942525</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1472972860" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=halmstad%2Fosm-1472972860">Visa på kartan</a>
 </li>
-<li id="boulecenter-vallarna">
+<li id="boulecenter-vallarna" data-lat="56.90443" data-lng="12.502634">
 <h3>Boulecenter Vallarna</h3>
 <p class="addr">Läroverksgatan / Vallarna</p>
 <dl class="meta"><dt>Koordinater</dt><dd>56.90443, 12.502634</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://falkenberg.se/se-gora/platser/vallarna/boulecenter/" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=falkenberg%2Fboulecenter-vallarna">Visa på kartan</a>
 </li>
-<li id="osm-177730778">
+<li id="osm-177730778" data-lat="57.119177" data-lng="12.282859">
 <h3>Boulodromen</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>57.119177, 12.282859</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/177730778" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-177730778">Visa på kartan</a>
 </li>
-<li id="osm-1204720448">
+<li id="osm-1204720448" data-lat="56.741425" data-lng="12.961126">
 <h3>Enslövs PRO boulebana</h3>
 <p class="addr">Enslövs PRO boulebana</p>
 <dl class="meta"><dt>Koordinater</dt><dd>56.741425, 12.961126</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1204720448" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=halmstad%2Fosm-1204720448">Visa på kartan</a>
 </li>
-<li id="folkets-park-boulebanor">
+<li id="folkets-park-boulebanor" data-lat="56.673983" data-lng="12.857483">
 <h3>Folkets Park – boulebanor</h3>
 <p class="addr">Halmstad</p>
 <dl class="meta"><dt>Koordinater</dt><dd>56.673983, 12.857483</dd><dt>Underlag</dt><dd>Grus</dd><dt>Position</dt><dd>Ungefärlig</dd><dt>Källa</dt><dd><a href="https://www.halmstad.se/upplevaochgora/idrottmotionochfriluftsliv/friluftslivochmotion/spontanaaktivitetertranaochspela.n1344.html" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=halmstad%2Ffolkets-park-boulebanor">Visa på kartan</a>
 </li>
-<li id="osm-427733836">
+<li id="osm-427733836" data-lat="56.464939" data-lng="13.025641">
 <h3>Grushålan Bouleplan</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>56.464939, 13.025641</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/427733836" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-427733836">Visa på kartan</a>
 </li>
-<li id="osm-20175389">
+<li id="osm-20175389" data-lat="56.58524" data-lng="12.946309">
 <h3>Gullbranna Bouleklubb</h3>
 <p class="addr">Kryddvägen</p>
 <dl class="meta"><dt>Koordinater</dt><dd>56.58524, 12.946309</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/20175389" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=halmstad%2Fosm-20175389">Visa på kartan</a>
 </li>
-<li id="gurkbanken-boulebanor">
+<li id="gurkbanken-boulebanor" data-lat="56.979229" data-lng="12.65935">
 <h3>Gurkbänken – boulebanor</h3>
 <p class="addr">Gurkbänken, Vessigebro · Vessigebro</p>
 <dl class="meta"><dt>Koordinater</dt><dd>56.979229, 12.65935</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://falkenberg.se/se-gora/platser/vessigebro/gurkbanken/" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=falkenberg%2Fgurkbanken-boulebanor">Visa på kartan</a>
 </li>
-<li id="osm-287727590">
+<li id="osm-287727590" data-lat="56.528065" data-lng="13.311636">
 <h3>Knäreds Bollecentra</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>56.528065, 13.311636</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/287727590" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-287727590">Visa på kartan</a>
 </li>
-<li id="andersberg-spontan">
+<li id="andersberg-spontan" data-lat="56.660198" data-lng="12.900876">
 <h3>Spontanidrottsplatsen Andersberg – boulebana</h3>
 <p class="addr">Andersberg (vid multiarenan) · Andersberg</p>
 <dl class="meta"><dt>Koordinater</dt><dd>56.660198, 12.900876</dd><dt>Belysning</dt><dd>Belyst</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.halmstad.se/upplevaochgora/idrottmotionochfriluftsliv/friluftslivochmotion/spontanaaktivitetertranaochspela.n1344.html" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=halmstad%2Fandersberg-spontan">Visa på kartan</a>
 </li>
-<li id="stahlhallen-utomhusbanor">
+<li id="stahlhallen-utomhusbanor" data-lat="56.677329" data-lng="12.844082">
 <h3>Ståhlhallen – utomhusbanor</h3>
 <p class="addr">Väster</p>
 <dl class="meta"><dt>Koordinater</dt><dd>56.677329, 12.844082</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.stahlhallen.se/" rel="noopener noreferrer">Kommun</a></dd></dl>

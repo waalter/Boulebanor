@@ -71,6 +71,16 @@ a.map:hover{filter:brightness(.97)}
 .foot a{font-weight:700;text-underline-offset:2px}
 a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 </style>
+<link rel="stylesheet" href="/lib/leaflet.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.Default.css">
+<link rel="stylesheet" href="/lib/maplibre-gl.css">
+<link rel="stylesheet" href="/lib/local-map.css">
+<script defer src="/lib/leaflet.js"></script>
+<script defer src="/lib/leaflet.markercluster.js"></script>
+<script defer src="/lib/maplibre-gl.js"></script>
+<script defer src="/lib/leaflet-maplibre-gl.js"></script>
+<script defer src="/lib/local-map.js"></script>
 </head>
 <body>
 <div class="wrap">
@@ -82,48 +92,53 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <main>
 <h1>Boulebanor i Lerum</h1>
 <p class="sub">Västra Götalands län. Samlingssida för orterna i kommunen.</p>
+<dialog open id="local-map" aria-label="Karta över banor i Lerum">
+<div class="map-bar"><strong>7 banor</strong><button type="button" aria-expanded="false" aria-controls="map-view" hidden>Visa karta i helskärm</button></div>
+<div id="map-view" hidden></div>
+<p role="status">Se banor och koordinater i listan nedan.</p>
+</dialog>
 <p class="aeo">I kommunen Lerum finns 7 gratis, allmänna boulebanor utomhus. Banorna ligger bland annat i Gråbo, Sjövik. Alla har grusunderlag där underlaget är angivet.</p>
 <p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
 <h2>Orter i kommunen Lerum</h2>
 <p class="near"><a href="/boulebanor/grabo/">Gråbo</a><a href="/boulebanor/sjovik/">Sjövik</a></p>
 <h2>Banorna i Lerum</h2>
 <ol class="courts">
-<li id="aludden-floda-boulebanor">
+<li id="aludden-floda-boulebanor" data-lat="57.810122" data-lng="12.361628">
 <h3>Aludden Floda – boulebanor</h3>
 <p class="addr">Aludden · Floda</p>
 <dl class="meta"><dt>Koordinater</dt><dd>57.810122, 12.361628</dd><dt>Underlag</dt><dd>Grus</dd><dt>Antal banor</dt><dd>10</dd><dt>Källa</dt><dd><a href="https://lerum.se/kultur-och-fritid/idrott-motion-och-friluftsliv/hallar-och-idrottsanlaggningar/spontanidrottsplatser-och-utegym" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=lerum%2Faludden-floda-boulebanor">Visa på kartan</a>
 </li>
-<li id="osm-11618378856">
+<li id="osm-11618378856" data-lat="57.752128" data-lng="12.260879">
 <h3>Boulebana i Lerum</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>57.752128, 12.260879</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/11618378856" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=lerum%2Fosm-11618378856">Visa på kartan</a>
 </li>
-<li id="parasollen-grabo-boulebanor">
+<li id="parasollen-grabo-boulebanor" data-lat="57.836113" data-lng="12.296458">
 <h3>Parasollen Gråbo – boulebanor</h3>
 <p class="addr">Parasollen · Gråbo</p>
 <dl class="meta"><dt>Koordinater</dt><dd>57.836113, 12.296458</dd><dt>Underlag</dt><dd>Grus</dd><dt>Antal banor</dt><dd>5</dd><dt>Källa</dt><dd><a href="https://lerum.se/kultur-och-fritid/idrott-motion-och-friluftsliv/hallar-och-idrottsanlaggningar/spontanidrottsplatser-och-utegym" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=lerum%2Fparasollen-grabo-boulebanor">Visa på kartan</a>
 </li>
-<li id="sjovik-stationen-boulebanor">
+<li id="sjovik-stationen-boulebanor" data-lat="57.915932" data-lng="12.37061">
 <h3>Sjövik stationen – boulebanor</h3>
 <p class="addr">Stationen · Sjövik</p>
 <dl class="meta"><dt>Koordinater</dt><dd>57.915932, 12.37061</dd><dt>Underlag</dt><dd>Grus</dd><dt>Antal banor</dt><dd>4</dd><dt>Källa</dt><dd><a href="https://lerum.se/kultur-och-fritid/idrott-motion-och-friluftsliv/hallar-och-idrottsanlaggningar/spontanidrottsplatser-och-utegym" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=lerum%2Fsjovik-stationen-boulebanor">Visa på kartan</a>
 </li>
-<li id="strandvagen-savean-boulebanor">
+<li id="strandvagen-savean-boulebanor" data-lat="57.771144" data-lng="12.248192">
 <h3>Strandvägen Säveån – boulebanor</h3>
 <p class="addr">Strandvägen, Säveån</p>
 <dl class="meta"><dt>Koordinater</dt><dd>57.771144, 12.248192</dd><dt>Underlag</dt><dd>Grus</dd><dt>Antal banor</dt><dd>6</dd><dt>Källa</dt><dd><a href="https://lerum.se/kultur-och-fritid/idrott-motion-och-friluftsliv/hallar-och-idrottsanlaggningar/spontanidrottsplatser-och-utegym" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=lerum%2Fstrandvagen-savean-boulebanor">Visa på kartan</a>
 </li>
-<li id="vattenpalatset-torpstugan-boulebanor">
+<li id="vattenpalatset-torpstugan-boulebanor" data-lat="57.772873" data-lng="12.269559">
 <h3>Vattenpalatset / Torpstugan – boulebanor</h3>
 <p class="addr">Nära Torpstugan</p>
 <dl class="meta"><dt>Koordinater</dt><dd>57.772873, 12.269559</dd><dt>Underlag</dt><dd>Grus</dd><dt>Antal banor</dt><dd>6</dd><dt>Källa</dt><dd><a href="https://lerum.se/kultur-och-fritid/idrott-motion-och-friluftsliv/hallar-och-idrottsanlaggningar/spontanidrottsplatser-och-utegym" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=lerum%2Fvattenpalatset-torpstugan-boulebanor">Visa på kartan</a>
 </li>
-<li id="agarden-taxnas-boulebanor">
+<li id="agarden-taxnas-boulebanor" data-lat="57.770166" data-lng="12.269505">
 <h3>Ågården Taxnäs – boulebanor</h3>
 <p class="addr">Ågården, Taxnäs</p>
 <dl class="meta"><dt>Koordinater</dt><dd>57.770166, 12.269505</dd><dt>Underlag</dt><dd>Grus</dd><dt>Antal banor</dt><dd>6</dd><dt>Position</dt><dd>Ungefärlig</dd><dt>Källa</dt><dd><a href="https://lerum.se/kultur-och-fritid/idrott-motion-och-friluftsliv/hallar-och-idrottsanlaggningar/spontanidrottsplatser-och-utegym" rel="noopener noreferrer">Kommun</a></dd></dl>

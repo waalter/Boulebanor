@@ -71,6 +71,16 @@ a.map:hover{filter:brightness(.97)}
 .foot a{font-weight:700;text-underline-offset:2px}
 a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 </style>
+<link rel="stylesheet" href="/lib/leaflet.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.Default.css">
+<link rel="stylesheet" href="/lib/maplibre-gl.css">
+<link rel="stylesheet" href="/lib/local-map.css">
+<script defer src="/lib/leaflet.js"></script>
+<script defer src="/lib/leaflet.markercluster.js"></script>
+<script defer src="/lib/maplibre-gl.js"></script>
+<script defer src="/lib/leaflet-maplibre-gl.js"></script>
+<script defer src="/lib/local-map.js"></script>
 </head>
 <body>
 <div class="wrap">
@@ -82,24 +92,29 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <main>
 <h1>Boulebanor i Upplands Väsby</h1>
 <p class="sub">Orten och kommunen Upplands Väsby, Stockholms län.</p>
+<dialog open id="local-map" aria-label="Karta över banor i Upplands Väsby">
+<div class="map-bar"><strong>3 banor</strong><button type="button" aria-expanded="false" aria-controls="map-view" hidden>Visa karta i helskärm</button></div>
+<div id="map-view" hidden></div>
+<p role="status">Se banor och koordinater i listan nedan.</p>
+</dialog>
 <p class="aeo">I Upplands Väsby finns 3 gratis, allmänna boulebanor utomhus. Sidan gäller både orten och kommunen Upplands Väsby. Banor finns bland annat vid Sollentuna, Bills backe, Kanalvägen. Alla har grusunderlag där underlaget är angivet.</p>
 <p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
 
 <h2>Banorna i Upplands Väsby</h2>
 <ol class="courts">
-<li id="osm-678897330">
+<li id="osm-678897330" data-lat="59.519967" data-lng="17.895847">
 <h3>Boulebana vid Bills backe</h3>
 <p class="addr">Bills backe · Sollentuna</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.519967, 17.895847</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/678897330" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=sollentuna%2Fosm-678897330">Visa på kartan</a>
 </li>
-<li id="osm-1163710966">
+<li id="osm-1163710966" data-lat="59.498641" data-lng="17.927663">
 <h3>Boulebana vid Kanalvägen</h3>
 <p class="addr">Kanalvägen · Sollentuna</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.498641, 17.927663</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1163710966" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=sollentuna%2Fosm-1163710966">Visa på kartan</a>
 </li>
-<li id="osm-662903642">
+<li id="osm-662903642" data-lat="59.505114" data-lng="17.938988">
 <h3>Boulebana vid Ljungvägen</h3>
 <p class="addr">Ljungvägen · Sollentuna</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.505114, 17.938988</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/662903642" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>

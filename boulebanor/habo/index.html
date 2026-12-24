@@ -71,6 +71,16 @@ a.map:hover{filter:brightness(.97)}
 .foot a{font-weight:700;text-underline-offset:2px}
 a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 </style>
+<link rel="stylesheet" href="/lib/leaflet.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.Default.css">
+<link rel="stylesheet" href="/lib/maplibre-gl.css">
+<link rel="stylesheet" href="/lib/local-map.css">
+<script defer src="/lib/leaflet.js"></script>
+<script defer src="/lib/leaflet.markercluster.js"></script>
+<script defer src="/lib/maplibre-gl.js"></script>
+<script defer src="/lib/leaflet-maplibre-gl.js"></script>
+<script defer src="/lib/local-map.js"></script>
 </head>
 <body>
 <div class="wrap">
@@ -82,19 +92,24 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <main>
 <h1>Boulebanor i Håbo</h1>
 <p class="sub">Uppsala län. Samlingssida för orterna i kommunen.</p>
+<dialog open id="local-map" aria-label="Karta över banor i Håbo">
+<div class="map-bar"><strong>2 banor</strong><button type="button" aria-expanded="false" aria-controls="map-view" hidden>Visa karta i helskärm</button></div>
+<div id="map-view" hidden></div>
+<p role="status">Se banor och koordinater i listan nedan.</p>
+</dialog>
 <p class="aeo">I kommunen Håbo finns 2 gratis, allmänna boulebanor utomhus. Banorna ligger bland annat i Bålsta. Alla har grusunderlag där underlaget är angivet.</p>
 <p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
 <h2>Orter i kommunen Håbo</h2>
 <p class="near"><a href="/boulebanor/balsta/">Bålsta</a></p>
 <h2>Banorna i Håbo</h2>
 <ol class="courts">
-<li id="osm-368109065">
+<li id="osm-368109065" data-lat="59.563416" data-lng="17.442223">
 <h3>Boulebana i Håbo</h3>
 <p class="addr">Upplands-Bro</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.563416, 17.442223</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/368109065" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=upplands-bro%2Fosm-368109065">Visa på kartan</a>
 </li>
-<li id="osm-960096519">
+<li id="osm-960096519" data-lat="59.570447" data-lng="17.52129">
 <h3>Boulebana i Håbo</h3>
 <p class="addr">Upplands-Bro</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.570447, 17.52129</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/960096519" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>

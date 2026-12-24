@@ -71,6 +71,16 @@ a.map:hover{filter:brightness(.97)}
 .foot a{font-weight:700;text-underline-offset:2px}
 a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 </style>
+<link rel="stylesheet" href="/lib/leaflet.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.Default.css">
+<link rel="stylesheet" href="/lib/maplibre-gl.css">
+<link rel="stylesheet" href="/lib/local-map.css">
+<script defer src="/lib/leaflet.js"></script>
+<script defer src="/lib/leaflet.markercluster.js"></script>
+<script defer src="/lib/maplibre-gl.js"></script>
+<script defer src="/lib/leaflet-maplibre-gl.js"></script>
+<script defer src="/lib/local-map.js"></script>
 </head>
 <body>
 <div class="wrap">
@@ -82,19 +92,24 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <main>
 <h1>Boulebanor i Taberg</h1>
 <p class="sub">kommunen Jönköping, Jönköpings län.</p>
+<dialog open id="local-map" aria-label="Karta över banor i Taberg">
+<div class="map-bar"><strong>2 banor</strong><button type="button" aria-expanded="false" aria-controls="map-view" hidden>Visa karta i helskärm</button></div>
+<div id="map-view" hidden></div>
+<p role="status">Se banor och koordinater i listan nedan.</p>
+</dialog>
 <p class="aeo">I Taberg finns 2 gratis, allmänna boulebanor utomhus. Banor finns bland annat vid Månsarp. Alla har grusunderlag där underlaget är angivet.</p>
 <p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
 <h2>Kommunen</h2>
 <p>Fler banor finns på sidan för <a href="/boulebanor/jonkoping/">kommunen Jönköping</a>.</p>
 <h2>Banorna i Taberg</h2>
 <ol class="courts">
-<li id="taberg">
+<li id="taberg" data-lat="57.677878" data-lng="14.087449">
 <h3>Boulebana Taberg</h3>
 <p class="addr">Taberg</p>
 <dl class="meta"><dt>Koordinater</dt><dd>57.677878, 14.087449</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://gis.jonkoping.se/arcgis/rest/services/kommunatlas/Kommunatlas_Uppleva_och_Gora/MapServer/29" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=jonkoping%2Ftaberg">Visa på kartan</a>
 </li>
-<li id="mansarp">
+<li id="mansarp" data-lat="57.654049" data-lng="14.062763">
 <h3>Månsarps IF – boulebana</h3>
 <p class="addr">Månsarp</p>
 <dl class="meta"><dt>Koordinater</dt><dd>57.654049, 14.062763</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="http://www.mansarpsif.se" rel="noopener noreferrer">Kommun</a></dd></dl>

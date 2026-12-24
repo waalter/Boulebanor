@@ -71,6 +71,16 @@ a.map:hover{filter:brightness(.97)}
 .foot a{font-weight:700;text-underline-offset:2px}
 a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 </style>
+<link rel="stylesheet" href="/lib/leaflet.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.Default.css">
+<link rel="stylesheet" href="/lib/maplibre-gl.css">
+<link rel="stylesheet" href="/lib/local-map.css">
+<script defer src="/lib/leaflet.js"></script>
+<script defer src="/lib/leaflet.markercluster.js"></script>
+<script defer src="/lib/maplibre-gl.js"></script>
+<script defer src="/lib/leaflet-maplibre-gl.js"></script>
+<script defer src="/lib/local-map.js"></script>
 </head>
 <body>
 <div class="wrap">
@@ -82,51 +92,56 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <main>
 <h1>Boulebanor i Upplands-Bro</h1>
 <p class="sub">Stockholms län. Samlingssida för orterna i kommunen.</p>
+<dialog open id="local-map" aria-label="Karta över banor i Upplands-Bro">
+<div class="map-bar"><strong>8 banor</strong><button type="button" aria-expanded="false" aria-controls="map-view" hidden>Visa karta i helskärm</button></div>
+<div id="map-view" hidden></div>
+<p role="status">Se banor och koordinater i listan nedan.</p>
+</dialog>
 <p class="aeo">I kommunen Upplands-Bro finns 8 gratis, allmänna boulebanor utomhus. Banorna ligger bland annat i Bro, Rättarboda. Alla har grusunderlag där underlaget är angivet.</p>
 <p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
 <h2>Orter i kommunen Upplands-Bro</h2>
 <p class="near"><a href="/boulebanor/bro/">Bro</a><a href="/boulebanor/rattarboda/">Rättarboda</a></p>
 <h2>Banorna i Upplands-Bro</h2>
 <ol class="courts">
-<li id="aktivitetscontainer-bro-centrum-boulebana">
+<li id="aktivitetscontainer-bro-centrum-boulebana" data-lat="59.514251" data-lng="17.64252">
 <h3>Aktivitetscontainer Bro centrum – boulebana</h3>
 <p class="addr">Bro centrum · Bro</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.514251, 17.64252</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.upplands-bro.se/uppleva-och-gora/fritidsaktiviteter/boule.html" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=upplands-bro%2Faktivitetscontainer-bro-centrum-boulebana">Visa på kartan</a>
 </li>
-<li id="bakom-malarvagen-boulebana">
+<li id="bakom-malarvagen-boulebana" data-lat="59.510601" data-lng="17.645958">
 <h3>Bakom Mälarvägen – boulebana</h3>
 <p class="addr">Bakom Mälarvägen</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.510601, 17.645958</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.upplands-bro.se/uppleva-och-gora/fritidsaktiviteter/boule.html" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=upplands-bro%2Fbakom-malarvagen-boulebana">Visa på kartan</a>
 </li>
-<li id="osm-1235088542">
+<li id="osm-1235088542" data-lat="59.497635" data-lng="17.608854">
 <h3>Boulebana i Upplands-Bro</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>59.497635, 17.608854</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1235088542" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=upplands-bro%2Fosm-1235088542">Visa på kartan</a>
 </li>
-<li id="osm-1323711549">
+<li id="osm-1323711549" data-lat="59.499837" data-lng="17.594256">
 <h3>Boulebana i Upplands-Bro</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>59.499837, 17.594256</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1323711549" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=upplands-bro%2Fosm-1323711549">Visa på kartan</a>
 </li>
-<li id="osm-347261144">
+<li id="osm-347261144" data-lat="59.488988" data-lng="17.740613">
 <h3>Boulebana i Upplands-Bro</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>59.488988, 17.740613</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/347261144" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=upplands-bro%2Fosm-347261144">Visa på kartan</a>
 </li>
-<li id="osm-733412472">
+<li id="osm-733412472" data-lat="59.487491" data-lng="17.731968">
 <h3>Boulebana i Upplands-Bro</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>59.487491, 17.731968</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/733412472" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=upplands-bro%2Fosm-733412472">Visa på kartan</a>
 </li>
-<li id="gamla-ip-boulebana">
+<li id="gamla-ip-boulebana" data-lat="59.624771" data-lng="17.606122">
 <h3>Gamla IP – boulebana</h3>
 <p class="addr">Gamla IP</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.624771, 17.606122</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.upplands-bro.se/uppleva-och-gora/fritidsaktiviteter/boule.html" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=upplands-bro%2Fgamla-ip-boulebana">Visa på kartan</a>
 </li>
-<li id="prasthagsvagen-boulebana">
+<li id="prasthagsvagen-boulebana" data-lat="59.476669" data-lng="17.749758">
 <h3>Prästhagsvägen – boulebana</h3>
 <p class="addr">Prästhagsvägen</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.476669, 17.749758</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.upplands-bro.se/uppleva-och-gora/fritidsaktiviteter/boule.html" rel="noopener noreferrer">Kommun</a></dd></dl>

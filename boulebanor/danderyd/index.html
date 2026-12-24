@@ -71,6 +71,16 @@ a.map:hover{filter:brightness(.97)}
 .foot a{font-weight:700;text-underline-offset:2px}
 a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 </style>
+<link rel="stylesheet" href="/lib/leaflet.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.Default.css">
+<link rel="stylesheet" href="/lib/maplibre-gl.css">
+<link rel="stylesheet" href="/lib/local-map.css">
+<script defer src="/lib/leaflet.js"></script>
+<script defer src="/lib/leaflet.markercluster.js"></script>
+<script defer src="/lib/maplibre-gl.js"></script>
+<script defer src="/lib/leaflet-maplibre-gl.js"></script>
+<script defer src="/lib/local-map.js"></script>
 </head>
 <body>
 <div class="wrap">
@@ -82,44 +92,49 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <main>
 <h1>Boulebanor i Danderyd</h1>
 <p class="sub">Orten och kommunen Danderyd, Stockholms län.</p>
+<dialog open id="local-map" aria-label="Karta över banor i Danderyd">
+<div class="map-bar"><strong>7 banor</strong><button type="button" aria-expanded="false" aria-controls="map-view" hidden>Visa karta i helskärm</button></div>
+<div id="map-view" hidden></div>
+<p role="status">Se banor och koordinater i listan nedan.</p>
+</dialog>
 <p class="aeo">I Danderyd finns 7 gratis, allmänna boulebanor utomhus. Sidan gäller både orten och kommunen Danderyd. Banor finns bland annat vid Sollentuna, Lomvägen, Morkullevägen. Alla har grusunderlag där underlaget är angivet.</p>
 <p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
 
 <h2>Banorna i Danderyd</h2>
 <ol class="courts">
-<li id="osm-1208446155">
+<li id="osm-1208446155" data-lat="59.407572" data-lng="17.989506">
 <h3>Boulebana i Danderyd</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>59.407572, 17.989506</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1208446155" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=danderyd%2Fosm-1208446155">Visa på kartan</a>
 </li>
-<li id="osm-128284413">
+<li id="osm-128284413" data-lat="59.41668" data-lng="18.087042">
 <h3>Boulebana i Danderyd</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>59.41668, 18.087042</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/128284413" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=danderyd%2Fosm-128284413">Visa på kartan</a>
 </li>
-<li id="osm-145299164">
+<li id="osm-145299164" data-lat="59.41352" data-lng="18.007448">
 <h3>Boulebana i Danderyd</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>59.41352, 18.007448</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/145299164" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=danderyd%2Fosm-145299164">Visa på kartan</a>
 </li>
-<li id="osm-174581234">
+<li id="osm-174581234" data-lat="59.434904" data-lng="17.998571">
 <h3>Boulebana vid Lomvägen</h3>
 <p class="addr">Lomvägen · Sollentuna</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.434904, 17.998571</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/174581234" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=sollentuna%2Fosm-174581234">Visa på kartan</a>
 </li>
-<li id="osm-9609128794">
+<li id="osm-9609128794" data-lat="59.428233" data-lng="18.002839">
 <h3>Boulebana vid Morkullevägen</h3>
 <p class="addr">Morkullevägen · Sollentuna</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.428233, 18.002839</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/9609128794" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=sollentuna%2Fosm-9609128794">Visa på kartan</a>
 </li>
-<li id="osm-21892417">
+<li id="osm-21892417" data-lat="59.431816" data-lng="18.035964">
 <h3>Enebyberg boulepark</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>59.431816, 18.035964</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/21892417" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=danderyd%2Fosm-21892417">Visa på kartan</a>
 </li>
-<li id="stockhagens-ip-boulebanor">
+<li id="stockhagens-ip-boulebanor" data-lat="59.390401" data-lng="18.069357">
 <h3>Stockhagens IP – boulebanor</h3>
 <p class="addr">Stockhagens IP</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.390401, 18.069357</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.danderyd.se/kartor/boulebanor/stockhagens-ip/" rel="noopener noreferrer">Kommun</a></dd></dl>

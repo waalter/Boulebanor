@@ -71,6 +71,16 @@ a.map:hover{filter:brightness(.97)}
 .foot a{font-weight:700;text-underline-offset:2px}
 a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 </style>
+<link rel="stylesheet" href="/lib/leaflet.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.Default.css">
+<link rel="stylesheet" href="/lib/maplibre-gl.css">
+<link rel="stylesheet" href="/lib/local-map.css">
+<script defer src="/lib/leaflet.js"></script>
+<script defer src="/lib/leaflet.markercluster.js"></script>
+<script defer src="/lib/maplibre-gl.js"></script>
+<script defer src="/lib/leaflet-maplibre-gl.js"></script>
+<script defer src="/lib/local-map.js"></script>
 </head>
 <body>
 <div class="wrap">
@@ -82,36 +92,41 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <main>
 <h1>Boulebanor i Sollefteå</h1>
 <p class="sub">Västernorrlands län. Samlingssida för orterna i kommunen.</p>
+<dialog open id="local-map" aria-label="Karta över banor i Sollefteå">
+<div class="map-bar"><strong>5 banor</strong><button type="button" aria-expanded="false" aria-controls="map-view" hidden>Visa karta i helskärm</button></div>
+<div id="map-view" hidden></div>
+<p role="status">Se banor och koordinater i listan nedan.</p>
+</dialog>
 <p class="aeo">I kommunen Sollefteå finns 5 gratis, allmänna boulebanor utomhus. Banorna ligger bland annat i Långsele. Alla har grusunderlag där underlaget är angivet.</p>
 <p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
 <h2>Orter i kommunen Sollefteå</h2>
 <p class="near"><a href="/boulebanor/langsele/">Långsele</a></p>
 <h2>Banorna i Sollefteå</h2>
 <ol class="courts">
-<li id="osm-703878344">
+<li id="osm-703878344" data-lat="63.349691" data-lng="17.006903">
 <h3>Boulebana i Sollefteå</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>63.349691, 17.006903</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/703878344" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-703878344">Visa på kartan</a>
 </li>
-<li id="erstaparken-boulebana">
+<li id="erstaparken-boulebana" data-lat="63.180072" data-lng="17.06192">
 <h3>Erstaparken – boulebana</h3>
 <p class="addr">Erstaparken</p>
 <dl class="meta"><dt>Koordinater</dt><dd>63.180072, 17.06192</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.solleftea.se/Uppleva--gora/fritid/idrottsaktiviteter-och-motion" rel="noopener noreferrer">solleftea.se</a></dd></dl>
 <a class="map" href="/?bana=solleftea%2Ferstaparken-boulebana">Visa på kartan</a>
 </li>
-<li id="helgum-boulebana">
+<li id="helgum-boulebana" data-lat="63.241264" data-lng="16.690888">
 <h3>Helgum – boulebana</h3>
 <p class="addr">Helgum</p>
 <dl class="meta"><dt>Koordinater</dt><dd>63.241264, 16.690888</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.solleftea.se/Uppleva--gora/fritid/idrottsaktiviteter-och-motion" rel="noopener noreferrer">solleftea.se</a></dd></dl>
 <a class="map" href="/?bana=solleftea%2Fhelgum-boulebana">Visa på kartan</a>
 </li>
-<li id="nipanomradet-boulebana">
+<li id="nipanomradet-boulebana" data-lat="63.176052" data-lng="17.269344">
 <h3>Nipanområdet – boulebana</h3>
 <p class="addr">Nipan</p>
 <dl class="meta"><dt>Koordinater</dt><dd>63.176052, 17.269344</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.solleftea.se/Uppleva--gora/fritid/idrottsaktiviteter-och-motion" rel="noopener noreferrer">solleftea.se</a></dd></dl>
 <a class="map" href="/?bana=solleftea%2Fnipanomradet-boulebana">Visa på kartan</a>
 </li>
-<li id="stadsparken-boulebana">
+<li id="stadsparken-boulebana" data-lat="63.168672" data-lng="17.270962">
 <h3>Stadsparken – boulebana</h3>
 <p class="addr">Stadsparken</p>
 <dl class="meta"><dt>Koordinater</dt><dd>63.168672, 17.270962</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.solleftea.se/Uppleva--gora/fritid/idrottsaktiviteter-och-motion" rel="noopener noreferrer">solleftea.se</a></dd></dl>

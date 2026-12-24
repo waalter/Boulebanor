@@ -71,6 +71,16 @@ a.map:hover{filter:brightness(.97)}
 .foot a{font-weight:700;text-underline-offset:2px}
 a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 </style>
+<link rel="stylesheet" href="/lib/leaflet.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.Default.css">
+<link rel="stylesheet" href="/lib/maplibre-gl.css">
+<link rel="stylesheet" href="/lib/local-map.css">
+<script defer src="/lib/leaflet.js"></script>
+<script defer src="/lib/leaflet.markercluster.js"></script>
+<script defer src="/lib/maplibre-gl.js"></script>
+<script defer src="/lib/leaflet-maplibre-gl.js"></script>
+<script defer src="/lib/local-map.js"></script>
 </head>
 <body>
 <div class="wrap">
@@ -82,17 +92,22 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <main>
 <h1>Boulebanor i Hörby</h1>
 <p class="sub">Orten och kommunen Hörby, Skåne län.</p>
+<dialog open id="local-map" aria-label="Karta över banor i Hörby">
+<div class="map-bar"><strong>2 banor</strong><button type="button" aria-expanded="false" aria-controls="map-view" hidden>Visa karta i helskärm</button></div>
+<div id="map-view" hidden></div>
+<p role="status">Se banor och koordinater i listan nedan.</p>
+</dialog>
 <p class="aeo">I Hörby finns 2 gratis, allmänna boulebanor utomhus. Sidan gäller både orten och kommunen Hörby. Banor finns bland annat vid Karnas backe. Alla har grusunderlag där underlaget är angivet.</p>
 <p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
 
 <h2>Banorna i Hörby</h2>
 <ol class="courts">
-<li id="osm-1373309320">
+<li id="osm-1373309320" data-lat="55.853088" data-lng="13.675781">
 <h3>Boulebana i Hörby</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>55.853088, 13.675781</dd><dt>Underlag</dt><dd>Grus</dd><dt>Antal banor</dt><dd>2</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1373309320" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=horby%2Fosm-1373309320">Visa på kartan</a>
 </li>
-<li id="karnas-backe-boulebanor">
+<li id="karnas-backe-boulebanor" data-lat="55.852935" data-lng="13.681247">
 <h3>Karnas backe – boulebanor</h3>
 <p class="addr">Karnas backe</p>
 <dl class="meta"><dt>Koordinater</dt><dd>55.852935, 13.681247</dd><dt>Underlag</dt><dd>Grus</dd><dt>Antal banor</dt><dd>7</dd><dt>Källa</dt><dd><a href="https://www.horby.se/uppleva-och-gora/idrott-motion-och-friluftsliv/friluftsliv-och-motion/karnas-backe/" rel="noopener noreferrer">Kommun</a></dd></dl>

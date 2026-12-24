@@ -71,6 +71,16 @@ a.map:hover{filter:brightness(.97)}
 .foot a{font-weight:700;text-underline-offset:2px}
 a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 </style>
+<link rel="stylesheet" href="/lib/leaflet.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.Default.css">
+<link rel="stylesheet" href="/lib/maplibre-gl.css">
+<link rel="stylesheet" href="/lib/local-map.css">
+<script defer src="/lib/leaflet.js"></script>
+<script defer src="/lib/leaflet.markercluster.js"></script>
+<script defer src="/lib/maplibre-gl.js"></script>
+<script defer src="/lib/leaflet-maplibre-gl.js"></script>
+<script defer src="/lib/local-map.js"></script>
 </head>
 <body>
 <div class="wrap">
@@ -82,33 +92,38 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <main>
 <h1>Boulebanor i Piteå</h1>
 <p class="sub">Orten och kommunen Piteå, Norrbottens län.</p>
+<dialog open id="local-map" aria-label="Karta över banor i Piteå">
+<div class="map-bar"><strong>5 banor</strong><button type="button" aria-expanded="false" aria-controls="map-view" hidden>Visa karta i helskärm</button></div>
+<div id="map-view" hidden></div>
+<p role="status">Se banor och koordinater i listan nedan.</p>
+</dialog>
 <p class="aeo">I Piteå finns 5 gratis, allmänna boulebanor utomhus. Sidan gäller både orten och kommunen Piteå. Banor finns bland annat vid Norrstrand, Norrstrandsvägen, PiteEnergi Arena / Skogs Arena. Alla har grusunderlag där underlaget är angivet.</p>
 <p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
 
 <h2>Banorna i Piteå</h2>
 <ol class="courts">
-<li id="osm-553340608">
+<li id="osm-553340608" data-lat="65.31387" data-lng="21.487199">
 <h3>Boulebana i Piteå</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>65.31387, 21.487199</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/553340608" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=pitea%2Fosm-553340608">Visa på kartan</a>
 </li>
-<li id="osm-700686035">
+<li id="osm-700686035" data-lat="65.314423" data-lng="21.503966">
 <h3>Boulebana i Piteå</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>65.314423, 21.503966</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/700686035" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=pitea%2Fosm-700686035">Visa på kartan</a>
 </li>
-<li id="osm-700978318">
+<li id="osm-700978318" data-lat="65.305073" data-lng="21.521">
 <h3>Boulebana i Piteå</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>65.305073, 21.521</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/700978318" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=pitea%2Fosm-700978318">Visa på kartan</a>
 </li>
-<li id="norrstrand-boulebanor">
+<li id="norrstrand-boulebanor" data-lat="65.32293" data-lng="21.492731">
 <h3>Norrstrand – boulebanor</h3>
 <p class="addr">Norrstrandsvägen · Norrstrand</p>
 <dl class="meta"><dt>Koordinater</dt><dd>65.32293, 21.492731</dd><dt>Underlag</dt><dd>Grus</dd><dt>Antal banor</dt><dd>20</dd><dt>Källa</dt><dd><a href="https://www.pitea.se/Upplev/se/natur/?TLcat=36_690&amp;c=7" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=pitea%2Fnorrstrand-boulebanor">Visa på kartan</a>
 </li>
-<li id="piteenergi-arena-boulebanor">
+<li id="piteenergi-arena-boulebanor" data-lat="65.324425" data-lng="21.476092">
 <h3>PiteEnergi Arena – boulebanor</h3>
 <p class="addr">PiteEnergi Arena / Skogs Arena</p>
 <dl class="meta"><dt>Koordinater</dt><dd>65.324425, 21.476092</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://friweb.pitea.se/FRI_bokning/objektinformation.aspx?objekt=621" rel="noopener noreferrer">Kommun</a></dd></dl>

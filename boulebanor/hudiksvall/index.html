@@ -71,6 +71,16 @@ a.map:hover{filter:brightness(.97)}
 .foot a{font-weight:700;text-underline-offset:2px}
 a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 </style>
+<link rel="stylesheet" href="/lib/leaflet.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.Default.css">
+<link rel="stylesheet" href="/lib/maplibre-gl.css">
+<link rel="stylesheet" href="/lib/local-map.css">
+<script defer src="/lib/leaflet.js"></script>
+<script defer src="/lib/leaflet.markercluster.js"></script>
+<script defer src="/lib/maplibre-gl.js"></script>
+<script defer src="/lib/leaflet-maplibre-gl.js"></script>
+<script defer src="/lib/local-map.js"></script>
 </head>
 <body>
 <div class="wrap">
@@ -82,28 +92,33 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <main>
 <h1>Boulebanor i Hudiksvall</h1>
 <p class="sub">Gävleborgs län. Samlingssida för orterna i kommunen.</p>
+<dialog open id="local-map" aria-label="Karta över banor i Hudiksvall">
+<div class="map-bar"><strong>4 banor</strong><button type="button" aria-expanded="false" aria-controls="map-view" hidden>Visa karta i helskärm</button></div>
+<div id="map-view" hidden></div>
+<p role="status">Se banor och koordinater i listan nedan.</p>
+</dialog>
 <p class="aeo">I kommunen Hudiksvall finns 4 gratis, allmänna boulebanor utomhus. Banorna ligger bland annat i Delsbo. Alla har grusunderlag där underlaget är angivet.</p>
 <p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
 <h2>Orter i kommunen Hudiksvall</h2>
 <p class="near"><a href="/boulebanor/delsbo/">Delsbo</a></p>
 <h2>Banorna i Hudiksvall</h2>
 <ol class="courts">
-<li id="osm-1137674932">
+<li id="osm-1137674932" data-lat="61.800474" data-lng="16.560135">
 <h3>Boulebana i Hudiksvall</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>61.800474, 16.560135</dd><dt>Underlag</dt><dd>Grus</dd><dt>Antal banor</dt><dd>2</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1137674932" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-1137674932">Visa på kartan</a>
 </li>
-<li id="osm-1138092757">
+<li id="osm-1138092757" data-lat="61.731664" data-lng="17.10409">
 <h3>Boulebana i Hudiksvall</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>61.731664, 17.10409</dd><dt>Underlag</dt><dd>Grus</dd><dt>Antal banor</dt><dd>4</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1138092757" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-1138092757">Visa på kartan</a>
 </li>
-<li id="osm-1379263866">
+<li id="osm-1379263866" data-lat="61.726547" data-lng="17.124336">
 <h3>Boulebana i Hudiksvall</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>61.726547, 17.124336</dd><dt>Underlag</dt><dd>Grus</dd><dt>Antal banor</dt><dd>3</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1379263866" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-1379263866">Visa på kartan</a>
 </li>
-<li id="osm-300921933">
+<li id="osm-300921933" data-lat="61.799826" data-lng="16.564858">
 <h3>Boulebana i Hudiksvall</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>61.799826, 16.564858</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/300921933" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-300921933">Visa på kartan</a>

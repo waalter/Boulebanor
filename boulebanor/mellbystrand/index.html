@@ -71,6 +71,16 @@ a.map:hover{filter:brightness(.97)}
 .foot a{font-weight:700;text-underline-offset:2px}
 a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 </style>
+<link rel="stylesheet" href="/lib/leaflet.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.Default.css">
+<link rel="stylesheet" href="/lib/maplibre-gl.css">
+<link rel="stylesheet" href="/lib/local-map.css">
+<script defer src="/lib/leaflet.js"></script>
+<script defer src="/lib/leaflet.markercluster.js"></script>
+<script defer src="/lib/maplibre-gl.js"></script>
+<script defer src="/lib/leaflet-maplibre-gl.js"></script>
+<script defer src="/lib/local-map.js"></script>
 </head>
 <body>
 <div class="wrap">
@@ -82,18 +92,23 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <main>
 <h1>Boulebanor i Mellbystrand</h1>
 <p class="sub">kommunen Laholm, Hallands län.</p>
+<dialog open id="local-map" aria-label="Karta över banor i Mellbystrand">
+<div class="map-bar"><strong>2 banor</strong><button type="button" aria-expanded="false" aria-controls="map-view" hidden>Visa karta i helskärm</button></div>
+<div id="map-view" hidden></div>
+<p role="status">Se banor och koordinater i listan nedan.</p>
+</dialog>
 <p class="aeo">I Mellbystrand finns 2 gratis, allmänna boulebanor utomhus. Banor finns bland annat vid Halmstad, Kolonivägen. Alla har grusunderlag där underlaget är angivet.</p>
 <p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
 <h2>Kommunen</h2>
 <p>Fler banor finns på sidan för <a href="/boulebanor/laholm/">kommunen Laholm</a>.</p>
 <h2>Banorna i Mellbystrand</h2>
 <ol class="courts">
-<li id="osm-12715877550">
+<li id="osm-12715877550" data-lat="56.454212" data-lng="12.920841">
 <h3>Boulebana i Laholm</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>56.454212, 12.920841</dd><dt>Underlag</dt><dd>Grus</dd><dt>Antal banor</dt><dd>2</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/12715877550" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-12715877550">Visa på kartan</a>
 </li>
-<li id="osm-68283113">
+<li id="osm-68283113" data-lat="56.491459" data-lng="12.936336">
 <h3>Boulebana nära Kolonivägen</h3>
 <p class="addr">Kolonivägen · Halmstad</p>
 <dl class="meta"><dt>Koordinater</dt><dd>56.491459, 12.936336</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/68283113" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>

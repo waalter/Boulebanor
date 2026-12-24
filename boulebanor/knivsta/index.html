@@ -71,6 +71,16 @@ a.map:hover{filter:brightness(.97)}
 .foot a{font-weight:700;text-underline-offset:2px}
 a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 </style>
+<link rel="stylesheet" href="/lib/leaflet.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.Default.css">
+<link rel="stylesheet" href="/lib/maplibre-gl.css">
+<link rel="stylesheet" href="/lib/local-map.css">
+<script defer src="/lib/leaflet.js"></script>
+<script defer src="/lib/leaflet.markercluster.js"></script>
+<script defer src="/lib/maplibre-gl.js"></script>
+<script defer src="/lib/leaflet-maplibre-gl.js"></script>
+<script defer src="/lib/local-map.js"></script>
 </head>
 <body>
 <div class="wrap">
@@ -82,22 +92,27 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <main>
 <h1>Boulebanor i Knivsta</h1>
 <p class="sub">Orten och kommunen Knivsta, Uppsala län.</p>
+<dialog open id="local-map" aria-label="Karta över banor i Knivsta">
+<div class="map-bar"><strong>3 banor</strong><button type="button" aria-expanded="false" aria-controls="map-view" hidden>Visa karta i helskärm</button></div>
+<div id="map-view" hidden></div>
+<p role="status">Se banor och koordinater i listan nedan.</p>
+</dialog>
 <p class="aeo">I Knivsta finns 3 gratis, allmänna boulebanor utomhus. Sidan gäller både orten och kommunen Knivsta. Banor finns bland annat vid CIK östra entrén. Alla har grusunderlag där underlaget är angivet.</p>
 <p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
 
 <h2>Banorna i Knivsta</h2>
 <ol class="courts">
-<li id="osm-362250891">
+<li id="osm-362250891" data-lat="59.726025" data-lng="17.8012">
 <h3>Boulebana i Knivsta</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>59.726025, 17.8012</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/362250891" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=knivsta%2Fosm-362250891">Visa på kartan</a>
 </li>
-<li id="osm-515505763">
+<li id="osm-515505763" data-lat="59.734894" data-lng="17.645032">
 <h3>Boulebana i Knivsta</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>59.734894, 17.645032</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/515505763" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=knivsta%2Fosm-515505763">Visa på kartan</a>
 </li>
-<li id="cik-boulebanor">
+<li id="cik-boulebanor" data-lat="59.721429" data-lng="17.79213">
 <h3>CIK – boulebanor</h3>
 <p class="addr">CIK östra entrén</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.721429, 17.79213</dd><dt>Underlag</dt><dd>Grus</dd><dt>Antal banor</dt><dd>10</dd><dt>Källa</dt><dd><a href="https://knivsta.se/nyhetspublicering/nyhetsarkiv/nyheter-uppleva-och-gora-2021/2021-06-23-nu-invigs-de-nya-boulebanorna-vid-cik" rel="noopener noreferrer">Kommun</a></dd></dl>

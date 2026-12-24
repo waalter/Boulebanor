@@ -71,6 +71,16 @@ a.map:hover{filter:brightness(.97)}
 .foot a{font-weight:700;text-underline-offset:2px}
 a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 </style>
+<link rel="stylesheet" href="/lib/leaflet.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.Default.css">
+<link rel="stylesheet" href="/lib/maplibre-gl.css">
+<link rel="stylesheet" href="/lib/local-map.css">
+<script defer src="/lib/leaflet.js"></script>
+<script defer src="/lib/leaflet.markercluster.js"></script>
+<script defer src="/lib/maplibre-gl.js"></script>
+<script defer src="/lib/leaflet-maplibre-gl.js"></script>
+<script defer src="/lib/local-map.js"></script>
 </head>
 <body>
 <div class="wrap">
@@ -82,408 +92,413 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <main>
 <h1>Boulebanor i Stockholm</h1>
 <p class="sub">Orten och kommunen Stockholm, Stockholms län.</p>
+<dialog open id="local-map" aria-label="Karta över banor i Stockholm">
+<div class="map-bar"><strong>67 banor</strong><button type="button" aria-expanded="false" aria-controls="map-view" hidden>Visa karta i helskärm</button></div>
+<div id="map-view" hidden></div>
+<p role="status">Se banor och koordinater i listan nedan.</p>
+</dialog>
 <p class="aeo">I Stockholm finns 67 gratis, allmänna boulebanor utomhus. Sidan gäller både orten och kommunen Stockholm. Banor finns bland annat vid Bandhagen / Enskede-Årsta-Vantör, Södermalm, Björns trädgård, Medborgarplatsen. 61 av 67 har grusunderlag. 3 banor är belysta.</p>
 <p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
 
 <h2>Banorna i Stockholm</h2>
 <ol class="courts">
-<li id="bjorksundsslingan">
+<li id="bjorksundsslingan" data-lat="59.268526" data-lng="18.051159">
 <h3>Björksundsslingans boulebana</h3>
 <p class="addr">Björksundsslingan 69 · Bandhagen / Enskede-Årsta-Vantör</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.268526, 18.051159</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://motionera.stockholm/hitta-oppna-bollplaner/bollplan/bjorksundsslingans-boulebana" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=stockholm%2Fbjorksundsslingan">Visa på kartan</a>
 </li>
-<li id="bjorns-tradgard">
+<li id="bjorns-tradgard" data-lat="59.315046" data-lng="18.073851">
 <h3>Björns trädgård (informellt boulespel)</h3>
 <p class="addr">Björns trädgård, Medborgarplatsen · Södermalm</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.315046, 18.073851</dd><dt>Källa</dt><dd><a href="https://meetingspublic.stockholm.se/welcome-sv/namnder-styrelser/sodermalms-stadsdelsnamnd/mote-2023-08-24/agenda/tjansteutlatandepdf-69482?downloadMode=open" rel="noopener noreferrer">meetingspublic.stockholm.se</a></dd></dl>
 <a class="map" href="/?bana=stockholm%2Fbjorns-tradgard">Visa på kartan</a>
 </li>
-<li id="blasutparken">
+<li id="blasutparken" data-lat="59.293003" data-lng="18.090091">
 <h3>Blåsutparkens boulebana</h3>
 <p class="addr">Blåsutvägen 15 · Johanneshov / Enskede-Årsta-Vantör</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.293003, 18.090091</dd><dt>Belysning</dt><dd>Belyst</dd><dt>Underlag</dt><dd>Grus</dd><dt>Antal banor</dt><dd>2</dd><dt>Källa</dt><dd><a href="https://motionera.stockholm/hitta-oppna-bollplaner/bollplan/blasutparkens-boulebana" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=stockholm%2Fblasutparken">Visa på kartan</a>
 </li>
-<li id="osm-1069183402">
+<li id="osm-1069183402" data-lat="59.334412" data-lng="17.989761">
 <h3>Boulebana i Stockholm</h3>
 <p class="addr">Solna</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.334412, 17.989761</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1069183402" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=solna%2Fosm-1069183402">Visa på kartan</a>
 </li>
-<li id="osm-138634763">
+<li id="osm-138634763" data-lat="59.329557" data-lng="17.913798">
 <h3>Boulebana i Stockholm</h3>
 <p class="addr">Solna</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.329557, 17.913798</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/138634763" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=solna%2Fosm-138634763">Visa på kartan</a>
 </li>
-<li id="osm-38157084">
+<li id="osm-38157084" data-lat="59.361113" data-lng="17.830586">
 <h3>Boulebana i Stockholm</h3>
 <p class="addr">Solna</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.361113, 17.830586</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/38157084" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=solna%2Fosm-38157084">Visa på kartan</a>
 </li>
-<li id="osm-443030839">
+<li id="osm-443030839" data-lat="59.332226" data-lng="17.996601">
 <h3>Boulebana i Stockholm</h3>
 <p class="addr">Solna</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.332226, 17.996601</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/443030839" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=solna%2Fosm-443030839">Visa på kartan</a>
 </li>
-<li id="osm-553033961">
+<li id="osm-553033961" data-lat="59.366158" data-lng="17.833546">
 <h3>Boulebana i Stockholm</h3>
 <p class="addr">Solna</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.366158, 17.833546</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/553033961" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=solna%2Fosm-553033961">Visa på kartan</a>
 </li>
-<li id="osm-608654590">
+<li id="osm-608654590" data-lat="59.365291" data-lng="17.831167">
 <h3>Boulebana i Stockholm</h3>
 <p class="addr">Solna</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.365291, 17.831167</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/608654590" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=solna%2Fosm-608654590">Visa på kartan</a>
 </li>
-<li id="osm-776092400">
+<li id="osm-776092400" data-lat="59.358777" data-lng="17.839795">
 <h3>Boulebana i Stockholm</h3>
 <p class="addr">Solna</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.358777, 17.839795</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/776092400" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=solna%2Fosm-776092400">Visa på kartan</a>
 </li>
-<li id="osm-6575035221">
+<li id="osm-6575035221" data-lat="59.300617" data-lng="17.962372">
 <h3>Boulebana nära Dockhemsstigen</h3>
 <p class="addr">Dockhemsstigen</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.300617, 17.962372</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/6575035221" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=stockholm%2Fosm-6575035221">Visa på kartan</a>
 </li>
-<li id="osm-42374763">
+<li id="osm-42374763" data-lat="59.318683" data-lng="17.99469">
 <h3>Boulebana nära Essinge Strandstig</h3>
 <p class="addr">Essinge Strandstig</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.318683, 17.99469</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/42374763" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=stockholm%2Fosm-42374763">Visa på kartan</a>
 </li>
-<li id="osm-9784891344">
+<li id="osm-9784891344" data-lat="59.318329" data-lng="18.075873">
 <h3>Boulebana nära Mosebacke terrass</h3>
 <p class="addr">Mosebacke terrass</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.318329, 18.075873</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/9784891344" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=stockholm%2Fosm-9784891344">Visa på kartan</a>
 </li>
-<li id="osm-232381117">
+<li id="osm-232381117" data-lat="59.285704" data-lng="18.005065">
 <h3>Boulebana nära Smaragdstigen</h3>
 <p class="addr">Smaragdstigen</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.285704, 18.005065</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/232381117" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=stockholm%2Fosm-232381117">Visa på kartan</a>
 </li>
-<li id="osm-42038914">
+<li id="osm-42038914" data-lat="59.338185" data-lng="18.053369">
 <h3>Boulebana nära Tegnérlunden</h3>
 <p class="addr">Tegnérlunden</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.338185, 18.053369</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/42038914" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=stockholm%2Fosm-42038914">Visa på kartan</a>
 </li>
-<li id="osm-127409439">
+<li id="osm-127409439" data-lat="59.302325" data-lng="18.008247">
 <h3>Boulebana nära Vattenledningsvägen</h3>
 <p class="addr">Vattenledningsvägen</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.302325, 18.008247</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/127409439" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=stockholm%2Fosm-127409439">Visa på kartan</a>
 </li>
-<li id="osm-549406069">
+<li id="osm-549406069" data-lat="59.28034" data-lng="18.032474">
 <h3>Boulebana nära Vibyholmsvägen</h3>
 <p class="addr">Vibyholmsvägen</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.28034, 18.032474</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/549406069" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=stockholm%2Fosm-549406069">Visa på kartan</a>
 </li>
-<li id="osm-127608667">
+<li id="osm-127608667" data-lat="59.397544" data-lng="17.898786">
 <h3>Boulebana vid Elinsborgsbacken</h3>
 <p class="addr">Elinsborgsbacken · Sollentuna</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.397544, 17.898786</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/127608667" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=sollentuna%2Fosm-127608667">Visa på kartan</a>
 </li>
-<li id="osm-829444790">
+<li id="osm-829444790" data-lat="59.239022" data-lng="18.083571">
 <h3>Boulebana vid Farstagårdsvägen</h3>
 <p class="addr">Farstagårdsvägen · Haninge</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.239022, 18.083571</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/829444790" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=haninge%2Fosm-829444790">Visa på kartan</a>
 </li>
-<li id="osm-11738967867">
+<li id="osm-11738967867" data-lat="59.245089" data-lng="18.085866">
 <h3>Boulebana vid Forshagagatan</h3>
 <p class="addr">Forshagagatan · Nacka</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.245089, 18.085866</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/11738967867" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=nacka%2Fosm-11738967867">Visa på kartan</a>
 </li>
-<li id="osm-7706938080">
+<li id="osm-7706938080" data-lat="59.262818" data-lng="18.084189">
 <h3>Boulebana vid Gubbängstorget</h3>
 <p class="addr">Gubbängstorget · Nacka</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.262818, 18.084189</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/7706938080" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=nacka%2Fosm-7706938080">Visa på kartan</a>
 </li>
-<li id="osm-1339226125">
+<li id="osm-1339226125" data-lat="59.290411" data-lng="18.117845">
 <h3>Boulebana vid Halmstadsvägen</h3>
 <p class="addr">Halmstadsvägen · Nacka</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.290411, 18.117845</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1339226125" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=nacka%2Fosm-1339226125">Visa på kartan</a>
 </li>
-<li id="osm-310364915">
+<li id="osm-310364915" data-lat="59.291355" data-lng="17.967738">
 <h3>Boulebana vid Isgränd</h3>
 <p class="addr">Isgränd</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.291355, 17.967738</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/310364915" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=stockholm%2Fosm-310364915">Visa på kartan</a>
 </li>
-<li id="osm-11758664318">
+<li id="osm-11758664318" data-lat="59.262709" data-lng="18.081079">
 <h3>Boulebana vid Knektvägen</h3>
 <p class="addr">Knektvägen · Nacka</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.262709, 18.081079</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/11758664318" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=nacka%2Fosm-11758664318">Visa på kartan</a>
 </li>
-<li id="osm-1414619895">
+<li id="osm-1414619895" data-lat="59.329645" data-lng="18.0146">
 <h3>Boulebana vid Konradsbergsgatan</h3>
 <p class="addr">Konradsbergsgatan</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.329645, 18.0146</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1414619895" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=stockholm%2Fosm-1414619895">Visa på kartan</a>
 </li>
-<li id="osm-422647245">
+<li id="osm-422647245" data-lat="59.331501" data-lng="18.043087">
 <h3>Boulebana vid Kungsholmsgatan</h3>
 <p class="addr">Kungsholmsgatan</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.331501, 18.043087</dd><dt>Underlag</dt><dd>Grus</dd><dt>Antal banor</dt><dd>2</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/422647245" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=stockholm%2Fosm-422647245">Visa på kartan</a>
 </li>
-<li id="osm-13758761">
+<li id="osm-13758761" data-lat="59.259644" data-lng="18.021704">
 <h3>Boulebana vid Lerbäcksgränd</h3>
 <p class="addr">Lerbäcksgränd</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.259644, 18.021704</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/13758761" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=stockholm%2Fosm-13758761">Visa på kartan</a>
 </li>
-<li id="osm-751731571">
+<li id="osm-751731571" data-lat="59.335098" data-lng="18.08798">
 <h3>Boulebana vid Linnégatan</h3>
 <p class="addr">Linnégatan</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.335098, 18.08798</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/751731571" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=stockholm%2Fosm-751731571">Visa på kartan</a>
 </li>
-<li id="osm-7633130575">
+<li id="osm-7633130575" data-lat="59.243718" data-lng="18.075551">
 <h3>Boulebana vid Magelungsvägen</h3>
 <p class="addr">Magelungsvägen · Nacka</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.243718, 18.075551</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/7633130575" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=nacka%2Fosm-7633130575">Visa på kartan</a>
 </li>
-<li id="osm-493761488">
+<li id="osm-493761488" data-lat="59.314565" data-lng="18.106794">
 <h3>Boulebana vid Masthamnen</h3>
 <p class="addr">Masthamnen</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.314565, 18.106794</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/493761488" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=stockholm%2Fosm-493761488">Visa på kartan</a>
 </li>
-<li id="osm-1128008264">
+<li id="osm-1128008264" data-lat="59.269749" data-lng="18.091943">
 <h3>Boulebana vid Olympiavägen</h3>
 <p class="addr">Olympiavägen · Nacka</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.269749, 18.091943</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1128008264" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=nacka%2Fosm-1128008264">Visa på kartan</a>
 </li>
-<li id="osm-818166400">
+<li id="osm-818166400" data-lat="59.254714" data-lng="18.081301">
 <h3>Boulebana vid Ormbacken</h3>
 <p class="addr">Ormbacken · Nacka</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.254714, 18.081301</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/818166400" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=nacka%2Fosm-818166400">Visa på kartan</a>
 </li>
-<li id="osm-584793614">
+<li id="osm-584793614" data-lat="59.262137" data-lng="18.094278">
 <h3>Boulebana vid Panelvägen</h3>
 <p class="addr">Panelvägen · Nacka</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.262137, 18.094278</dd><dt>Underlag</dt><dd>Grus</dd><dt>Antal banor</dt><dd>2</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/584793614" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=nacka%2Fosm-584793614">Visa på kartan</a>
 </li>
-<li id="osm-1360452916">
+<li id="osm-1360452916" data-lat="59.273404" data-lng="18.136941">
 <h3>Boulebana vid Rusthållarvägen</h3>
 <p class="addr">Rusthållarvägen · Nacka</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.273404, 18.136941</dd><dt>Underlag</dt><dd>Grus</dd><dt>Antal banor</dt><dd>2</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1360452916" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=nacka%2Fosm-1360452916">Visa på kartan</a>
 </li>
-<li id="osm-1049742529">
+<li id="osm-1049742529" data-lat="59.328752" data-lng="18.026676">
 <h3>Boulebana vid Rålambshovsleden</h3>
 <p class="addr">Rålambshovsleden</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.328752, 18.026676</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1049742529" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=stockholm%2Fosm-1049742529">Visa på kartan</a>
 </li>
-<li id="osm-980565931">
+<li id="osm-980565931" data-lat="59.307755" data-lng="18.029066">
 <h3>Boulebana vid Sjövikstorget</h3>
 <p class="addr">Sjövikstorget</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.307755, 18.029066</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/980565931" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=stockholm%2Fosm-980565931">Visa på kartan</a>
 </li>
-<li id="osm-772949911">
+<li id="osm-772949911" data-lat="59.278838" data-lng="18.005461">
 <h3>Boulebana vid Sten Stures Gränd</h3>
 <p class="addr">Sten Stures Gränd</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.278838, 18.005461</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/772949911" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=stockholm%2Fosm-772949911">Visa på kartan</a>
 </li>
-<li id="osm-1205851276">
+<li id="osm-1205851276" data-lat="59.313043" data-lng="18.064201">
 <h3>Boulebana vid Södermalmsallén</h3>
 <p class="addr">Södermalmsallén</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.313043, 18.064201</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1205851276" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=stockholm%2Fosm-1205851276">Visa på kartan</a>
 </li>
-<li id="osm-819984578">
+<li id="osm-819984578" data-lat="59.271645" data-lng="18.084058">
 <h3>Boulebana vid Tallkrogsplan</h3>
 <p class="addr">Tallkrogsplan · Nacka</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.271645, 18.084058</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/819984578" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=nacka%2Fosm-819984578">Visa på kartan</a>
 </li>
-<li id="osm-204239674">
+<li id="osm-204239674" data-lat="59.398869" data-lng="17.940599">
 <h3>Boulebana vid Thorvaldsengången</h3>
 <p class="addr">Thorvaldsengången · Sollentuna</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.398869, 17.940599</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/204239674" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=sollentuna%2Fosm-204239674">Visa på kartan</a>
 </li>
-<li id="osm-944848200">
+<li id="osm-944848200" data-lat="59.286766" data-lng="18.12287">
 <h3>Boulebana vid Understensvägen</h3>
 <p class="addr">Understensvägen · Nacka</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.286766, 18.12287</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/944848200" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=nacka%2Fosm-944848200">Visa på kartan</a>
 </li>
-<li id="osm-310364870">
+<li id="osm-310364870" data-lat="59.296945" data-lng="17.977221">
 <h3>Boulebana vid Valutavägen</h3>
 <p class="addr">Valutavägen</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.296945, 17.977221</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/310364870" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=stockholm%2Fosm-310364870">Visa på kartan</a>
 </li>
-<li id="osm-377754697">
+<li id="osm-377754697" data-lat="59.355655" data-lng="18.094517">
 <h3>Boulebana vid Vardagslivets gång</h3>
 <p class="addr">Vardagslivets gång</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.355655, 18.094517</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/377754697" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=stockholm%2Fosm-377754697">Visa på kartan</a>
 </li>
-<li id="osm-765972308">
+<li id="osm-765972308" data-lat="59.340718" data-lng="18.043618">
 <h3>Boulebana vid Vasaparken</h3>
 <p class="addr">Vasaparken</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.340718, 18.043618</dd><dt>Underlag</dt><dd>Grus</dd><dt>Antal banor</dt><dd>2</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/765972308" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=stockholm%2Fosm-765972308">Visa på kartan</a>
 </li>
-<li id="osm-997705921">
+<li id="osm-997705921" data-lat="59.2843" data-lng="18.121833">
 <h3>Boulebana vid Vikstensvägen</h3>
 <p class="addr">Vikstensvägen · Nacka</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.2843, 18.121833</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/997705921" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=nacka%2Fosm-997705921">Visa på kartan</a>
 </li>
-<li id="osm-562718636">
+<li id="osm-562718636" data-lat="59.263808" data-lng="18.134858">
 <h3>Boulebana vid Zeppelinargatan</h3>
 <p class="addr">Zeppelinargatan · Nacka</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.263808, 18.134858</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/562718636" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=nacka%2Fosm-562718636">Visa på kartan</a>
 </li>
-<li id="dalbotten">
+<li id="dalbotten" data-lat="59.262436" data-lng="18.049427">
 <h3>Dalbottens boulebana</h3>
 <p class="addr">Vrenavägen 6 · Högdalen / Enskede-Årsta-Vantör</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.262436, 18.049427</dd><dt>Underlag</dt><dd>Grus</dd><dt>Antal banor</dt><dd>2</dd><dt>Källa</dt><dd><a href="https://motionera.stockholm/hitta-oppna-bollplaner/bollplan/dalbottens-boulebana" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=stockholm%2Fdalbotten">Visa på kartan</a>
 </li>
-<li id="enskedefaltet">
+<li id="enskedefaltet" data-lat="59.288363" data-lng="18.061066">
 <h3>Enskedefältets boulebana (vid Enskede värdshus)</h3>
 <p class="addr">Bägersta byväg 1 · Enskedefältet / Enskede-Årsta-Vantör</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.288363, 18.061066</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.mitti.se/nyheter/boulebanan-fixades-pa-ingelas-initiativ--infriar-lofte-6.3.332656.91db984898" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=stockholm%2Fenskedefaltet">Visa på kartan</a>
 </li>
-<li id="flatenbadet">
+<li id="flatenbadet" data-lat="59.257349" data-lng="18.165488">
 <h3>Flatenbadet – boulebanor</h3>
 <p class="addr">Flatenvägen 200 · Flaten / Skarpnäck</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.257349, 18.165488</dd><dt>Källa</dt><dd><a href="https://parker.stockholm/hitta-badplats/badplats/flatenbadet-allmanna" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=stockholm%2Fflatenbadet">Visa på kartan</a>
 </li>
-<li id="gransatra-satradalsparken">
+<li id="gransatra-satradalsparken" data-lat="59.285646" data-lng="17.916114">
 <h3>Gransätra / Sätradalsparken boulebana</h3>
 <p class="addr">Gransätragränd (nedanför port 41), Skärholmen · Sätra / Skärholmen</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.285646, 17.916114</dd><dt>Källa</dt><dd><a href="https://www.hsb.se/stockholm/brf/gransatra/om-gransatra/faciliteter-i-gransatra/boulebana/" rel="noopener noreferrer">hsb.se</a></dd></dl>
 <a class="map" href="/?bana=stockholm%2Fgransatra-satradalsparken">Visa på kartan</a>
 </li>
-<li id="grynkvarnsparken">
+<li id="grynkvarnsparken" data-lat="59.296281" data-lng="18.072089">
 <h3>Grynkvarnsparkens boulebana</h3>
 <p class="addr">Skulptörvägen 30 · Johanneshov / Enskede-Årsta-Vantör</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.296281, 18.072089</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://motionera.stockholm/hitta-oppna-bollplaner/bollplan/grynkvarnsparkens-boulebana" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=stockholm%2Fgrynkvarnsparken">Visa på kartan</a>
 </li>
-<li id="gotaforsvagen">
+<li id="gotaforsvagen" data-lat="59.271226" data-lng="18.055577">
 <h3>Götaforsvägens aktivitetspark – Boulebana</h3>
 <p class="addr">Götaforsvägen 8 · Stureby / Enskede-Årsta-Vantör</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.271226, 18.055577</dd><dt>Belysning</dt><dd>Belyst</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://motionera.stockholm/hitta-oppna-bollplaner/bollplan/gotaforsvagens-aktivitetspark-boulebana" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=stockholm%2Fgotaforsvagen">Visa på kartan</a>
 </li>
-<li id="vallingby-kanngjutargrand">
+<li id="vallingby-kanngjutargrand" data-lat="59.360059" data-lng="17.866689">
 <h3>Kanngjutargränd boulebana (Vällingby)</h3>
 <p class="addr">Kanngjutargränd, Vällingby · Vällingby / Hässelby-Vällingby</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.360059, 17.866689</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.svenskabostader.se/hemokrati/succe-med-riktig-boulebana/" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=stockholm%2Fvallingby-kanngjutargrand">Visa på kartan</a>
 </li>
-<li id="lindeparken">
+<li id="lindeparken" data-lat="59.292616" data-lng="18.069894">
 <h3>Lindeparkens boulebana</h3>
 <p class="addr">Dammtrappgatan 12 · Linde / Enskede-Årsta-Vantör</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.292616, 18.069894</dd><dt>Underlag</dt><dd>Grus</dd><dt>Antal banor</dt><dd>2</dd><dt>Källa</dt><dd><a href="https://motionera.stockholm/hitta-oppna-bollplaner/bollplan/lindeparkens-boulebana" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=stockholm%2Flindeparken">Visa på kartan</a>
 </li>
-<li id="minneberg">
+<li id="minneberg" data-lat="59.339478" data-lng="17.990507">
 <h3>Minnebergsparken boulebana</h3>
 <p class="addr">Minnebergsparken (nedanför Svartviks torg), Bromma · Minneberg / Bromma</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.339478, 17.990507</dd><dt>Källa</dt><dd><a href="https://parker.stockholm/hitta-lekplatser-parklekar-plaskdammar/lekplats/lekplatsen-minneberg" rel="noopener noreferrer">parker.stockholm</a></dd></dl>
 <a class="map" href="/?bana=stockholm%2Fminneberg">Visa på kartan</a>
 </li>
-<li id="olympiaplan">
+<li id="olympiaplan" data-lat="59.270306" data-lng="18.091866">
 <h3>Olympiaplan (grusplan för boule)</h3>
 <p class="addr">Olympiaplan, Tallkrogen · Tallkrogen / Farsta</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.270306, 18.091866</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://parker.stockholm/parker/olympiaplan/" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=stockholm%2Folympiaplan">Visa på kartan</a>
 </li>
-<li id="osm-1253275293">
+<li id="osm-1253275293" data-lat="59.329491" data-lng="18.03318">
 <h3>Pontonjärparken boule</h3>
 <p class="addr">Pontonjärparken boule</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.329491, 18.03318</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1253275293" rel="noopener noreferrer">OpenStreetMap och kommun</a></dd></dl>
 <a class="map" href="/?bana=stockholm%2Fosm-1253275293">Visa på kartan</a>
 </li>
-<li id="spanga-kronofogdevagen">
+<li id="spanga-kronofogdevagen" data-lat="59.383749" data-lng="17.886957">
 <h3>Spånga boulebana (Kronofogdevägen)</h3>
 <p class="addr">Kronofogdevägen (parkstråk nära Spånga centrum) · Spånga / Järva</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.383749, 17.886957</dd><dt>Källa</dt><dd><a href="https://motionera.stockholm/hitta-utegym/utegym/spanga-utegym" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=stockholm%2Fspanga-kronofogdevagen">Visa på kartan</a>
 </li>
-<li id="stamparken">
+<li id="stamparken" data-lat="59.283492" data-lng="18.039207">
 <h3>Stamparkens boulebana</h3>
 <p class="addr">Stamgatan 30 · Östberga / Enskede-Årsta-Vantör</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.283492, 18.039207</dd><dt>Underlag</dt><dd>Grus</dd><dt>Antal banor</dt><dd>2</dd><dt>Källa</dt><dd><a href="https://motionera.stockholm/hitta-oppna-bollplaner/bollplan/stamparkens-boulebana" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=stockholm%2Fstamparken">Visa på kartan</a>
 </li>
-<li id="sodermalmsallen">
+<li id="sodermalmsallen" data-lat="59.314261" data-lng="18.067048">
 <h3>Södermalmsallén (grusyta för bollspel)</h3>
 <p class="addr">Fatburs Brunnsgata 14–16 · Södermalm</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.314261, 18.067048</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://meetingspublic.stockholm.se/welcome-sv/namnder-styrelser/sodermalms-stadsdelsnamnd/mote-2022-01-27/agenda/tjansteutlatande-medborgarforslag-angaende-boulebanor-i-sodermalmsallenpdf?downloadMode=open" rel="noopener noreferrer">meetingspublic.stockholm.se</a></dd></dl>
 <a class="map" href="/?bana=stockholm%2Fsodermalmsallen">Visa på kartan</a>
 </li>
-<li id="teaterparken">
+<li id="teaterparken" data-lat="59.296806" data-lng="17.983107">
 <h3>Teaterparkens boulebana</h3>
 <p class="addr">Teaterparken (mellan Telefonvägen och Sparbanksvägen) · Hägerstensåsen / Hägersten-Älvsjö</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.296806, 17.983107</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://parker.stockholm/parker/teaterparken/" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=stockholm%2Fteaterparken">Visa på kartan</a>
 </li>
-<li id="vasaparken">
+<li id="vasaparken" data-lat="59.339676" data-lng="18.041487">
 <h3>Vasaparkens bouleplaner</h3>
 <p class="addr">Vasaparken (östra delen, nära Odengatan/Dalagatan) · Vasastaden / Norra innerstaden</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.339676, 18.041487</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://parker.stockholm/parker/vasaparken/" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=stockholm%2Fvasaparken">Visa på kartan</a>
 </li>
-<li id="vippan">
+<li id="vippan" data-lat="59.285056" data-lng="17.969319">
 <h3>Vippans boulebana (vid öppna bollplanen)</h3>
 <p class="addr">Agnes Lagerstedts gata 10 · Fruängen / Hägersten-Älvsjö</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.285056, 17.969319</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://motionera.stockholm/hitta-oppna-bollplaner/bollplan/vippans-oppna-bollplan" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=stockholm%2Fvippan">Visa på kartan</a>
 </li>
-<li id="osm-17984594">
+<li id="osm-17984594" data-lat="59.271957" data-lng="17.895257">
 <h3>Vårbergs IP - Boule</h3>
 <p class="addr">Salem</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.271957, 17.895257</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/17984594" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=salem%2Fosm-17984594">Visa på kartan</a>
 </li>
-<li id="arstaliden">
+<li id="arstaliden" data-lat="59.300258" data-lng="18.042907">
 <h3>Årstalidens boulebana</h3>
 <p class="addr">Ottsjövägen 26 · Årsta / Enskede-Årsta-Vantör</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.300258, 18.042907</dd><dt>Belysning</dt><dd>Belyst</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://motionera.stockholm/hitta-oppna-bollplaner/bollplan/arstalidens-boulebana" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=stockholm%2Farstaliden">Visa på kartan</a>
 </li>
-<li id="alvsborgsparken">
+<li id="alvsborgsparken" data-lat="59.307678" data-lng="18.073419">
 <h3>Älvsborgsparkens bouleyta</h3>
 <p class="addr">Ringvägen 109 (Älvsborgsparken, Skanstull) · Södermalm</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.307678, 18.073419</dd><dt>Underlag</dt><dd>Stenmjöl</dd><dt>Antal banor</dt><dd>2</dd><dt>Källa</dt><dd><a href="https://meetingspublic.stockholm.se/welcome-sv/namnder-styrelser/sodermalms-stadsdelsnamnd/mote-2023-08-24/agenda/tjansteutlatandepdf-69482?downloadMode=open" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=stockholm%2Falvsborgsparken">Visa på kartan</a>
 </li>
-<li id="ostbergahojden">
+<li id="ostbergahojden" data-lat="59.285542" data-lng="18.034796">
 <h3>Östbergahöjdens boulebana</h3>
 <p class="addr">Knäredsgränd 3 · Östberga / Enskede-Årsta-Vantör</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.285542, 18.034796</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://motionera.stockholm/hitta-oppna-bollplaner/bollplan/ostbergahojdens-boulebana" rel="noopener noreferrer">Kommun</a></dd></dl>

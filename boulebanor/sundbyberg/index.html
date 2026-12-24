@@ -71,6 +71,16 @@ a.map:hover{filter:brightness(.97)}
 .foot a{font-weight:700;text-underline-offset:2px}
 a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 </style>
+<link rel="stylesheet" href="/lib/leaflet.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.Default.css">
+<link rel="stylesheet" href="/lib/maplibre-gl.css">
+<link rel="stylesheet" href="/lib/local-map.css">
+<script defer src="/lib/leaflet.js"></script>
+<script defer src="/lib/leaflet.markercluster.js"></script>
+<script defer src="/lib/maplibre-gl.js"></script>
+<script defer src="/lib/leaflet-maplibre-gl.js"></script>
+<script defer src="/lib/local-map.js"></script>
 </head>
 <body>
 <div class="wrap">
@@ -82,30 +92,35 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <main>
 <h1>Boulebanor i Sundbyberg</h1>
 <p class="sub">Orten och kommunen Sundbyberg, Stockholms län.</p>
+<dialog open id="local-map" aria-label="Karta över banor i Sundbyberg">
+<div class="map-bar"><strong>4 banor</strong><button type="button" aria-expanded="false" aria-controls="map-view" hidden>Visa karta i helskärm</button></div>
+<div id="map-view" hidden></div>
+<p role="status">Se banor och koordinater i listan nedan.</p>
+</dialog>
 <p class="aeo">I Sundbyberg finns 4 gratis, allmänna boulebanor utomhus. Sidan gäller både orten och kommunen Sundbyberg. Banor finns bland annat vid Salem, Solna, Sollentuna. Alla har grusunderlag där underlaget är angivet.</p>
 <p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
 
 <h2>Banorna i Sundbyberg</h2>
 <ol class="courts">
-<li id="osm-397935526">
+<li id="osm-397935526" data-lat="59.28035" data-lng="17.851712">
 <h3>Boulebana i Sundbyberg</h3>
 <p class="addr">Salem</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.28035, 17.851712</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/397935526" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=salem%2Fosm-397935526">Visa på kartan</a>
 </li>
-<li id="osm-1458527284">
+<li id="osm-1458527284" data-lat="59.365462" data-lng="17.973989">
 <h3>Boulebana i Sundbyberg</h3>
 <p class="addr">Solna</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.365462, 17.973989</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1458527284" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=solna%2Fosm-1458527284">Visa på kartan</a>
 </li>
-<li id="osm-1515389597">
+<li id="osm-1515389597" data-lat="59.368341" data-lng="17.95152">
 <h3>Boulebana i Sundbyberg</h3>
 <p class="addr">Solna</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.368341, 17.95152</dd><dt>Underlag</dt><dd>Grus</dd><dt>Antal banor</dt><dd>2</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1515389597" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=solna%2Fosm-1515389597">Visa på kartan</a>
 </li>
-<li id="tegelhagens-gronomrade-boulebana">
+<li id="tegelhagens-gronomrade-boulebana" data-lat="59.407576" data-lng="17.979078">
 <h3>Tegelhagens grönområde – boulebana</h3>
 <p class="addr">Tegelhagen · Sollentuna</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.407576, 17.979078</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.sollentuna.se/boule" rel="noopener noreferrer">Kommun</a></dd></dl>

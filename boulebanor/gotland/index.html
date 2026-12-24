@@ -71,6 +71,16 @@ a.map:hover{filter:brightness(.97)}
 .foot a{font-weight:700;text-underline-offset:2px}
 a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 </style>
+<link rel="stylesheet" href="/lib/leaflet.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.Default.css">
+<link rel="stylesheet" href="/lib/maplibre-gl.css">
+<link rel="stylesheet" href="/lib/local-map.css">
+<script defer src="/lib/leaflet.js"></script>
+<script defer src="/lib/leaflet.markercluster.js"></script>
+<script defer src="/lib/maplibre-gl.js"></script>
+<script defer src="/lib/leaflet-maplibre-gl.js"></script>
+<script defer src="/lib/local-map.js"></script>
 </head>
 <body>
 <div class="wrap">
@@ -82,53 +92,58 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <main>
 <h1>Boulebanor i Gotland</h1>
 <p class="sub">Gotlands län. Samlingssida för orterna i kommunen.</p>
+<dialog open id="local-map" aria-label="Karta över banor i Gotland">
+<div class="map-bar"><strong>9 banor</strong><button type="button" aria-expanded="false" aria-controls="map-view" hidden>Visa karta i helskärm</button></div>
+<div id="map-view" hidden></div>
+<p role="status">Se banor och koordinater i listan nedan.</p>
+</dialog>
 <p class="aeo">I kommunen Gotland finns 9 gratis, allmänna boulebanor utomhus. Banorna ligger bland annat i Hemse, Lärbro, Tingstäde, Visby. Alla har grusunderlag där underlaget är angivet.</p>
 <p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
 <h2>Orter i kommunen Gotland</h2>
 <p class="near"><a href="/boulebanor/hemse/">Hemse</a><a href="/boulebanor/larbro/">Lärbro</a><a href="/boulebanor/tingstade/">Tingstäde</a><a href="/boulebanor/visby/">Visby</a></p>
 <h2>Banorna i Gotland</h2>
 <ol class="courts">
-<li id="osm-1030966638">
+<li id="osm-1030966638" data-lat="57.239513" data-lng="18.373322">
 <h3>Boulebana i Gotland</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>57.239513, 18.373322</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1030966638" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-1030966638">Visa på kartan</a>
 </li>
-<li id="osm-1349752812">
+<li id="osm-1349752812" data-lat="57.617926" data-lng="18.298406">
 <h3>Boulebana i Gotland</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>57.617926, 18.298406</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1349752812" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-1349752812">Visa på kartan</a>
 </li>
-<li id="osm-1358621827">
+<li id="osm-1358621827" data-lat="57.64196" data-lng="18.305438">
 <h3>Boulebana i Gotland</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>57.64196, 18.305438</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1358621827" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-1358621827">Visa på kartan</a>
 </li>
-<li id="osm-1418484617">
+<li id="osm-1418484617" data-lat="57.315518" data-lng="18.17175">
 <h3>Boulebana i Gotland</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>57.315518, 18.17175</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1418484617" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-1418484617">Visa på kartan</a>
 </li>
-<li id="osm-443247475">
+<li id="osm-443247475" data-lat="57.735225" data-lng="18.615415">
 <h3>Boulebana i Gotland</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>57.735225, 18.615415</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/443247475" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-443247475">Visa på kartan</a>
 </li>
-<li id="osm-457725280">
+<li id="osm-457725280" data-lat="57.630139" data-lng="18.30434">
 <h3>Boulebana i Gotland</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>57.630139, 18.30434</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/457725280" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-457725280">Visa på kartan</a>
 </li>
-<li id="osm-705706194">
+<li id="osm-705706194" data-lat="57.954796" data-lng="19.10364">
 <h3>Boulebana i Gotland</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>57.954796, 19.10364</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/705706194" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-705706194">Visa på kartan</a>
 </li>
-<li id="osm-739156749">
+<li id="osm-739156749" data-lat="57.785778" data-lng="18.782336">
 <h3>Boulebana i Gotland</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>57.785778, 18.782336</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/739156749" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-739156749">Visa på kartan</a>
 </li>
-<li id="osm-13962187850">
+<li id="osm-13962187850" data-lat="57.767157" data-lng="18.42147">
 <h3>Boules court</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>57.767157, 18.42147</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/13962187850" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-13962187850">Visa på kartan</a>

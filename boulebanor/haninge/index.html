@@ -71,6 +71,16 @@ a.map:hover{filter:brightness(.97)}
 .foot a{font-weight:700;text-underline-offset:2px}
 a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 </style>
+<link rel="stylesheet" href="/lib/leaflet.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.Default.css">
+<link rel="stylesheet" href="/lib/maplibre-gl.css">
+<link rel="stylesheet" href="/lib/local-map.css">
+<script defer src="/lib/leaflet.js"></script>
+<script defer src="/lib/leaflet.markercluster.js"></script>
+<script defer src="/lib/maplibre-gl.js"></script>
+<script defer src="/lib/leaflet-maplibre-gl.js"></script>
+<script defer src="/lib/local-map.js"></script>
 </head>
 <body>
 <div class="wrap">
@@ -82,84 +92,89 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <main>
 <h1>Boulebanor i Haninge</h1>
 <p class="sub">Stockholms län. Samlingssida för orterna i kommunen.</p>
+<dialog open id="local-map" aria-label="Karta över banor i Haninge">
+<div class="map-bar"><strong>13 banor</strong><button type="button" aria-expanded="false" aria-controls="map-view" hidden>Visa karta i helskärm</button></div>
+<div id="map-view" hidden></div>
+<p role="status">Se banor och koordinater i listan nedan.</p>
+</dialog>
 <p class="aeo">I kommunen Haninge finns 13 gratis, allmänna boulebanor utomhus. Banorna ligger bland annat i Västerhaninge, Årsta Havsbad. Alla har grusunderlag där underlaget är angivet.</p>
 <p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
 <h2>Orter i kommunen Haninge</h2>
 <p class="near"><a href="/boulebanor/vasterhaninge/">Västerhaninge</a><a href="/boulebanor/arsta-havsbad/">Årsta Havsbad</a></p>
 <h2>Banorna i Haninge</h2>
 <ol class="courts">
-<li id="osm-511905320">
+<li id="osm-511905320" data-lat="58.969815" data-lng="18.32405">
 <h3>Boulebana i Haninge</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>58.969815, 18.32405</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/511905320" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-511905320">Visa på kartan</a>
 </li>
-<li id="osm-1191253261">
+<li id="osm-1191253261" data-lat="59.07408" data-lng="18.390093">
 <h3>Boulebana vid Bodalsvägen</h3>
 <p class="addr">Bodalsvägen</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.07408, 18.390093</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1191253261" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=haninge%2Fosm-1191253261">Visa på kartan</a>
 </li>
-<li id="osm-964660526">
+<li id="osm-964660526" data-lat="59.034349" data-lng="18.379484">
 <h3>Boulebana vid Brunnsviken</h3>
 <p class="addr">Brunnsviken</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.034349, 18.379484</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/964660526" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=haninge%2Fosm-964660526">Visa på kartan</a>
 </li>
-<li id="osm-776253576">
+<li id="osm-776253576" data-lat="59.125598" data-lng="18.100828">
 <h3>Boulebana vid Granstigen</h3>
 <p class="addr">Granstigen</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.125598, 18.100828</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/776253576" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=haninge%2Fosm-776253576">Visa på kartan</a>
 </li>
-<li id="osm-1104157638">
+<li id="osm-1104157638" data-lat="59.088483" data-lng="18.17745">
 <h3>Boulebana vid Kuttervägen</h3>
 <p class="addr">Kuttervägen</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.088483, 18.17745</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1104157638" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=haninge%2Fosm-1104157638">Visa på kartan</a>
 </li>
-<li id="osm-384364060">
+<li id="osm-384364060" data-lat="59.145195" data-lng="18.080948">
 <h3>Boulebana vid Ligusterstigen</h3>
 <p class="addr">Ligusterstigen</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.145195, 18.080948</dd><dt>Underlag</dt><dd>Grus</dd><dt>Antal banor</dt><dd>2</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/384364060" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=haninge%2Fosm-384364060">Visa på kartan</a>
 </li>
-<li id="osm-1387862752">
+<li id="osm-1387862752" data-lat="59.171128" data-lng="18.173593">
 <h3>Boulebana vid Norra Kronans gata</h3>
 <p class="addr">Norra Kronans gata</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.171128, 18.173593</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1387862752" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=haninge%2Fosm-1387862752">Visa på kartan</a>
 </li>
-<li id="osm-14276901978">
+<li id="osm-14276901978" data-lat="59.180943" data-lng="18.183678">
 <h3>Boulebana vid Sveabergsvägen</h3>
 <p class="addr">Sveabergsvägen</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.180943, 18.183678</dd><dt>Underlag</dt><dd>Grus</dd><dt>Antal banor</dt><dd>2</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/14276901978" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=haninge%2Fosm-14276901978">Visa på kartan</a>
 </li>
-<li id="osm-8284336108">
+<li id="osm-8284336108" data-lat="59.161984" data-lng="18.147397">
 <h3>Boulebana vid Vallavägen</h3>
 <p class="addr">Vallavägen</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.161984, 18.147397</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/8284336108" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=haninge%2Fosm-8284336108">Visa på kartan</a>
 </li>
-<li id="osm-254865459">
+<li id="osm-254865459" data-lat="59.17683" data-lng="18.173402">
 <h3>Boulebana vid Vendelsömalmsvägen</h3>
 <p class="addr">Vendelsömalmsvägen</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.17683, 18.173402</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/254865459" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=haninge%2Fosm-254865459">Visa på kartan</a>
 </li>
-<li id="osm-1535243814">
+<li id="osm-1535243814" data-lat="59.118585" data-lng="18.105388">
 <h3>Boulebana vid Vintervägen</h3>
 <p class="addr">Vintervägen</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.118585, 18.105388</dd><dt>Underlag</dt><dd>Grus</dd><dt>Antal banor</dt><dd>3</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1535243814" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=haninge%2Fosm-1535243814">Visa på kartan</a>
 </li>
-<li id="evabergsparken-boulebana">
+<li id="evabergsparken-boulebana" data-lat="59.193059" data-lng="18.189047">
 <h3>Evabergsparken – boulebana</h3>
 <p class="addr">Mariebergsvägen 27 · Vendelsö</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.193059, 18.189047</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.haninge.se/uppleva-och-gora/idrott-och-friluftsliv/spontanidrott/" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=haninge%2Fevabergsparken-boulebana">Visa på kartan</a>
 </li>
-<li id="rudans-gard-boulebana">
+<li id="rudans-gard-boulebana" data-lat="59.156741" data-lng="18.128387">
 <h3>Rudans Gård – boulebana</h3>
 <p class="addr">Rudanvägen 53 · Handen</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.156741, 18.128387</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.haninge.se/uppleva-och-gora/idrott-och-friluftsliv/spontanidrott/" rel="noopener noreferrer">Kommun</a></dd></dl>

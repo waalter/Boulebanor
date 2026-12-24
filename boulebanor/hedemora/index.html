@@ -71,6 +71,16 @@ a.map:hover{filter:brightness(.97)}
 .foot a{font-weight:700;text-underline-offset:2px}
 a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 </style>
+<link rel="stylesheet" href="/lib/leaflet.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.Default.css">
+<link rel="stylesheet" href="/lib/maplibre-gl.css">
+<link rel="stylesheet" href="/lib/local-map.css">
+<script defer src="/lib/leaflet.js"></script>
+<script defer src="/lib/leaflet.markercluster.js"></script>
+<script defer src="/lib/maplibre-gl.js"></script>
+<script defer src="/lib/leaflet-maplibre-gl.js"></script>
+<script defer src="/lib/local-map.js"></script>
 </head>
 <body>
 <div class="wrap">
@@ -82,23 +92,28 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <main>
 <h1>Boulebanor i Hedemora</h1>
 <p class="sub">Dalarnas län. Samlingssida för orterna i kommunen.</p>
+<dialog open id="local-map" aria-label="Karta över banor i Hedemora">
+<div class="map-bar"><strong>3 banor</strong><button type="button" aria-expanded="false" aria-controls="map-view" hidden>Visa karta i helskärm</button></div>
+<div id="map-view" hidden></div>
+<p role="status">Se banor och koordinater i listan nedan.</p>
+</dialog>
 <p class="aeo">I kommunen Hedemora finns 3 gratis, allmänna boulebanor utomhus. Banorna ligger bland annat i Långshyttan, Vikmanshyttan. Alla har grusunderlag där underlaget är angivet.</p>
 <p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
 <h2>Orter i kommunen Hedemora</h2>
 <p class="near"><a href="/boulebanor/langshyttan/">Långshyttan</a><a href="/boulebanor/vikmanshyttan/">Vikmanshyttan</a></p>
 <h2>Banorna i Hedemora</h2>
 <ol class="courts">
-<li id="osm-120494356">
+<li id="osm-120494356" data-lat="60.433507" data-lng="16.208633">
 <h3>Boulebana i Hedemora</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>60.433507, 16.208633</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/120494356" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-120494356">Visa på kartan</a>
 </li>
-<li id="osm-229289391">
+<li id="osm-229289391" data-lat="60.455854" data-lng="16.037452">
 <h3>Boulebana i Hedemora</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>60.455854, 16.037452</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/229289391" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-229289391">Visa på kartan</a>
 </li>
-<li id="osm-400107524">
+<li id="osm-400107524" data-lat="60.292514" data-lng="15.823751">
 <h3>Boulebana i Hedemora</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>60.292514, 15.823751</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/400107524" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-400107524">Visa på kartan</a>

@@ -71,6 +71,16 @@ a.map:hover{filter:brightness(.97)}
 .foot a{font-weight:700;text-underline-offset:2px}
 a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 </style>
+<link rel="stylesheet" href="/lib/leaflet.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.Default.css">
+<link rel="stylesheet" href="/lib/maplibre-gl.css">
+<link rel="stylesheet" href="/lib/local-map.css">
+<script defer src="/lib/leaflet.js"></script>
+<script defer src="/lib/leaflet.markercluster.js"></script>
+<script defer src="/lib/maplibre-gl.js"></script>
+<script defer src="/lib/leaflet-maplibre-gl.js"></script>
+<script defer src="/lib/local-map.js"></script>
 </head>
 <body>
 <div class="wrap">
@@ -82,55 +92,60 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <main>
 <h1>Boulebanor i Eskilstuna</h1>
 <p class="sub">Södermanlands län. Samlingssida för orterna i kommunen.</p>
+<dialog open id="local-map" aria-label="Karta över banor i Eskilstuna">
+<div class="map-bar"><strong>9 banor</strong><button type="button" aria-expanded="false" aria-controls="map-view" hidden>Visa karta i helskärm</button></div>
+<div id="map-view" hidden></div>
+<p role="status">Se banor och koordinater i listan nedan.</p>
+</dialog>
 <p class="aeo">I kommunen Eskilstuna finns 9 gratis, allmänna boulebanor utomhus. Banorna ligger bland annat i Skiftinge, Torshälla, Udden. Alla har grusunderlag där underlaget är angivet.</p>
 <p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
 <h2>Orter i kommunen Eskilstuna</h2>
 <p class="near"><a href="/boulebanor/skiftinge/">Skiftinge</a><a href="/boulebanor/torshalla/">Torshälla</a><a href="/boulebanor/udden/">Udden</a></p>
 <h2>Banorna i Eskilstuna</h2>
 <ol class="courts">
-<li id="osm-218415412">
+<li id="osm-218415412" data-lat="59.422448" data-lng="16.466444">
 <h3>Boulebana i Eskilstuna</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>59.422448, 16.466444</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/218415412" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=eskilstuna%2Fosm-218415412">Visa på kartan</a>
 </li>
-<li id="osm-597313455">
+<li id="osm-597313455" data-lat="59.450409" data-lng="16.458823">
 <h3>Boulebana i Eskilstuna</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>59.450409, 16.458823</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/597313455" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=eskilstuna%2Fosm-597313455">Visa på kartan</a>
 </li>
-<li id="osm-598413764">
+<li id="osm-598413764" data-lat="59.42922" data-lng="16.425316">
 <h3>Boulebana i Eskilstuna</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>59.42922, 16.425316</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/598413764" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=eskilstuna%2Fosm-598413764">Visa på kartan</a>
 </li>
-<li id="osm-600467418">
+<li id="osm-600467418" data-lat="59.376259" data-lng="16.520323">
 <h3>Boulebana i Eskilstuna</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>59.376259, 16.520323</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/600467418" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=eskilstuna%2Fosm-600467418">Visa på kartan</a>
 </li>
-<li id="osm-606295581">
+<li id="osm-606295581" data-lat="59.358434" data-lng="16.508937">
 <h3>Boulebana i Eskilstuna</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>59.358434, 16.508937</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/606295581" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=eskilstuna%2Fosm-606295581">Visa på kartan</a>
 </li>
-<li id="osm-9467330678">
+<li id="osm-9467330678" data-lat="59.237845" data-lng="16.388644">
 <h3>Boulebana i Eskilstuna</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>59.237845, 16.388644</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/9467330678" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=eskilstuna%2Fosm-9467330678">Visa på kartan</a>
 </li>
-<li id="langbergsparken-boulebanor">
+<li id="langbergsparken-boulebanor" data-lat="59.392667" data-lng="16.542883">
 <h3>Långbergsparken – boulebanor</h3>
 <p class="addr">Långbergsparken</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.392667, 16.542883</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.eskilstuna.se/kultur-och-fritid/lekplatser-parker-och-torg/parker/langbergsparken" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=eskilstuna%2Flangbergsparken-boulebanor">Visa på kartan</a>
 </li>
-<li id="munktellarenan-boulebana">
+<li id="munktellarenan-boulebana" data-lat="59.377508" data-lng="16.508909">
 <h3>Munktellarenan – boulebana</h3>
 <p class="addr">Munktellarenan</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.377508, 16.508909</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.eskilstuna.se/kultur-och-fritid/idrott-motion-och-friluftsliv/idrottsanlaggningar-och-hallar/munktellarenan" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=eskilstuna%2Fmunktellarenan-boulebana">Visa på kartan</a>
 </li>
-<li id="osm-487656874">
+<li id="osm-487656874" data-lat="59.393733" data-lng="16.497668">
 <h3>Måsta Boulbana</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>59.393733, 16.497668</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/487656874" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=eskilstuna%2Fosm-487656874">Visa på kartan</a>

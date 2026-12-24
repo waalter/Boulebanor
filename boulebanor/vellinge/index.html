@@ -71,6 +71,16 @@ a.map:hover{filter:brightness(.97)}
 .foot a{font-weight:700;text-underline-offset:2px}
 a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 </style>
+<link rel="stylesheet" href="/lib/leaflet.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.Default.css">
+<link rel="stylesheet" href="/lib/maplibre-gl.css">
+<link rel="stylesheet" href="/lib/local-map.css">
+<script defer src="/lib/leaflet.js"></script>
+<script defer src="/lib/leaflet.markercluster.js"></script>
+<script defer src="/lib/maplibre-gl.js"></script>
+<script defer src="/lib/leaflet-maplibre-gl.js"></script>
+<script defer src="/lib/local-map.js"></script>
 </head>
 <body>
 <div class="wrap">
@@ -82,55 +92,60 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <main>
 <h1>Boulebanor i Vellinge</h1>
 <p class="sub">Skåne län. Samlingssida för orterna i kommunen.</p>
+<dialog open id="local-map" aria-label="Karta över banor i Vellinge">
+<div class="map-bar"><strong>8 banor</strong><button type="button" aria-expanded="false" aria-controls="map-view" hidden>Visa karta i helskärm</button></div>
+<div id="map-view" hidden></div>
+<p role="status">Se banor och koordinater i listan nedan.</p>
+</dialog>
 <p class="aeo">I kommunen Vellinge finns 8 gratis, allmänna boulebanor utomhus. Banorna ligger bland annat i Skanör med Falsterbo. Alla har grusunderlag där underlaget är angivet.</p>
 <p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
 <h2>Orter i kommunen Vellinge</h2>
 <p class="near"><a href="/boulebanor/skanor-med-falsterbo/">Skanör med Falsterbo</a></p>
 <h2>Banorna i Vellinge</h2>
 <ol class="courts">
-<li id="osm-229072534">
+<li id="osm-229072534" data-lat="55.394726" data-lng="12.929916">
 <h3>Boulebana i Vellinge</h3>
 <p class="addr">Trelleborg</p>
 <dl class="meta"><dt>Koordinater</dt><dd>55.394726, 12.929916</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/229072534" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=trelleborg%2Fosm-229072534">Visa på kartan</a>
 </li>
-<li id="osm-229166826">
+<li id="osm-229166826" data-lat="55.402201" data-lng="12.931285">
 <h3>Boulebana i Vellinge</h3>
 <p class="addr">Trelleborg</p>
 <dl class="meta"><dt>Koordinater</dt><dd>55.402201, 12.931285</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/229166826" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=trelleborg%2Fosm-229166826">Visa på kartan</a>
 </li>
-<li id="osm-231803902">
+<li id="osm-231803902" data-lat="55.41286" data-lng="13.004078">
 <h3>Boulebana i Vellinge</h3>
 <p class="addr">Trelleborg</p>
 <dl class="meta"><dt>Koordinater</dt><dd>55.41286, 13.004078</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/231803902" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=trelleborg%2Fosm-231803902">Visa på kartan</a>
 </li>
-<li id="osm-44405613">
+<li id="osm-44405613" data-lat="55.473783" data-lng="13.029296">
 <h3>Boulebana i Vellinge</h3>
 <p class="addr">Trelleborg</p>
 <dl class="meta"><dt>Koordinater</dt><dd>55.473783, 13.029296</dd><dt>Underlag</dt><dd>Grus</dd><dt>Antal banor</dt><dd>3</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/44405613" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=trelleborg%2Fosm-44405613">Visa på kartan</a>
 </li>
-<li id="osm-485878236">
+<li id="osm-485878236" data-lat="55.461157" data-lng="13.022692">
 <h3>Boulebana i Vellinge</h3>
 <p class="addr">Trelleborg</p>
 <dl class="meta"><dt>Koordinater</dt><dd>55.461157, 13.022692</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/485878236" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=trelleborg%2Fosm-485878236">Visa på kartan</a>
 </li>
-<li id="osm-806511023">
+<li id="osm-806511023" data-lat="55.418949" data-lng="12.952937">
 <h3>Boulebana i Vellinge</h3>
 <p class="addr">Trelleborg</p>
 <dl class="meta"><dt>Koordinater</dt><dd>55.418949, 12.952937</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/806511023" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=trelleborg%2Fosm-806511023">Visa på kartan</a>
 </li>
-<li id="osm-93463301">
+<li id="osm-93463301" data-lat="55.411448" data-lng="12.849482">
 <h3>Boulebana i Vellinge</h3>
 <p class="addr">Trelleborg</p>
 <dl class="meta"><dt>Koordinater</dt><dd>55.411448, 12.849482</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/93463301" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=trelleborg%2Fosm-93463301">Visa på kartan</a>
 </li>
-<li id="osm-673224874">
+<li id="osm-673224874" data-lat="55.473822" data-lng="13.011074">
 <h3>Gränsgatan Boule</h3>
 <p class="addr">Trelleborg</p>
 <dl class="meta"><dt>Koordinater</dt><dd>55.473822, 13.011074</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/673224874" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>

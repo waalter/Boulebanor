@@ -71,6 +71,16 @@ a.map:hover{filter:brightness(.97)}
 .foot a{font-weight:700;text-underline-offset:2px}
 a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 </style>
+<link rel="stylesheet" href="/lib/leaflet.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.Default.css">
+<link rel="stylesheet" href="/lib/maplibre-gl.css">
+<link rel="stylesheet" href="/lib/local-map.css">
+<script defer src="/lib/leaflet.js"></script>
+<script defer src="/lib/leaflet.markercluster.js"></script>
+<script defer src="/lib/maplibre-gl.js"></script>
+<script defer src="/lib/leaflet-maplibre-gl.js"></script>
+<script defer src="/lib/local-map.js"></script>
 </head>
 <body>
 <div class="wrap">
@@ -82,27 +92,32 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <main>
 <h1>Boulebanor i Trollhättan</h1>
 <p class="sub">Orten och kommunen Trollhättan, Västra Götalands län.</p>
+<dialog open id="local-map" aria-label="Karta över banor i Trollhättan">
+<div class="map-bar"><strong>4 banor</strong><button type="button" aria-expanded="false" aria-controls="map-view" hidden>Visa karta i helskärm</button></div>
+<div id="map-view" hidden></div>
+<p role="status">Se banor och koordinater i listan nedan.</p>
+</dialog>
 <p class="aeo">I Trollhättan finns 4 gratis, allmänna boulebanor utomhus. Sidan gäller både orten och kommunen Trollhättan. Alla har grusunderlag där underlaget är angivet.</p>
 <p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
 
 <h2>Banorna i Trollhättan</h2>
 <ol class="courts">
-<li id="osm-1282623843">
+<li id="osm-1282623843" data-lat="58.281194" data-lng="12.291098">
 <h3>Boulebana i Trollhättan</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>58.281194, 12.291098</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1282623843" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-1282623843">Visa på kartan</a>
 </li>
-<li id="osm-157414335">
+<li id="osm-157414335" data-lat="58.286756" data-lng="12.290606">
 <h3>Boulebana i Trollhättan</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>58.286756, 12.290606</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/157414335" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-157414335">Visa på kartan</a>
 </li>
-<li id="osm-675800119">
+<li id="osm-675800119" data-lat="58.288688" data-lng="12.291102">
 <h3>Boulebana i Trollhättan</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>58.288688, 12.291102</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/675800119" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-675800119">Visa på kartan</a>
 </li>
-<li id="osm-980193537">
+<li id="osm-980193537" data-lat="58.254892" data-lng="12.285709">
 <h3>Boulebana i Trollhättan</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>58.254892, 12.285709</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/980193537" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-980193537">Visa på kartan</a>

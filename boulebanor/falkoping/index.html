@@ -71,6 +71,16 @@ a.map:hover{filter:brightness(.97)}
 .foot a{font-weight:700;text-underline-offset:2px}
 a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 </style>
+<link rel="stylesheet" href="/lib/leaflet.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.Default.css">
+<link rel="stylesheet" href="/lib/maplibre-gl.css">
+<link rel="stylesheet" href="/lib/local-map.css">
+<script defer src="/lib/leaflet.js"></script>
+<script defer src="/lib/leaflet.markercluster.js"></script>
+<script defer src="/lib/maplibre-gl.js"></script>
+<script defer src="/lib/leaflet-maplibre-gl.js"></script>
+<script defer src="/lib/local-map.js"></script>
 </head>
 <body>
 <div class="wrap">
@@ -82,22 +92,27 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <main>
 <h1>Boulebanor i Falköping</h1>
 <p class="sub">Orten och kommunen Falköping, Västra Götalands län.</p>
+<dialog open id="local-map" aria-label="Karta över banor i Falköping">
+<div class="map-bar"><strong>3 banor</strong><button type="button" aria-expanded="false" aria-controls="map-view" hidden>Visa karta i helskärm</button></div>
+<div id="map-view" hidden></div>
+<p role="status">Se banor och koordinater i listan nedan.</p>
+</dialog>
 <p class="aeo">I Falköping finns 3 gratis, allmänna boulebanor utomhus. Sidan gäller både orten och kommunen Falköping. Alla har grusunderlag där underlaget är angivet.</p>
 <p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
 
 <h2>Banorna i Falköping</h2>
 <ol class="courts">
-<li id="osm-638537959">
+<li id="osm-638537959" data-lat="58.176266" data-lng="13.527417">
 <h3>Boule</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>58.176266, 13.527417</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/638537959" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-638537959">Visa på kartan</a>
 </li>
-<li id="osm-14201335540">
+<li id="osm-14201335540" data-lat="58.168242" data-lng="13.551613">
 <h3>Boulebana i Falköping</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>58.168242, 13.551613</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/14201335540" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-14201335540">Visa på kartan</a>
 </li>
-<li id="osm-629921452">
+<li id="osm-629921452" data-lat="58.164897" data-lng="13.571077">
 <h3>Boulebana i Falköping</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>58.164897, 13.571077</dd><dt>Underlag</dt><dd>Grus</dd><dt>Antal banor</dt><dd>2</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/629921452" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-629921452">Visa på kartan</a>

@@ -71,6 +71,16 @@ a.map:hover{filter:brightness(.97)}
 .foot a{font-weight:700;text-underline-offset:2px}
 a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 </style>
+<link rel="stylesheet" href="/lib/leaflet.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.Default.css">
+<link rel="stylesheet" href="/lib/maplibre-gl.css">
+<link rel="stylesheet" href="/lib/local-map.css">
+<script defer src="/lib/leaflet.js"></script>
+<script defer src="/lib/leaflet.markercluster.js"></script>
+<script defer src="/lib/maplibre-gl.js"></script>
+<script defer src="/lib/leaflet-maplibre-gl.js"></script>
+<script defer src="/lib/local-map.js"></script>
 </head>
 <body>
 <div class="wrap">
@@ -82,150 +92,155 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <main>
 <h1>Boulebanor i Södermanlands län</h1>
 
+<dialog open id="local-map" aria-label="Karta över banor i Södermanlands län">
+<div class="map-bar"><strong>27 banor</strong><button type="button" aria-expanded="false" aria-controls="map-view" hidden>Visa karta i helskärm</button></div>
+<div id="map-view" hidden></div>
+<p role="status">Se banor och koordinater i listan nedan.</p>
+</dialog>
 <p class="aeo">I Södermanlands län finns 27 gratis, allmänna boulebanor utomhus i 8 kommuner. Flest banor finns i Eskilstuna, Strängnäs, Nyköping. Alla har grusunderlag där underlaget är angivet.</p>
 <p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
 <h2>Kommuner i Södermanlands län</h2>
 <p class="near"><a href="/boulebanor/eskilstuna/">Eskilstuna</a><a href="/boulebanor/flen/">Flen</a><a href="/boulebanor/gnesta/">Gnesta</a><a href="/boulebanor/katrineholm/">Katrineholm</a><a href="/boulebanor/nykoping/">Nyköping</a><a href="/boulebanor/strangnas/">Strängnäs</a><a href="/boulebanor/trosa/">Trosa</a><a href="/boulebanor/vingaker/">Vingåker</a></p>
 <h2>Banorna i Södermanlands län</h2>
 <ol class="courts">
-<li id="osm-218415412">
+<li id="osm-218415412" data-lat="59.422448" data-lng="16.466444">
 <h3>Boulebana i Eskilstuna</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>59.422448, 16.466444</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/218415412" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=eskilstuna%2Fosm-218415412">Visa på kartan</a>
 </li>
-<li id="osm-597313455">
+<li id="osm-597313455" data-lat="59.450409" data-lng="16.458823">
 <h3>Boulebana i Eskilstuna</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>59.450409, 16.458823</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/597313455" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=eskilstuna%2Fosm-597313455">Visa på kartan</a>
 </li>
-<li id="osm-598413764">
+<li id="osm-598413764" data-lat="59.42922" data-lng="16.425316">
 <h3>Boulebana i Eskilstuna</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>59.42922, 16.425316</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/598413764" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=eskilstuna%2Fosm-598413764">Visa på kartan</a>
 </li>
-<li id="osm-600467418">
+<li id="osm-600467418" data-lat="59.376259" data-lng="16.520323">
 <h3>Boulebana i Eskilstuna</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>59.376259, 16.520323</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/600467418" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=eskilstuna%2Fosm-600467418">Visa på kartan</a>
 </li>
-<li id="osm-606295581">
+<li id="osm-606295581" data-lat="59.358434" data-lng="16.508937">
 <h3>Boulebana i Eskilstuna</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>59.358434, 16.508937</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/606295581" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=eskilstuna%2Fosm-606295581">Visa på kartan</a>
 </li>
-<li id="osm-9467330678">
+<li id="osm-9467330678" data-lat="59.237845" data-lng="16.388644">
 <h3>Boulebana i Eskilstuna</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>59.237845, 16.388644</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/9467330678" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=eskilstuna%2Fosm-9467330678">Visa på kartan</a>
 </li>
-<li id="osm-1378425797">
+<li id="osm-1378425797" data-lat="59.073659" data-lng="16.831987">
 <h3>Boulebana i Flen</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>59.073659, 16.831987</dd><dt>Underlag</dt><dd>Grus</dd><dt>Antal banor</dt><dd>2</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1378425797" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-1378425797">Visa på kartan</a>
 </li>
-<li id="osm-1551312115">
+<li id="osm-1551312115" data-lat="59.065812" data-lng="16.585274">
 <h3>Boulebana i Flen</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>59.065812, 16.585274</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1551312115" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-1551312115">Visa på kartan</a>
 </li>
-<li id="osm-1019721586">
+<li id="osm-1019721586" data-lat="58.835888" data-lng="16.535027">
 <h3>Boulebana i Katrineholm</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>58.835888, 16.535027</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1019721586" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-1019721586">Visa på kartan</a>
 </li>
-<li id="osm-1510551963">
+<li id="osm-1510551963" data-lat="58.724295" data-lng="16.428106">
 <h3>Boulebana i Nyköping</h3>
 <p class="addr">Norrköping</p>
 <dl class="meta"><dt>Koordinater</dt><dd>58.724295, 16.428106</dd><dt>Underlag</dt><dd>Grus</dd><dt>Antal banor</dt><dd>4</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1510551963" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=norrkoping%2Fosm-1510551963">Visa på kartan</a>
 </li>
-<li id="osm-1258390783">
+<li id="osm-1258390783" data-lat="58.758892" data-lng="16.984807">
 <h3>Boulebana i Nyköping</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>58.758892, 16.984807</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1258390783" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-1258390783">Visa på kartan</a>
 </li>
-<li id="osm-14066150271">
+<li id="osm-14066150271" data-lat="58.727167" data-lng="17.24799">
 <h3>Boulebana i Nyköping</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>58.727167, 17.24799</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/14066150271" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-14066150271">Visa på kartan</a>
 </li>
-<li id="osm-1426037349">
+<li id="osm-1426037349" data-lat="58.754907" data-lng="16.857565">
 <h3>Boulebana i Nyköping</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>58.754907, 16.857565</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1426037349" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-1426037349">Visa på kartan</a>
 </li>
-<li id="osm-437665118">
+<li id="osm-437665118" data-lat="58.771482" data-lng="16.992968">
 <h3>Boulebana i Nyköping</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>58.771482, 16.992968</dd><dt>Underlag</dt><dd>Grus</dd><dt>Antal banor</dt><dd>4</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/437665118" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-437665118">Visa på kartan</a>
 </li>
-<li id="osm-1308638338">
+<li id="osm-1308638338" data-lat="59.359453" data-lng="17.063631">
 <h3>Boulebana i Strängnäs</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>59.359453, 17.063631</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1308638338" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=strangnas%2Fosm-1308638338">Visa på kartan</a>
 </li>
-<li id="osm-144390991">
+<li id="osm-144390991" data-lat="59.380126" data-lng="17.024222">
 <h3>Boulebana i Strängnäs</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>59.380126, 17.024222</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.strangnas.se/uppleva-och-gora/idrott-motion-och-friluftsliv/friluftsliv-och-motion/boule/boule-i-strangnas" rel="noopener noreferrer">OpenStreetMap och kommun</a></dd></dl>
 <a class="map" href="/?bana=strangnas%2Fosm-144390991">Visa på kartan</a>
 </li>
-<li id="osm-1547426546">
+<li id="osm-1547426546" data-lat="59.281163" data-lng="16.980187">
 <h3>Boulebana i Strängnäs</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>59.281163, 16.980187</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1547426546" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=strangnas%2Fosm-1547426546">Visa på kartan</a>
 </li>
-<li id="osm-209759155">
+<li id="osm-209759155" data-lat="59.367888" data-lng="17.201912">
 <h3>Boulebana i Strängnäs</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>59.367888, 17.201912</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/209759155" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=strangnas%2Fosm-209759155">Visa på kartan</a>
 </li>
-<li id="osm-459340745">
+<li id="osm-459340745" data-lat="58.949778" data-lng="17.498708">
 <h3>Boulebana i Trosa</h3>
 <p class="addr">Gnesta</p>
 <dl class="meta"><dt>Koordinater</dt><dd>58.949778, 17.498708</dd><dt>Underlag</dt><dd>Grus</dd><dt>Antal banor</dt><dd>12</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/459340745" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=gnesta%2Fosm-459340745">Visa på kartan</a>
 </li>
-<li id="osm-919859157">
+<li id="osm-919859157" data-lat="58.898018" data-lng="17.540169">
 <h3>Boulebana i Trosa</h3>
 <p class="addr">Gnesta</p>
 <dl class="meta"><dt>Koordinater</dt><dd>58.898018, 17.540169</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/919859157" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=gnesta%2Fosm-919859157">Visa på kartan</a>
 </li>
-<li id="osm-1241577322">
+<li id="osm-1241577322" data-lat="59.132243" data-lng="15.807737">
 <h3>Boulebana i Vingåker</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>59.132243, 15.807737</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1241577322" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-1241577322">Visa på kartan</a>
 </li>
-<li id="larslunda-sport-och-fritidscenter-boulebana">
+<li id="larslunda-sport-och-fritidscenter-boulebana" data-lat="59.395881" data-lng="16.950972">
 <h3>Larslunda sport- och fritidscenter – boulebana</h3>
 <p class="addr">Larslunda</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.395881, 16.950972</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.strangnas.se/uppleva-och-gora/idrott-motion-och-friluftsliv/friluftsliv-och-motion/boule/boule-i-strangnas" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=strangnas%2Flarslunda-sport-och-fritidscenter-boulebana">Visa på kartan</a>
 </li>
-<li id="langbergsparken-boulebanor">
+<li id="langbergsparken-boulebanor" data-lat="59.392667" data-lng="16.542883">
 <h3>Långbergsparken – boulebanor</h3>
 <p class="addr">Långbergsparken</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.392667, 16.542883</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.eskilstuna.se/kultur-och-fritid/lekplatser-parker-och-torg/parker/langbergsparken" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=eskilstuna%2Flangbergsparken-boulebanor">Visa på kartan</a>
 </li>
-<li id="munktellarenan-boulebana">
+<li id="munktellarenan-boulebana" data-lat="59.377508" data-lng="16.508909">
 <h3>Munktellarenan – boulebana</h3>
 <p class="addr">Munktellarenan</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.377508, 16.508909</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.eskilstuna.se/kultur-och-fritid/idrott-motion-och-friluftsliv/idrottsanlaggningar-och-hallar/munktellarenan" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=eskilstuna%2Fmunktellarenan-boulebana">Visa på kartan</a>
 </li>
-<li id="osm-487656874">
+<li id="osm-487656874" data-lat="59.393733" data-lng="16.497668">
 <h3>Måsta Boulbana</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>59.393733, 16.497668</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/487656874" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=eskilstuna%2Fosm-487656874">Visa på kartan</a>
 </li>
-<li id="skulptur-och-boulepark-stjarnhov">
+<li id="skulptur-och-boulepark-stjarnhov" data-lat="59.080099" data-lng="17.013663">
 <h3>Skulptur- och boulepark Stjärnhov</h3>
 <p class="addr">Stjärnhov</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.080099, 17.013663</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.gnesta.se/kulturfritid/gnestaguiden/konstkultur/konst/skulpturochboulepark.4.24962a2c1797fa90dc351820.html" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=gnesta%2Fskulptur-och-boulepark-stjarnhov">Visa på kartan</a>
 </li>
-<li id="visholmen-boulebana">
+<li id="visholmen-boulebana" data-lat="59.381247" data-lng="17.024214">
 <h3>Visholmen – boulebana</h3>
 <p class="addr">Visholmen</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.381247, 17.024214</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.strangnas.se/uppleva-och-gora/idrott-motion-och-friluftsliv/friluftsliv-och-motion/boule/boule-i-strangnas" rel="noopener noreferrer">Kommun</a></dd></dl>

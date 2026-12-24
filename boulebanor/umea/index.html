@@ -71,6 +71,16 @@ a.map:hover{filter:brightness(.97)}
 .foot a{font-weight:700;text-underline-offset:2px}
 a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 </style>
+<link rel="stylesheet" href="/lib/leaflet.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.Default.css">
+<link rel="stylesheet" href="/lib/maplibre-gl.css">
+<link rel="stylesheet" href="/lib/local-map.css">
+<script defer src="/lib/leaflet.js"></script>
+<script defer src="/lib/leaflet.markercluster.js"></script>
+<script defer src="/lib/maplibre-gl.js"></script>
+<script defer src="/lib/leaflet-maplibre-gl.js"></script>
+<script defer src="/lib/local-map.js"></script>
 </head>
 <body>
 <div class="wrap">
@@ -82,71 +92,76 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <main>
 <h1>Boulebanor i Umeå</h1>
 <p class="sub">Västerbottens län. Samlingssida för orterna i kommunen.</p>
+<dialog open id="local-map" aria-label="Karta över banor i Umeå">
+<div class="map-bar"><strong>12 banor</strong><button type="button" aria-expanded="false" aria-controls="map-view" hidden>Visa karta i helskärm</button></div>
+<div id="map-view" hidden></div>
+<p role="status">Se banor och koordinater i listan nedan.</p>
+</dialog>
 <p class="aeo">I kommunen Umeå finns 12 gratis, allmänna boulebanor utomhus. Banorna ligger bland annat i Bullmark, Hörnefors, Sävar. Alla har grusunderlag där underlaget är angivet.</p>
 <p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
 <h2>Orter i kommunen Umeå</h2>
 <p class="near"><a href="/boulebanor/bullmark/">Bullmark</a><a href="/boulebanor/hornefors/">Hörnefors</a><a href="/boulebanor/savar/">Sävar</a></p>
 <h2>Banorna i Umeå</h2>
 <ol class="courts">
-<li id="osm-464312915">
+<li id="osm-464312915" data-lat="64.030906" data-lng="20.485315">
 <h3>Boulebana i Umeå</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>64.030906, 20.485315</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/464312915" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-464312915">Visa på kartan</a>
 </li>
-<li id="osm-121820078">
+<li id="osm-121820078" data-lat="63.836958" data-lng="20.170211">
 <h3>Boulebana i Umeå</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>63.836958, 20.170211</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/121820078" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=umea%2Fosm-121820078">Visa på kartan</a>
 </li>
-<li id="osm-1312624212">
+<li id="osm-1312624212" data-lat="63.803987" data-lng="20.355742">
 <h3>Boulebana i Umeå</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>63.803987, 20.355742</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1312624212" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=umea%2Fosm-1312624212">Visa på kartan</a>
 </li>
-<li id="osm-1312624213">
+<li id="osm-1312624213" data-lat="63.805362" data-lng="20.356438">
 <h3>Boulebana i Umeå</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>63.805362, 20.356438</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1312624213" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=umea%2Fosm-1312624213">Visa på kartan</a>
 </li>
-<li id="osm-629050231">
+<li id="osm-629050231" data-lat="63.903471" data-lng="20.561949">
 <h3>Boulebana i Umeå</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>63.903471, 20.561949</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/629050231" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=umea%2Fosm-629050231">Visa på kartan</a>
 </li>
-<li id="osm-661046620">
+<li id="osm-661046620" data-lat="63.826004" data-lng="20.29266">
 <h3>Boulebana i Umeå</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>63.826004, 20.29266</dd><dt>Underlag</dt><dd>Grus</dd><dt>Antal banor</dt><dd>2</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/661046620" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=umea%2Fosm-661046620">Visa på kartan</a>
 </li>
-<li id="osm-725947061">
+<li id="osm-725947061" data-lat="63.853467" data-lng="20.326861">
 <h3>Boulebana i Umeå</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>63.853467, 20.326861</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/725947061" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=umea%2Fosm-725947061">Visa på kartan</a>
 </li>
-<li id="osm-837130080">
+<li id="osm-837130080" data-lat="63.841266" data-lng="20.328934">
 <h3>Boulebana i Umeå</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>63.841266, 20.328934</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/837130080" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=umea%2Fosm-837130080">Visa på kartan</a>
 </li>
-<li id="nordahlsvallen">
+<li id="nordahlsvallen" data-lat="63.621151" data-lng="19.906671">
 <h3>Nordahlsvallen (Hörnefors) – boulebana</h3>
 <p class="addr">Nordahlsvallen, Hörnefors · Hörnefors</p>
 <dl class="meta"><dt>Koordinater</dt><dd>63.621151, 19.906671</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="http://anlaggningsregister.umea.se/VisaAnlaggningPublikt.aspx?iAnlaggningsID=469" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=umea%2Fnordahlsvallen">Visa på kartan</a>
 </li>
-<li id="nydala">
+<li id="nydala" data-lat="63.827729" data-lng="20.347928">
 <h3>Nydalaområdet – boule</h3>
 <p class="addr">Nydala</p>
 <dl class="meta"><dt>Koordinater</dt><dd>63.827729, 20.347928</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.umea.se/upplevaochgora/idrottmotionochfriluftsliv/friluftslivochmotion/naturomradenfriluftsomraden/nydalaomradet.4.27a2de8b172da059ace21a0.html" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=umea%2Fnydala">Visa på kartan</a>
 </li>
-<li id="skogsvallen">
+<li id="skogsvallen" data-lat="63.902075" data-lng="20.552316">
 <h3>Skogsvallen (Sävar) – boulebana</h3>
 <p class="addr">Skogsvallen, Sävar · Sävar</p>
 <dl class="meta"><dt>Koordinater</dt><dd>63.902075, 20.552316</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="http://anlaggningsregister.umea.se/visaAnlaggningPublikt.aspx?iAnlaggningsID=1200" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=umea%2Fskogsvallen">Visa på kartan</a>
 </li>
-<li id="varvsparken">
+<li id="varvsparken" data-lat="63.820897" data-lng="20.261866">
 <h3>Varvsparken – boulebanor</h3>
 <p class="addr">Varvsgatan, Östteg · Teg / Östteg</p>
 <dl class="meta"><dt>Koordinater</dt><dd>63.820897, 20.261866</dd><dt>Underlag</dt><dd>Grus</dd><dt>Antal banor</dt><dd>5</dd><dt>Källa</dt><dd><a href="https://www.umea.se/upplevaochgora/idrottmotionochfriluftsliv/friluftslivochmotion/parkerochgronomraden/varvsparken.4.746961ab192b2b4051ac462.html" rel="noopener noreferrer">Kommun</a></dd></dl>

@@ -71,6 +71,16 @@ a.map:hover{filter:brightness(.97)}
 .foot a{font-weight:700;text-underline-offset:2px}
 a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 </style>
+<link rel="stylesheet" href="/lib/leaflet.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.Default.css">
+<link rel="stylesheet" href="/lib/maplibre-gl.css">
+<link rel="stylesheet" href="/lib/local-map.css">
+<script defer src="/lib/leaflet.js"></script>
+<script defer src="/lib/leaflet.markercluster.js"></script>
+<script defer src="/lib/maplibre-gl.js"></script>
+<script defer src="/lib/leaflet-maplibre-gl.js"></script>
+<script defer src="/lib/local-map.js"></script>
 </head>
 <body>
 <div class="wrap">
@@ -82,18 +92,23 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <main>
 <h1>Boulebanor i Sävar</h1>
 <p class="sub">kommunen Umeå, Västerbottens län.</p>
+<dialog open id="local-map" aria-label="Karta över banor i Sävar">
+<div class="map-bar"><strong>2 banor</strong><button type="button" aria-expanded="false" aria-controls="map-view" hidden>Visa karta i helskärm</button></div>
+<div id="map-view" hidden></div>
+<p role="status">Se banor och koordinater i listan nedan.</p>
+</dialog>
 <p class="aeo">I Sävar finns 2 gratis, allmänna boulebanor utomhus. Banor finns bland annat vid Skogsvallen, Sävar. Alla har grusunderlag där underlaget är angivet.</p>
 <p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
 <h2>Kommunen</h2>
 <p>Fler banor finns på sidan för <a href="/boulebanor/umea/">kommunen Umeå</a>.</p>
 <h2>Banorna i Sävar</h2>
 <ol class="courts">
-<li id="osm-629050231">
+<li id="osm-629050231" data-lat="63.903471" data-lng="20.561949">
 <h3>Boulebana i Umeå</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>63.903471, 20.561949</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/629050231" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=umea%2Fosm-629050231">Visa på kartan</a>
 </li>
-<li id="skogsvallen">
+<li id="skogsvallen" data-lat="63.902075" data-lng="20.552316">
 <h3>Skogsvallen (Sävar) – boulebana</h3>
 <p class="addr">Skogsvallen, Sävar · Sävar</p>
 <dl class="meta"><dt>Koordinater</dt><dd>63.902075, 20.552316</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="http://anlaggningsregister.umea.se/visaAnlaggningPublikt.aspx?iAnlaggningsID=1200" rel="noopener noreferrer">Kommun</a></dd></dl>

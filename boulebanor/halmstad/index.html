@@ -71,6 +71,16 @@ a.map:hover{filter:brightness(.97)}
 .foot a{font-weight:700;text-underline-offset:2px}
 a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 </style>
+<link rel="stylesheet" href="/lib/leaflet.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.Default.css">
+<link rel="stylesheet" href="/lib/maplibre-gl.css">
+<link rel="stylesheet" href="/lib/local-map.css">
+<script defer src="/lib/leaflet.js"></script>
+<script defer src="/lib/leaflet.markercluster.js"></script>
+<script defer src="/lib/maplibre-gl.js"></script>
+<script defer src="/lib/leaflet-maplibre-gl.js"></script>
+<script defer src="/lib/local-map.js"></script>
 </head>
 <body>
 <div class="wrap">
@@ -82,85 +92,90 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <main>
 <h1>Boulebanor i Halmstad</h1>
 <p class="sub">Hallands län. Samlingssida för orterna i kommunen.</p>
+<dialog open id="local-map" aria-label="Karta över banor i Halmstad">
+<div class="map-bar"><strong>13 banor</strong><button type="button" aria-expanded="false" aria-controls="map-view" hidden>Visa karta i helskärm</button></div>
+<div id="map-view" hidden></div>
+<p role="status">Se banor och koordinater i listan nedan.</p>
+</dialog>
 <p class="aeo">I kommunen Halmstad finns 13 gratis, allmänna boulebanor utomhus. Banorna ligger bland annat i Gullbranna, Harplinge, Haverdal, Simlångsdalen. Alla har grusunderlag där underlaget är angivet. 1 bana är belyst.</p>
 <p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
 <h2>Orter i kommunen Halmstad</h2>
 <p class="near"><a href="/boulebanor/gullbranna/">Gullbranna</a><a href="/boulebanor/harplinge/">Harplinge</a><a href="/boulebanor/haverdal/">Haverdal</a><a href="/boulebanor/simlangsdalen/">Simlångsdalen</a><a href="/boulebanor/aled/">Åled</a></p>
 <h2>Banorna i Halmstad</h2>
 <ol class="courts">
-<li id="osm-331546999">
+<li id="osm-331546999" data-lat="56.65028" data-lng="12.921253">
 <h3>Boulebana nära Braxenvägen</h3>
 <p class="addr">Braxenvägen</p>
 <dl class="meta"><dt>Koordinater</dt><dd>56.65028, 12.921253</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/331546999" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=halmstad%2Fosm-331546999">Visa på kartan</a>
 </li>
-<li id="osm-90380289">
+<li id="osm-90380289" data-lat="56.682648" data-lng="12.87239">
 <h3>Boulebana nära Furuvägen</h3>
 <p class="addr">Furuvägen</p>
 <dl class="meta"><dt>Koordinater</dt><dd>56.682648, 12.87239</dd><dt>Underlag</dt><dd>Grus</dd><dt>Antal banor</dt><dd>2</dd><dt>Källa</dt><dd><a href="https://www.halmstad.se/upplevaochgora/idrottmotionochfriluftsliv/friluftslivochmotion/spontanaaktivitetertranaochspela.n1344.html" rel="noopener noreferrer">OpenStreetMap och kommun</a></dd></dl>
 <a class="map" href="/?bana=halmstad%2Fosm-90380289">Visa på kartan</a>
 </li>
-<li id="osm-1081798187">
+<li id="osm-1081798187" data-lat="56.721193" data-lng="13.129842">
 <h3>Boulebana nära Gästgivarevägen</h3>
 <p class="addr">Gästgivarevägen</p>
 <dl class="meta"><dt>Koordinater</dt><dd>56.721193, 13.129842</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1081798187" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=halmstad%2Fosm-1081798187">Visa på kartan</a>
 </li>
-<li id="osm-722277135">
+<li id="osm-722277135" data-lat="56.690092" data-lng="12.90631">
 <h3>Boulebana nära Kornhillsvägen</h3>
 <p class="addr">Kornhillsvägen</p>
 <dl class="meta"><dt>Koordinater</dt><dd>56.690092, 12.90631</dd><dt>Underlag</dt><dd>Grus</dd><dt>Antal banor</dt><dd>3</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/722277135" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=halmstad%2Fosm-722277135">Visa på kartan</a>
 </li>
-<li id="osm-37636511">
+<li id="osm-37636511" data-lat="56.74423" data-lng="12.733017">
 <h3>Boulebana nära Tranevallsvägen</h3>
 <p class="addr">Tranevallsvägen</p>
 <dl class="meta"><dt>Koordinater</dt><dd>56.74423, 12.733017</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/37636511" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=halmstad%2Fosm-37636511">Visa på kartan</a>
 </li>
-<li id="osm-1550016096">
+<li id="osm-1550016096" data-lat="56.721444" data-lng="12.673072">
 <h3>Boulebana vid Björkvägen</h3>
 <p class="addr">Björkvägen</p>
 <dl class="meta"><dt>Koordinater</dt><dd>56.721444, 12.673072</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1550016096" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=halmstad%2Fosm-1550016096">Visa på kartan</a>
 </li>
-<li id="osm-1549085530">
+<li id="osm-1549085530" data-lat="56.724167" data-lng="12.652562">
 <h3>Boulebana vid Kustvaktsvägen</h3>
 <p class="addr">Kustvaktsvägen</p>
 <dl class="meta"><dt>Koordinater</dt><dd>56.724167, 12.652562</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1549085530" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=halmstad%2Fosm-1549085530">Visa på kartan</a>
 </li>
-<li id="osm-1472972860">
+<li id="osm-1472972860" data-lat="56.590349" data-lng="12.942525">
 <h3>Boulebana vid Västermarksvägen</h3>
 <p class="addr">Västermarksvägen</p>
 <dl class="meta"><dt>Koordinater</dt><dd>56.590349, 12.942525</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1472972860" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=halmstad%2Fosm-1472972860">Visa på kartan</a>
 </li>
-<li id="osm-1204720448">
+<li id="osm-1204720448" data-lat="56.741425" data-lng="12.961126">
 <h3>Enslövs PRO boulebana</h3>
 <p class="addr">Enslövs PRO boulebana</p>
 <dl class="meta"><dt>Koordinater</dt><dd>56.741425, 12.961126</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1204720448" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=halmstad%2Fosm-1204720448">Visa på kartan</a>
 </li>
-<li id="folkets-park-boulebanor">
+<li id="folkets-park-boulebanor" data-lat="56.673983" data-lng="12.857483">
 <h3>Folkets Park – boulebanor</h3>
 <p class="addr">Halmstad</p>
 <dl class="meta"><dt>Koordinater</dt><dd>56.673983, 12.857483</dd><dt>Underlag</dt><dd>Grus</dd><dt>Position</dt><dd>Ungefärlig</dd><dt>Källa</dt><dd><a href="https://www.halmstad.se/upplevaochgora/idrottmotionochfriluftsliv/friluftslivochmotion/spontanaaktivitetertranaochspela.n1344.html" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=halmstad%2Ffolkets-park-boulebanor">Visa på kartan</a>
 </li>
-<li id="osm-20175389">
+<li id="osm-20175389" data-lat="56.58524" data-lng="12.946309">
 <h3>Gullbranna Bouleklubb</h3>
 <p class="addr">Kryddvägen</p>
 <dl class="meta"><dt>Koordinater</dt><dd>56.58524, 12.946309</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/20175389" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=halmstad%2Fosm-20175389">Visa på kartan</a>
 </li>
-<li id="andersberg-spontan">
+<li id="andersberg-spontan" data-lat="56.660198" data-lng="12.900876">
 <h3>Spontanidrottsplatsen Andersberg – boulebana</h3>
 <p class="addr">Andersberg (vid multiarenan) · Andersberg</p>
 <dl class="meta"><dt>Koordinater</dt><dd>56.660198, 12.900876</dd><dt>Belysning</dt><dd>Belyst</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.halmstad.se/upplevaochgora/idrottmotionochfriluftsliv/friluftslivochmotion/spontanaaktivitetertranaochspela.n1344.html" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=halmstad%2Fandersberg-spontan">Visa på kartan</a>
 </li>
-<li id="stahlhallen-utomhusbanor">
+<li id="stahlhallen-utomhusbanor" data-lat="56.677329" data-lng="12.844082">
 <h3>Ståhlhallen – utomhusbanor</h3>
 <p class="addr">Väster</p>
 <dl class="meta"><dt>Koordinater</dt><dd>56.677329, 12.844082</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.stahlhallen.se/" rel="noopener noreferrer">Kommun</a></dd></dl>

@@ -71,6 +71,16 @@ a.map:hover{filter:brightness(.97)}
 .foot a{font-weight:700;text-underline-offset:2px}
 a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 </style>
+<link rel="stylesheet" href="/lib/leaflet.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.Default.css">
+<link rel="stylesheet" href="/lib/maplibre-gl.css">
+<link rel="stylesheet" href="/lib/local-map.css">
+<script defer src="/lib/leaflet.js"></script>
+<script defer src="/lib/leaflet.markercluster.js"></script>
+<script defer src="/lib/maplibre-gl.js"></script>
+<script defer src="/lib/leaflet-maplibre-gl.js"></script>
+<script defer src="/lib/local-map.js"></script>
 </head>
 <body>
 <div class="wrap">
@@ -82,30 +92,35 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <main>
 <h1>Boulebanor i Säter</h1>
 <p class="sub">Orten och kommunen Säter, Dalarnas län.</p>
+<dialog open id="local-map" aria-label="Karta över banor i Säter">
+<div class="map-bar"><strong>4 banor</strong><button type="button" aria-expanded="false" aria-controls="map-view" hidden>Visa karta i helskärm</button></div>
+<div id="map-view" hidden></div>
+<p role="status">Se banor och koordinater i listan nedan.</p>
+</dialog>
 <p class="aeo">I Säter finns 4 gratis, allmänna boulebanor utomhus. Sidan gäller både orten och kommunen Säter. Banor finns bland annat vid Borlänge. Alla har grusunderlag där underlaget är angivet.</p>
 <p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
 
 <h2>Banorna i Säter</h2>
 <ol class="courts">
-<li id="osm-1315160346">
+<li id="osm-1315160346" data-lat="60.3405" data-lng="15.39894">
 <h3>Boulebana i Säter</h3>
 <p class="addr">Borlänge</p>
 <dl class="meta"><dt>Koordinater</dt><dd>60.3405, 15.39894</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1315160346" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=borlange%2Fosm-1315160346">Visa på kartan</a>
 </li>
-<li id="osm-303904539">
+<li id="osm-303904539" data-lat="60.39667" data-lng="15.590598">
 <h3>Boulebana i Säter</h3>
 <p class="addr">Borlänge</p>
 <dl class="meta"><dt>Koordinater</dt><dd>60.39667, 15.590598</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/303904539" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=borlange%2Fosm-303904539">Visa på kartan</a>
 </li>
-<li id="osm-591911988">
+<li id="osm-591911988" data-lat="60.413865" data-lng="15.591564">
 <h3>Boulebana i Säter</h3>
 <p class="addr">Borlänge</p>
 <dl class="meta"><dt>Koordinater</dt><dd>60.413865, 15.591564</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/591911988" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=borlange%2Fosm-591911988">Visa på kartan</a>
 </li>
-<li id="osm-410659090">
+<li id="osm-410659090" data-lat="60.344318" data-lng="15.716017">
 <h3>Skönviksbanan</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>60.344318, 15.716017</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/410659090" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-410659090">Visa på kartan</a>

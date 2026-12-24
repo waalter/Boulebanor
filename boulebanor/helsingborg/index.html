@@ -71,6 +71,16 @@ a.map:hover{filter:brightness(.97)}
 .foot a{font-weight:700;text-underline-offset:2px}
 a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 </style>
+<link rel="stylesheet" href="/lib/leaflet.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.Default.css">
+<link rel="stylesheet" href="/lib/maplibre-gl.css">
+<link rel="stylesheet" href="/lib/local-map.css">
+<script defer src="/lib/leaflet.js"></script>
+<script defer src="/lib/leaflet.markercluster.js"></script>
+<script defer src="/lib/maplibre-gl.js"></script>
+<script defer src="/lib/leaflet-maplibre-gl.js"></script>
+<script defer src="/lib/local-map.js"></script>
 </head>
 <body>
 <div class="wrap">
@@ -82,79 +92,84 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <main>
 <h1>Boulebanor i Helsingborg</h1>
 <p class="sub">Skåne län. Samlingssida för orterna i kommunen.</p>
+<dialog open id="local-map" aria-label="Karta över banor i Helsingborg">
+<div class="map-bar"><strong>12 banor</strong><button type="button" aria-expanded="false" aria-controls="map-view" hidden>Visa karta i helskärm</button></div>
+<div id="map-view" hidden></div>
+<p role="status">Se banor och koordinater i listan nedan.</p>
+</dialog>
 <p class="aeo">I kommunen Helsingborg finns 12 gratis, allmänna boulebanor utomhus. Banorna ligger bland annat i Mörarp, Påarp, Ödåkra. Alla har grusunderlag där underlaget är angivet.</p>
 <p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
 <h2>Orter i kommunen Helsingborg</h2>
 <p class="near"><a href="/boulebanor/morarp/">Mörarp</a><a href="/boulebanor/paarp/">Påarp</a><a href="/boulebanor/odakra/">Ödåkra</a></p>
 <h2>Banorna i Helsingborg</h2>
 <ol class="courts">
-<li id="osm-6143949308">
+<li id="osm-6143949308" data-lat="56.013656" data-lng="12.800505">
 <h3>Boule-plan</h3>
 <p class="addr">Boule-plan</p>
 <dl class="meta"><dt>Koordinater</dt><dd>56.013656, 12.800505</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/6143949308" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=helsingborg%2Fosm-6143949308">Visa på kartan</a>
 </li>
-<li id="osm-910630234">
+<li id="osm-910630234" data-lat="56.065416" data-lng="12.737093">
 <h3>Boulebana nära Dalhemsvägen</h3>
 <p class="addr">Dalhemsvägen</p>
 <dl class="meta"><dt>Koordinater</dt><dd>56.065416, 12.737093</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/910630234" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=helsingborg%2Fosm-910630234">Visa på kartan</a>
 </li>
-<li id="osm-1069335070">
+<li id="osm-1069335070" data-lat="56.106371" data-lng="12.747742">
 <h3>Boulebana nära Fleningevägen</h3>
 <p class="addr">Fleningevägen</p>
 <dl class="meta"><dt>Koordinater</dt><dd>56.106371, 12.747742</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1069335070" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=helsingborg%2Fosm-1069335070">Visa på kartan</a>
 </li>
-<li id="osm-910645958">
+<li id="osm-910645958" data-lat="56.06366" data-lng="12.725673">
 <h3>Boulebana nära Gulkullagatan</h3>
 <p class="addr">Gulkullagatan</p>
 <dl class="meta"><dt>Koordinater</dt><dd>56.06366, 12.725673</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://helsingborg.se/uppleva-och-gora/friluftsliv-och-motion/parker-och-gronomrade/olympia-park/" rel="noopener noreferrer">OpenStreetMap och kommun</a></dd></dl>
 <a class="map" href="/?bana=helsingborg%2Fosm-910645958">Visa på kartan</a>
 </li>
-<li id="osm-389986092">
+<li id="osm-389986092" data-lat="56.071876" data-lng="12.703928">
 <h3>Boulebana nära Kadettgatan</h3>
 <p class="addr">Kadettgatan</p>
 <dl class="meta"><dt>Koordinater</dt><dd>56.071876, 12.703928</dd><dt>Underlag</dt><dd>Grus</dd><dt>Antal banor</dt><dd>2</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/389986092" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=helsingborg%2Fosm-389986092">Visa på kartan</a>
 </li>
-<li id="osm-360681920">
+<li id="osm-360681920" data-lat="56.056495" data-lng="12.882335">
 <h3>Boulebana nära Lärlingsgatan</h3>
 <p class="addr">Lärlingsgatan</p>
 <dl class="meta"><dt>Koordinater</dt><dd>56.056495, 12.882335</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/360681920" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=helsingborg%2Fosm-360681920">Visa på kartan</a>
 </li>
-<li id="osm-33913518">
+<li id="osm-33913518" data-lat="56.055644" data-lng="12.682911">
 <h3>Boulebana nära Petter Pihls gata</h3>
 <p class="addr">Petter Pihls gata</p>
 <dl class="meta"><dt>Koordinater</dt><dd>56.055644, 12.682911</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://helsingborg.se/uppleva-och-gora/friluftsliv-och-motion/parker-och-gronomrade/" rel="noopener noreferrer">OpenStreetMap och kommun</a></dd></dl>
 <a class="map" href="/?bana=helsingborg%2Fosm-33913518">Visa på kartan</a>
 </li>
-<li id="osm-161112875">
+<li id="osm-161112875" data-lat="55.988141" data-lng="12.75863">
 <h3>Boulebana nära Örbyvägen</h3>
 <p class="addr">Örbyvägen</p>
 <dl class="meta"><dt>Koordinater</dt><dd>55.988141, 12.75863</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/161112875" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=helsingborg%2Fosm-161112875">Visa på kartan</a>
 </li>
-<li id="osm-1559102455">
+<li id="osm-1559102455" data-lat="56.021531" data-lng="12.740168">
 <h3>Boulebana vid Brunnsallén</h3>
 <p class="addr">Brunnsallén</p>
 <dl class="meta"><dt>Koordinater</dt><dd>56.021531, 12.740168</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1559102455" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=helsingborg%2Fosm-1559102455">Visa på kartan</a>
 </li>
-<li id="olympia-park-boule">
+<li id="olympia-park-boule" data-lat="56.050005" data-lng="12.710521">
 <h3>Olympia park – boule</h3>
 <p class="addr">Olympia</p>
 <dl class="meta"><dt>Koordinater</dt><dd>56.050005, 12.710521</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://helsingborg.se/uppleva-och-gora/friluftsliv-och-motion/parker-och-gronomrade/olympia-park/" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=helsingborg%2Folympia-park-boule">Visa på kartan</a>
 </li>
-<li id="vikingsbergsparken-boulebana">
+<li id="vikingsbergsparken-boulebana" data-lat="56.052832" data-lng="12.690509">
 <h3>Vikingsbergsparken – boulebana</h3>
 <p class="addr">Vikingsberg</p>
 <dl class="meta"><dt>Koordinater</dt><dd>56.052832, 12.690509</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://helsingborg.se/uppleva-och-gora/friluftsliv-och-motion/parker-och-gronomrade/" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=helsingborg%2Fvikingsbergsparken-boulebana">Visa på kartan</a>
 </li>
-<li id="viskangen-viskstraket-boulebana">
+<li id="viskangen-viskstraket-boulebana" data-lat="56.04322" data-lng="12.715562">
 <h3>Viskängen / Viskstråket – boulebana</h3>
 <p class="addr">Viskstråket</p>
 <dl class="meta"><dt>Koordinater</dt><dd>56.04322, 12.715562</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://helsingborg.se/uppleva-och-gora/friluftsliv-och-motion/parker-och-gronomrade/" rel="noopener noreferrer">Kommun</a></dd></dl>

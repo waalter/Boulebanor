@@ -71,6 +71,16 @@ a.map:hover{filter:brightness(.97)}
 .foot a{font-weight:700;text-underline-offset:2px}
 a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 </style>
+<link rel="stylesheet" href="/lib/leaflet.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.Default.css">
+<link rel="stylesheet" href="/lib/maplibre-gl.css">
+<link rel="stylesheet" href="/lib/local-map.css">
+<script defer src="/lib/leaflet.js"></script>
+<script defer src="/lib/leaflet.markercluster.js"></script>
+<script defer src="/lib/maplibre-gl.js"></script>
+<script defer src="/lib/leaflet-maplibre-gl.js"></script>
+<script defer src="/lib/local-map.js"></script>
 </head>
 <body>
 <div class="wrap">
@@ -82,307 +92,312 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <main>
 <h1>Boulebanor i Malmö</h1>
 <p class="sub">Skåne län. Samlingssida för orterna i kommunen.</p>
+<dialog open id="local-map" aria-label="Karta över banor i Malmö">
+<div class="map-bar"><strong>50 banor</strong><button type="button" aria-expanded="false" aria-controls="map-view" hidden>Visa karta i helskärm</button></div>
+<div id="map-view" hidden></div>
+<p role="status">Se banor och koordinater i listan nedan.</p>
+</dialog>
 <p class="aeo">I kommunen Malmö finns 50 gratis, allmänna boulebanor utomhus. Banorna ligger bland annat i Bunkeflostrand. 15 av 50 har grusunderlag.</p>
 <p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
 <h2>Orter i kommunen Malmö</h2>
 <p class="near"><a href="/boulebanor/bunkeflostrand/">Bunkeflostrand</a></p>
 <h2>Banorna i Malmö</h2>
 <ol class="courts">
-<li id="almtorget">
+<li id="almtorget" data-lat="55.576737" data-lng="13.023279">
 <h3>Almtorget boulebana</h3>
 <p class="addr">Almtorget</p>
 <dl class="meta"><dt>Koordinater</dt><dd>55.576737, 13.023279</dd><dt>Källa</dt><dd><a href="https://malmo.se/Uppleva-och-gora/Idrott-och-traning/Boulebanor.html" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=malmo%2Falmtorget">Visa på kartan</a>
 </li>
-<li id="bergdala">
+<li id="bergdala" data-lat="55.564014" data-lng="12.996865">
 <h3>Bergdala boulebana</h3>
 <p class="addr">Bergdala</p>
 <dl class="meta"><dt>Koordinater</dt><dd>55.564014, 12.996865</dd><dt>Källa</dt><dd><a href="https://malmo.se/Uppleva-och-gora/Idrott-och-traning/Boulebanor.html" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=malmo%2Fbergdala">Visa på kartan</a>
 </li>
-<li id="osm-913138591">
+<li id="osm-913138591" data-lat="55.590685" data-lng="12.968184">
 <h3>Boulebana nära Börringegatan</h3>
 <p class="addr">Börringegatan</p>
 <dl class="meta"><dt>Koordinater</dt><dd>55.590685, 12.968184</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/913138591" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=malmo%2Fosm-913138591">Visa på kartan</a>
 </li>
-<li id="osm-938843312">
+<li id="osm-938843312" data-lat="55.593947" data-lng="12.993602">
 <h3>Boulebana nära Carl Gustafs väg</h3>
 <p class="addr">Carl Gustafs väg</p>
 <dl class="meta"><dt>Koordinater</dt><dd>55.593947, 12.993602</dd><dt>Underlag</dt><dd>Grus</dd><dt>Antal banor</dt><dd>2</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/938843312" rel="noopener noreferrer">OpenStreetMap och kommun</a></dd></dl>
 <a class="map" href="/?bana=malmo%2Fosm-938843312">Visa på kartan</a>
 </li>
-<li id="osm-590236179">
+<li id="osm-590236179" data-lat="55.599079" data-lng="13.050343">
 <h3>Boulebana nära Genarpsgatan</h3>
 <p class="addr">Genarpsgatan</p>
 <dl class="meta"><dt>Koordinater</dt><dd>55.599079, 13.050343</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/590236179" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=malmo%2Fosm-590236179">Visa på kartan</a>
 </li>
-<li id="osm-852384517">
+<li id="osm-852384517" data-lat="55.613688" data-lng="12.990174">
 <h3>Boulebana nära Isbergs gata</h3>
 <p class="addr">Isbergs gata</p>
 <dl class="meta"><dt>Koordinater</dt><dd>55.613688, 12.990174</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/852384517" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=malmo%2Fosm-852384517">Visa på kartan</a>
 </li>
-<li id="osm-839858287">
+<li id="osm-839858287" data-lat="55.593868" data-lng="13.018901">
 <h3>Boulebana nära Karlskronaplan</h3>
 <p class="addr">Karlskronaplan</p>
 <dl class="meta"><dt>Koordinater</dt><dd>55.593868, 13.018901</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/839858287" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=malmo%2Fosm-839858287">Visa på kartan</a>
 </li>
-<li id="osm-1068805661">
+<li id="osm-1068805661" data-lat="55.58824" data-lng="12.981701">
 <h3>Boulebana nära Lorensborgsgatan</h3>
 <p class="addr">Lorensborgsgatan</p>
 <dl class="meta"><dt>Koordinater</dt><dd>55.58824, 12.981701</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1068805661" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=malmo%2Fosm-1068805661">Visa på kartan</a>
 </li>
-<li id="osm-378844140">
+<li id="osm-378844140" data-lat="55.566545" data-lng="13.013813">
 <h3>Boulebana nära Nydalastigen</h3>
 <p class="addr">Nydalastigen</p>
 <dl class="meta"><dt>Koordinater</dt><dd>55.566545, 13.013813</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/378844140" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=malmo%2Fosm-378844140">Visa på kartan</a>
 </li>
-<li id="osm-1122690342">
+<li id="osm-1122690342" data-lat="55.591451" data-lng="13.030277">
 <h3>Boulebana vid Branteviksgatan</h3>
 <p class="addr">Branteviksgatan</p>
 <dl class="meta"><dt>Koordinater</dt><dd>55.591451, 13.030277</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1122690342" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=malmo%2Fosm-1122690342">Visa på kartan</a>
 </li>
-<li id="osm-1304805722">
+<li id="osm-1304805722" data-lat="55.597372" data-lng="12.994674">
 <h3>Boulebana vid Helmfeltsgatan</h3>
 <p class="addr">Helmfeltsgatan</p>
 <dl class="meta"><dt>Koordinater</dt><dd>55.597372, 12.994674</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1304805722" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=malmo%2Fosm-1304805722">Visa på kartan</a>
 </li>
-<li id="osm-1312258794">
+<li id="osm-1312258794" data-lat="55.568035" data-lng="13.033348">
 <h3>Boulebana vid Lyckesholms parkstig</h3>
 <p class="addr">Lyckesholms parkstig</p>
 <dl class="meta"><dt>Koordinater</dt><dd>55.568035, 13.033348</dd><dt>Underlag</dt><dd>Grus</dd><dt>Antal banor</dt><dd>2</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1312258794" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=malmo%2Fosm-1312258794">Visa på kartan</a>
 </li>
-<li id="osm-1173125290">
+<li id="osm-1173125290" data-lat="55.567614" data-lng="13.057158">
 <h3>Boulebana vid Nils Anderssons väg</h3>
 <p class="addr">Nils Anderssons väg</p>
 <dl class="meta"><dt>Koordinater</dt><dd>55.567614, 13.057158</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1173125290" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=malmo%2Fosm-1173125290">Visa på kartan</a>
 </li>
-<li id="osm-1571782400">
+<li id="osm-1571782400" data-lat="55.571652" data-lng="13.006666">
 <h3>Boulebana vid Norra Gulsparvsgatan</h3>
 <p class="addr">Norra Gulsparvsgatan</p>
 <dl class="meta"><dt>Koordinater</dt><dd>55.571652, 13.006666</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1571782400" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=malmo%2Fosm-1571782400">Visa på kartan</a>
 </li>
-<li id="osm-1346582565">
+<li id="osm-1346582565" data-lat="55.594934" data-lng="13.013153">
 <h3>Boulebana vid Norra Parkgatan</h3>
 <p class="addr">Norra Parkgatan</p>
 <dl class="meta"><dt>Koordinater</dt><dd>55.594934, 13.013153</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1346582565" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=malmo%2Fosm-1346582565">Visa på kartan</a>
 </li>
-<li id="osm-1079225137">
+<li id="osm-1079225137" data-lat="55.587383" data-lng="12.978215">
 <h3>Boulebana vid Solbacksgången</h3>
 <p class="addr">Solbacksgången</p>
 <dl class="meta"><dt>Koordinater</dt><dd>55.587383, 12.978215</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1079225137" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=malmo%2Fosm-1079225137">Visa på kartan</a>
 </li>
-<li id="osm-1334531395">
+<li id="osm-1334531395" data-lat="55.592931" data-lng="13.030255">
 <h3>Boulebana vid Sorgenfrivägen</h3>
 <p class="addr">Sorgenfrivägen</p>
 <dl class="meta"><dt>Koordinater</dt><dd>55.592931, 13.030255</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1334531395" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=malmo%2Fosm-1334531395">Visa på kartan</a>
 </li>
-<li id="bouletoftahallen">
+<li id="bouletoftahallen" data-lat="55.599296" data-lng="13.099208">
 <h3>Bouletoftahallen</h3>
 <p class="addr">Bouletoftahallen · Tofta / Malmö</p>
 <dl class="meta"><dt>Koordinater</dt><dd>55.599296, 13.099208</dd><dt>Källa</dt><dd><a href="https://malmo.se/Uppleva-och-gora/Idrott-och-traning/Boulebanor.html" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=malmo%2Fbouletoftahallen">Visa på kartan</a>
 </li>
-<li id="bunkeflostrand">
+<li id="bunkeflostrand" data-lat="55.54982" data-lng="12.929947">
 <h3>Bunkeflostrand boulebana</h3>
 <p class="addr">Bunkeflostrand</p>
 <dl class="meta"><dt>Koordinater</dt><dd>55.54982, 12.929947</dd><dt>Källa</dt><dd><a href="https://malmo.se/Uppleva-och-gora/Idrott-och-traning/Boulebanor.html" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=malmo%2Fbunkeflostrand">Visa på kartan</a>
 </li>
-<li id="cronhielmsparken">
+<li id="cronhielmsparken" data-lat="55.605293" data-lng="13.000157">
 <h3>Cronhielmsparken boulebana</h3>
 <p class="addr">Cronhielmsparken</p>
 <dl class="meta"><dt>Koordinater</dt><dd>55.605293, 13.000157</dd><dt>Position</dt><dd>Ungefärlig</dd><dt>Källa</dt><dd><a href="https://malmo.se/Uppleva-och-gora/Idrott-och-traning/Boulebanor.html" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=malmo%2Fcronhielmsparken">Visa på kartan</a>
 </li>
-<li id="folkets-park">
+<li id="folkets-park" data-lat="55.59337" data-lng="13.013861">
 <h3>Folkets park boulebana</h3>
 <p class="addr">Folkets park · Möllevången</p>
 <dl class="meta"><dt>Koordinater</dt><dd>55.59337, 13.013861</dd><dt>Källa</dt><dd><a href="https://malmo.se/Uppleva-och-gora/Idrott-och-traning/Boulebanor.html" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=malmo%2Ffolkets-park">Visa på kartan</a>
 </li>
-<li id="fosieborgsparken">
+<li id="fosieborgsparken" data-lat="55.566613" data-lng="13.010461">
 <h3>Fosieborgsparken boulebana</h3>
 <p class="addr">Fosieborgsparken · Fosie</p>
 <dl class="meta"><dt>Koordinater</dt><dd>55.566613, 13.010461</dd><dt>Källa</dt><dd><a href="https://malmo.se/Uppleva-och-gora/Idrott-och-traning/Boulebanor.html" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=malmo%2Ffosieborgsparken">Visa på kartan</a>
 </li>
-<li id="fosietorpsparken">
+<li id="fosietorpsparken" data-lat="55.566613" data-lng="13.010461">
 <h3>Fosietorpsparken boulebana</h3>
 <p class="addr">Fosietorpsparken · Fosietorp</p>
 <dl class="meta"><dt>Koordinater</dt><dd>55.566613, 13.010461</dd><dt>Källa</dt><dd><a href="https://malmo.se/Uppleva-och-gora/Idrott-och-traning/Boulebanor.html" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=malmo%2Ffosietorpsparken">Visa på kartan</a>
 </li>
-<li id="grevens-park">
+<li id="grevens-park" data-lat="55.553725" data-lng="12.910258">
 <h3>Grevens Park boulebana</h3>
 <p class="addr">Grevens Park · Limhamn</p>
 <dl class="meta"><dt>Koordinater</dt><dd>55.553725, 12.910258</dd><dt>Källa</dt><dd><a href="https://malmo.se/Uppleva-och-gora/Idrott-och-traning/Boulebanor.html" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=malmo%2Fgrevens-park">Visa på kartan</a>
 </li>
-<li id="gronalundsparken">
+<li id="gronalundsparken" data-lat="55.5784" data-lng="12.936361">
 <h3>Grönalundsparken boulebana</h3>
 <p class="addr">Grönalundsparken · Grönalund</p>
 <dl class="meta"><dt>Koordinater</dt><dd>55.5784, 12.936361</dd><dt>Källa</dt><dd><a href="https://malmo.se/Uppleva-och-gora/Idrott-och-traning/Boulebanor.html" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=malmo%2Fgronalundsparken">Visa på kartan</a>
 </li>
-<li id="grondal">
+<li id="grondal" data-lat="55.577474" data-lng="12.997315">
 <h3>Gröndal boulebana</h3>
 <p class="addr">Gröndal</p>
 <dl class="meta"><dt>Koordinater</dt><dd>55.577474, 12.997315</dd><dt>Källa</dt><dd><a href="https://malmo.se/Uppleva-och-gora/Idrott-och-traning/Boulebanor.html" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=malmo%2Fgrondal">Visa på kartan</a>
 </li>
-<li id="goingeplan">
+<li id="goingeplan" data-lat="55.590298" data-lng="13.018048">
 <h3>Göingeplan boulebana</h3>
 <p class="addr">Göingeplan</p>
 <dl class="meta"><dt>Koordinater</dt><dd>55.590298, 13.018048</dd><dt>Källa</dt><dd><a href="https://malmo.se/Uppleva-och-gora/Idrott-och-traning/Boulebanor.html" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=malmo%2Fgoingeplan">Visa på kartan</a>
 </li>
-<li id="hamnplan">
+<li id="hamnplan" data-lat="55.612762" data-lng="12.983333">
 <h3>Hamnplan boulebana</h3>
 <p class="addr">Hamnplan · Västra hamnen</p>
 <dl class="meta"><dt>Koordinater</dt><dd>55.612762, 12.983333</dd><dt>Källa</dt><dd><a href="https://malmo.se/Uppleva-och-gora/Idrott-och-traning/Boulebanor.html" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=malmo%2Fhamnplan">Visa på kartan</a>
 </li>
-<li id="hantverkarparken">
+<li id="hantverkarparken" data-lat="55.605293" data-lng="13.000157">
 <h3>Hantverkarparken boulebana</h3>
 <p class="addr">Hantverkarparken</p>
 <dl class="meta"><dt>Koordinater</dt><dd>55.605293, 13.000157</dd><dt>Position</dt><dd>Ungefärlig</dd><dt>Källa</dt><dd><a href="https://malmo.se/Uppleva-och-gora/Idrott-och-traning/Boulebanor.html" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=malmo%2Fhantverkarparken">Visa på kartan</a>
 </li>
-<li id="hermodsdalsparken">
+<li id="hermodsdalsparken" data-lat="55.56763" data-lng="13.015825">
 <h3>Hermodsdalsparken boulebana</h3>
 <p class="addr">Hermodsdalsparken · Hermodsdal</p>
 <dl class="meta"><dt>Koordinater</dt><dd>55.56763, 13.015825</dd><dt>Källa</dt><dd><a href="https://malmo.se/Uppleva-och-gora/Idrott-och-traning/Boulebanor.html" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=malmo%2Fhermodsdalsparken">Visa på kartan</a>
 </li>
-<li id="husiegard">
+<li id="husiegard" data-lat="55.583991" data-lng="13.082251">
 <h3>Husiegård boulebana</h3>
 <p class="addr">Husiegård · Husie</p>
 <dl class="meta"><dt>Koordinater</dt><dd>55.583991, 13.082251</dd><dt>Källa</dt><dd><a href="https://malmo.se/Uppleva-och-gora/Idrott-och-traning/Boulebanor.html" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=malmo%2Fhusiegard">Visa på kartan</a>
 </li>
-<li id="hyllie-kohagen">
+<li id="hyllie-kohagen" data-lat="55.562747" data-lng="12.975866">
 <h3>Hyllie, Kohagen boulebana</h3>
 <p class="addr">Hyllie / Kohagen · Hyllie</p>
 <dl class="meta"><dt>Koordinater</dt><dd>55.562747, 12.975866</dd><dt>Källa</dt><dd><a href="https://malmo.se/Uppleva-och-gora/Idrott-och-traning/Boulebanor.html" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=malmo%2Fhyllie-kohagen">Visa på kartan</a>
 </li>
-<li id="hamplingeplan">
+<li id="hamplingeplan" data-lat="55.632895" data-lng="13.064777">
 <h3>Hämplingeplan boulebana</h3>
 <p class="addr">Hämplingeplan</p>
 <dl class="meta"><dt>Koordinater</dt><dd>55.632895, 13.064777</dd><dt>Källa</dt><dd><a href="https://malmo.se/Uppleva-och-gora/Idrott-och-traning/Boulebanor.html" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=malmo%2Fhamplingeplan">Visa på kartan</a>
 </li>
-<li id="hojaparken">
+<li id="hojaparken" data-lat="55.581953" data-lng="13.068029">
 <h3>Höjaparken boulebana</h3>
 <p class="addr">Höjaparken · Höja</p>
 <dl class="meta"><dt>Koordinater</dt><dd>55.581953, 13.068029</dd><dt>Källa</dt><dd><a href="https://malmo.se/Uppleva-och-gora/Idrott-och-traning/Boulebanor.html" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=malmo%2Fhojaparken">Visa på kartan</a>
 </li>
-<li id="kastanjegardsparken">
+<li id="kastanjegardsparken" data-lat="55.556184" data-lng="13.023504">
 <h3>Kastanjegårdsparken boulebana</h3>
 <p class="addr">Kastanjegårdsparken · Kastanjegården</p>
 <dl class="meta"><dt>Koordinater</dt><dd>55.556184, 13.023504</dd><dt>Källa</dt><dd><a href="https://malmo.se/Uppleva-och-gora/Idrott-och-traning/Boulebanor.html" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=malmo%2Fkastanjegardsparken">Visa på kartan</a>
 </li>
-<li id="kirsebergstorget">
+<li id="kirsebergstorget" data-lat="55.608992" data-lng="13.035909">
 <h3>Kirsebergstorget boulebana</h3>
 <p class="addr">Kirsebergstorget · Kirseberg</p>
 <dl class="meta"><dt>Koordinater</dt><dd>55.608992, 13.035909</dd><dt>Källa</dt><dd><a href="https://malmo.se/Uppleva-och-gora/Idrott-och-traning/Boulebanor.html" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=malmo%2Fkirsebergstorget">Visa på kartan</a>
 </li>
-<li id="kryddgardsparken">
+<li id="kryddgardsparken" data-lat="55.586857" data-lng="13.052959">
 <h3>Kryddgårdsparken boulebana</h3>
 <p class="addr">Kryddgårdsparken · Kryddgården</p>
 <dl class="meta"><dt>Koordinater</dt><dd>55.586857, 13.052959</dd><dt>Källa</dt><dd><a href="https://malmo.se/Uppleva-och-gora/Idrott-och-traning/Boulebanor.html" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=malmo%2Fkryddgardsparken">Visa på kartan</a>
 </li>
-<li id="kullavangen">
+<li id="kullavangen" data-lat="55.572069" data-lng="12.996516">
 <h3>Kullavången boulebana</h3>
 <p class="addr">Kullavången</p>
 <dl class="meta"><dt>Koordinater</dt><dd>55.572069, 12.996516</dd><dt>Källa</dt><dd><a href="https://malmo.se/Uppleva-och-gora/Idrott-och-traning/Boulebanor.html" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=malmo%2Fkullavangen">Visa på kartan</a>
 </li>
-<li id="linneplatsen">
+<li id="linneplatsen" data-lat="55.600154" data-lng="12.986299">
 <h3>Linnéplatsen boulebana</h3>
 <p class="addr">Linnéplatsen · Linné</p>
 <dl class="meta"><dt>Koordinater</dt><dd>55.600154, 12.986299</dd><dt>Källa</dt><dd><a href="https://malmo.se/Uppleva-och-gora/Idrott-och-traning/Boulebanor.html" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=malmo%2Flinneplatsen">Visa på kartan</a>
 </li>
-<li id="lyckesholmsparken">
+<li id="lyckesholmsparken" data-lat="55.565933" data-lng="13.031307">
 <h3>Lyckesholmsparken boulebana</h3>
 <p class="addr">Lyckesholmsparken · Lyckesholm</p>
 <dl class="meta"><dt>Koordinater</dt><dd>55.565933, 13.031307</dd><dt>Källa</dt><dd><a href="https://malmo.se/Uppleva-och-gora/Idrott-och-traning/Boulebanor.html" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=malmo%2Flyckesholmsparken">Visa på kartan</a>
 </li>
-<li id="nydalaparken">
+<li id="nydalaparken" data-lat="55.572276" data-lng="13.018338">
 <h3>Nydalaparken boulebana</h3>
 <p class="addr">Nydalaparken · Nydala</p>
 <dl class="meta"><dt>Koordinater</dt><dd>55.572276, 13.018338</dd><dt>Källa</dt><dd><a href="https://malmo.se/Uppleva-och-gora/Idrott-och-traning/Boulebanor.html" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=malmo%2Fnydalaparken">Visa på kartan</a>
 </li>
-<li id="persborgsparken">
+<li id="persborgsparken" data-lat="55.58062" data-lng="13.029337">
 <h3>Persborgsparken boulebana</h3>
 <p class="addr">Persborgsparken · Persborg</p>
 <dl class="meta"><dt>Koordinater</dt><dd>55.58062, 13.029337</dd><dt>Källa</dt><dd><a href="https://malmo.se/Uppleva-och-gora/Idrott-och-traning/Boulebanor.html" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=malmo%2Fpersborgsparken">Visa på kartan</a>
 </li>
-<li id="pildammsparken">
+<li id="pildammsparken" data-lat="55.590587" data-lng="12.991573">
 <h3>Pildammsparken boulebana</h3>
 <p class="addr">Pildammsparken (Långa lekan / Carl Gustafs väg) · Pildammarna</p>
 <dl class="meta"><dt>Koordinater</dt><dd>55.590587, 12.991573</dd><dt>Antal banor</dt><dd>8</dd><dt>Källa</dt><dd><a href="https://malmo.se/Uppleva-och-gora/Idrott-och-traning/Boulebanor.html" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=malmo%2Fpildammsparken">Visa på kartan</a>
 </li>
-<li id="remontagen">
+<li id="remontagen" data-lat="55.576026" data-lng="13.077646">
 <h3>Remonthagen boulebana</h3>
 <p class="addr">Remonthagen</p>
 <dl class="meta"><dt>Koordinater</dt><dd>55.576026, 13.077646</dd><dt>Källa</dt><dd><a href="https://malmo.se/Uppleva-och-gora/Idrott-och-traning/Boulebanor.html" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=malmo%2Fremontagen">Visa på kartan</a>
 </li>
-<li id="segevang">
+<li id="segevang" data-lat="55.615451" data-lng="13.055027">
 <h3>Segevång boulebana</h3>
 <p class="addr">Segevång</p>
 <dl class="meta"><dt>Koordinater</dt><dd>55.615451, 13.055027</dd><dt>Källa</dt><dd><a href="https://malmo.se/Uppleva-och-gora/Idrott-och-traning/Boulebanor.html" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=malmo%2Fsegevang">Visa på kartan</a>
 </li>
-<li id="sofieholmsparken">
+<li id="sofieholmsparken" data-lat="55.583838" data-lng="13.020019">
 <h3>Sofieholmsparken boulebana</h3>
 <p class="addr">Sofieholmsparken · Sofieholm</p>
 <dl class="meta"><dt>Koordinater</dt><dd>55.583838, 13.020019</dd><dt>Källa</dt><dd><a href="https://malmo.se/Uppleva-och-gora/Idrott-och-traning/Boulebanor.html" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=malmo%2Fsofieholmsparken">Visa på kartan</a>
 </li>
-<li id="trollangen">
+<li id="trollangen" data-lat="55.605293" data-lng="13.000157">
 <h3>Trollängen boulebana</h3>
 <p class="addr">Trollängen</p>
 <dl class="meta"><dt>Koordinater</dt><dd>55.605293, 13.000157</dd><dt>Position</dt><dd>Ungefärlig</dd><dt>Källa</dt><dd><a href="https://malmo.se/Uppleva-och-gora/Idrott-och-traning/Boulebanor.html" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=malmo%2Ftrollangen">Visa på kartan</a>
 </li>
-<li id="velanderparken">
+<li id="velanderparken" data-lat="55.569227" data-lng="12.992511">
 <h3>Velanderparken boulebana</h3>
 <p class="addr">Velanderparken</p>
 <dl class="meta"><dt>Koordinater</dt><dd>55.569227, 12.992511</dd><dt>Källa</dt><dd><a href="https://malmo.se/Uppleva-och-gora/Idrott-och-traning/Boulebanor.html" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=malmo%2Fvelanderparken">Visa på kartan</a>
 </li>
-<li id="videdalsparken">
+<li id="videdalsparken" data-lat="55.589264" data-lng="13.068099">
 <h3>Videdalsparken boulebana</h3>
 <p class="addr">Videdalsparken · Videdal</p>
 <dl class="meta"><dt>Koordinater</dt><dd>55.589264, 13.068099</dd><dt>Källa</dt><dd><a href="https://malmo.se/Uppleva-och-gora/Idrott-och-traning/Boulebanor.html" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=malmo%2Fvidedalsparken">Visa på kartan</a>
 </li>
-<li id="vastra-stadion-parken">
+<li id="vastra-stadion-parken" data-lat="55.585125" data-lng="12.986075">
 <h3>Västra Stadion Parken boulebana</h3>
 <p class="addr">Västra Stadion Parken · Stadionområdet</p>
 <dl class="meta"><dt>Koordinater</dt><dd>55.585125, 12.986075</dd><dt>Källa</dt><dd><a href="https://malmo.se/Uppleva-och-gora/Idrott-och-traning/Boulebanor.html" rel="noopener noreferrer">Kommun</a></dd></dl>

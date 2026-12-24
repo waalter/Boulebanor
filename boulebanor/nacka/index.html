@@ -71,6 +71,16 @@ a.map:hover{filter:brightness(.97)}
 .foot a{font-weight:700;text-underline-offset:2px}
 a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 </style>
+<link rel="stylesheet" href="/lib/leaflet.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.Default.css">
+<link rel="stylesheet" href="/lib/maplibre-gl.css">
+<link rel="stylesheet" href="/lib/local-map.css">
+<script defer src="/lib/leaflet.js"></script>
+<script defer src="/lib/leaflet.markercluster.js"></script>
+<script defer src="/lib/maplibre-gl.js"></script>
+<script defer src="/lib/leaflet-maplibre-gl.js"></script>
+<script defer src="/lib/local-map.js"></script>
 </head>
 <body>
 <div class="wrap">
@@ -82,157 +92,162 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <main>
 <h1>Boulebanor i Nacka</h1>
 <p class="sub">Stockholms län. Samlingssida för orterna i kommunen.</p>
+<dialog open id="local-map" aria-label="Karta över banor i Nacka">
+<div class="map-bar"><strong>25 banor</strong><button type="button" aria-expanded="false" aria-controls="map-view" hidden>Visa karta i helskärm</button></div>
+<div id="map-view" hidden></div>
+<p role="status">Se banor och koordinater i listan nedan.</p>
+</dialog>
 <p class="aeo">I kommunen Nacka finns 25 gratis, allmänna boulebanor utomhus. Banorna ligger bland annat i Fisksätra, Hästhagen, Saltsjöbaden. Alla har grusunderlag där underlaget är angivet.</p>
 <p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
 <h2>Orter i kommunen Nacka</h2>
 <p class="near"><a href="/boulebanor/fisksatra/">Fisksätra</a><a href="/boulebanor/hasthagen/">Hästhagen</a><a href="/boulebanor/saltsjobaden/">Saltsjöbaden</a></p>
 <h2>Banorna i Nacka</h2>
 <ol class="courts">
-<li id="osm-1356382090">
+<li id="osm-1356382090" data-lat="59.290124" data-lng="18.271547">
 <h3>Boulebana i Nacka</h3>
 <p class="addr">Tyresö</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.290124, 18.271547</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1356382090" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=tyreso%2Fosm-1356382090">Visa på kartan</a>
 </li>
-<li id="osm-733887597">
+<li id="osm-733887597" data-lat="59.307362" data-lng="18.124333">
 <h3>Boulebana vid Alphyddevägen</h3>
 <p class="addr">Alphyddevägen</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.307362, 18.124333</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/733887597" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=nacka%2Fosm-733887597">Visa på kartan</a>
 </li>
-<li id="osm-727285890">
+<li id="osm-727285890" data-lat="59.328637" data-lng="18.255405">
 <h3>Boulebana vid Edövägen</h3>
 <p class="addr">Edövägen</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.328637, 18.255405</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/727285890" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=nacka%2Fosm-727285890">Visa på kartan</a>
 </li>
-<li id="osm-12063246406">
+<li id="osm-12063246406" data-lat="59.308317" data-lng="18.136745">
 <h3>Boulebana vid Finntorpsvägen</h3>
 <p class="addr">Finntorpsvägen</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.308317, 18.136745</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/12063246406" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=nacka%2Fosm-12063246406">Visa på kartan</a>
 </li>
-<li id="osm-1068558964">
+<li id="osm-1068558964" data-lat="59.310528" data-lng="18.115022">
 <h3>Boulebana vid Henriksdalsringen</h3>
 <p class="addr">Henriksdalsringen</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.310528, 18.115022</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1068558964" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=nacka%2Fosm-1068558964">Visa på kartan</a>
 </li>
-<li id="osm-12533936014">
+<li id="osm-12533936014" data-lat="59.310653" data-lng="18.110868">
 <h3>Boulebana vid Henriksdalsringen</h3>
 <p class="addr">Henriksdalsringen</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.310653, 18.110868</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/12533936014" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=nacka%2Fosm-12533936014">Visa på kartan</a>
 </li>
-<li id="osm-1033588090">
+<li id="osm-1033588090" data-lat="59.304688" data-lng="18.152791">
 <h3>Boulebana vid Herrgårdsparken</h3>
 <p class="addr">Herrgårdsparken</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.304688, 18.152791</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1033588090" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=nacka%2Fosm-1033588090">Visa på kartan</a>
 </li>
-<li id="osm-624075229">
+<li id="osm-624075229" data-lat="59.33244" data-lng="18.242243">
 <h3>Boulebana vid Kalvövägen</h3>
 <p class="addr">Kalvövägen</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.33244, 18.242243</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/624075229" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=nacka%2Fosm-624075229">Visa på kartan</a>
 </li>
-<li id="osm-792224279">
+<li id="osm-792224279" data-lat="59.322924" data-lng="18.25526">
 <h3>Boulebana vid Kommunalvägen</h3>
 <p class="addr">Kommunalvägen</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.322924, 18.25526</dd><dt>Underlag</dt><dd>Grus</dd><dt>Antal banor</dt><dd>2</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/792224279" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=nacka%2Fosm-792224279">Visa på kartan</a>
 </li>
-<li id="osm-11914257077">
+<li id="osm-11914257077" data-lat="59.326957" data-lng="18.253142">
 <h3>Boulebana vid Ormingeringen</h3>
 <p class="addr">Ormingeringen</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.326957, 18.253142</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/11914257077" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=nacka%2Fosm-11914257077">Visa på kartan</a>
 </li>
-<li id="osm-309122910">
+<li id="osm-309122910" data-lat="59.330274" data-lng="18.251864">
 <h3>Boulebana vid Ormingeringen</h3>
 <p class="addr">Ormingeringen</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.330274, 18.251864</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/309122910" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=nacka%2Fosm-309122910">Visa på kartan</a>
 </li>
-<li id="osm-962663571">
+<li id="osm-962663571" data-lat="59.332331" data-lng="18.253492">
 <h3>Boulebana vid Ormingeringen</h3>
 <p class="addr">Ormingeringen</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.332331, 18.253492</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/962663571" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=nacka%2Fosm-962663571">Visa på kartan</a>
 </li>
-<li id="osm-723848411">
+<li id="osm-723848411" data-lat="59.331057" data-lng="18.258941">
 <h3>Boulebana vid Ornövägen</h3>
 <p class="addr">Ornövägen</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.331057, 18.258941</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/723848411" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=nacka%2Fosm-723848411">Visa på kartan</a>
 </li>
-<li id="osm-741039991">
+<li id="osm-741039991" data-lat="59.324694" data-lng="18.207525">
 <h3>Boulebana vid Rudsjövägen</h3>
 <p class="addr">Rudsjövägen</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.324694, 18.207525</dd><dt>Underlag</dt><dd>Grus</dd><dt>Antal banor</dt><dd>2</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/741039991" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=nacka%2Fosm-741039991">Visa på kartan</a>
 </li>
-<li id="osm-170194727">
+<li id="osm-170194727" data-lat="59.302343" data-lng="18.120647">
 <h3>Boulebana vid Sickla strand</h3>
 <p class="addr">Sickla strand</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.302343, 18.120647</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/170194727" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=nacka%2Fosm-170194727">Visa på kartan</a>
 </li>
-<li id="osm-733881410">
+<li id="osm-733881410" data-lat="59.332928" data-lng="18.262735">
 <h3>Boulebana vid Skarpövägen</h3>
 <p class="addr">Skarpövägen</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.332928, 18.262735</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/733881410" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=nacka%2Fosm-733881410">Visa på kartan</a>
 </li>
-<li id="osm-772244620">
+<li id="osm-772244620" data-lat="59.311" data-lng="18.182502">
 <h3>Boulebana vid Skogalundsklippan</h3>
 <p class="addr">Skogalundsklippan</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.311, 18.182502</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/772244620" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=nacka%2Fosm-772244620">Visa på kartan</a>
 </li>
-<li id="osm-739838936">
+<li id="osm-739838936" data-lat="59.323968" data-lng="18.254071">
 <h3>Boulebana vid Utövägen</h3>
 <p class="addr">Utövägen</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.323968, 18.254071</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/739838936" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=nacka%2Fosm-739838936">Visa på kartan</a>
 </li>
-<li id="osm-448801568">
+<li id="osm-448801568" data-lat="59.307217" data-lng="18.162755">
 <h3>Boulebana vid Värmdövägen</h3>
 <p class="addr">Värmdövägen</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.307217, 18.162755</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/448801568" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=nacka%2Fosm-448801568">Visa på kartan</a>
 </li>
-<li id="osm-11844747097">
+<li id="osm-11844747097" data-lat="59.289769" data-lng="18.159587">
 <h3>Boulebana vid Ältavägen</h3>
 <p class="addr">Ältavägen</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.289769, 18.159587</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/11844747097" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=nacka%2Fosm-11844747097">Visa på kartan</a>
 </li>
-<li id="osm-783764272">
+<li id="osm-783764272" data-lat="59.326156" data-lng="18.248628">
 <h3>Boulebana vid Äpplaröstigen</h3>
 <p class="addr">Äpplaröstigen</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.326156, 18.248628</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/783764272" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=nacka%2Fosm-783764272">Visa på kartan</a>
 </li>
-<li id="osm-1338336426">
+<li id="osm-1338336426" data-lat="59.299678" data-lng="18.166587">
 <h3>Boulebana vid Östervägen</h3>
 <p class="addr">Östervägen</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.299678, 18.166587</dd><dt>Underlag</dt><dd>Grus</dd><dt>Antal banor</dt><dd>2</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1338336426" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=nacka%2Fosm-1338336426">Visa på kartan</a>
 </li>
-<li id="spontanidrott-boo-boulebana">
+<li id="spontanidrott-boo-boulebana" data-lat="59.320599" data-lng="18.261334">
 <h3>Spontanidrott Boo – boulebana</h3>
 <p class="addr">Boo</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.320599, 18.261334</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.nacka.se/uppleva--gora/friluftsliv-motion/trana-i-naturen/Spontanidrott/spontanidrott-boo/" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=nacka%2Fspontanidrott-boo-boulebana">Visa på kartan</a>
 </li>
-<li id="spontanidrott-fisksatra-saltsjobaden-boulebana">
+<li id="spontanidrott-fisksatra-saltsjobaden-boulebana" data-lat="59.292197" data-lng="18.253788">
 <h3>Spontanidrott Fisksätra–Saltsjöbaden – boulebana</h3>
 <p class="addr">Fisksätra / Saltsjöbaden · Fisksätra</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.292197, 18.253788</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.nacka.se/uppleva--gora/friluftsliv-motion/trana-i-naturen/Spontanidrott/spontanidrott-fisksatra-saltsjobaden/" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=nacka%2Fspontanidrott-fisksatra-saltsjobaden-boulebana">Visa på kartan</a>
 </li>
-<li id="spontanidrott-sicklaon-boulebana">
+<li id="spontanidrott-sicklaon-boulebana" data-lat="59.312424" data-lng="18.116349">
 <h3>Spontanidrott Sicklaön – boulebana</h3>
 <p class="addr">Sicklaön</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.312424, 18.116349</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.nacka.se/uppleva--gora/friluftsliv-motion/trana-i-naturen/Spontanidrott/spontanidrott-sicklaon/" rel="noopener noreferrer">Kommun</a></dd></dl>

@@ -71,6 +71,16 @@ a.map:hover{filter:brightness(.97)}
 .foot a{font-weight:700;text-underline-offset:2px}
 a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 </style>
+<link rel="stylesheet" href="/lib/leaflet.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.Default.css">
+<link rel="stylesheet" href="/lib/maplibre-gl.css">
+<link rel="stylesheet" href="/lib/local-map.css">
+<script defer src="/lib/leaflet.js"></script>
+<script defer src="/lib/leaflet.markercluster.js"></script>
+<script defer src="/lib/maplibre-gl.js"></script>
+<script defer src="/lib/leaflet-maplibre-gl.js"></script>
+<script defer src="/lib/local-map.js"></script>
 </head>
 <body>
 <div class="wrap">
@@ -82,27 +92,32 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <main>
 <h1>Boulebanor i Borgholm</h1>
 <p class="sub">Orten och kommunen Borgholm, Kalmar län.</p>
+<dialog open id="local-map" aria-label="Karta över banor i Borgholm">
+<div class="map-bar"><strong>4 banor</strong><button type="button" aria-expanded="false" aria-controls="map-view" hidden>Visa karta i helskärm</button></div>
+<div id="map-view" hidden></div>
+<p role="status">Se banor och koordinater i listan nedan.</p>
+</dialog>
 <p class="aeo">I Borgholm finns 4 gratis, allmänna boulebanor utomhus. Sidan gäller både orten och kommunen Borgholm. Alla har grusunderlag där underlaget är angivet.</p>
 <p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
 
 <h2>Banorna i Borgholm</h2>
 <ol class="courts">
-<li id="osm-12697156015">
+<li id="osm-12697156015" data-lat="56.879063" data-lng="16.652322">
 <h3>Boulebana i Borgholm</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>56.879063, 16.652322</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/12697156015" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-12697156015">Visa på kartan</a>
 </li>
-<li id="osm-1399955683">
+<li id="osm-1399955683" data-lat="57.070976" data-lng="16.905129">
 <h3>Boulebana i Borgholm</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>57.070976, 16.905129</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1399955683" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-1399955683">Visa på kartan</a>
 </li>
-<li id="osm-574855999">
+<li id="osm-574855999" data-lat="56.858997" data-lng="16.731753">
 <h3>Boulebana i Borgholm</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>56.858997, 16.731753</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/574855999" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-574855999">Visa på kartan</a>
 </li>
-<li id="osm-919698624">
+<li id="osm-919698624" data-lat="57.27411" data-lng="17.048789">
 <h3>Boulebana i Borgholm</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>57.27411, 17.048789</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/919698624" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-919698624">Visa på kartan</a>

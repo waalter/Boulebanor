@@ -71,6 +71,16 @@ a.map:hover{filter:brightness(.97)}
 .foot a{font-weight:700;text-underline-offset:2px}
 a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 </style>
+<link rel="stylesheet" href="/lib/leaflet.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.Default.css">
+<link rel="stylesheet" href="/lib/maplibre-gl.css">
+<link rel="stylesheet" href="/lib/local-map.css">
+<script defer src="/lib/leaflet.js"></script>
+<script defer src="/lib/leaflet.markercluster.js"></script>
+<script defer src="/lib/maplibre-gl.js"></script>
+<script defer src="/lib/leaflet-maplibre-gl.js"></script>
+<script defer src="/lib/local-map.js"></script>
 </head>
 <body>
 <div class="wrap">
@@ -82,22 +92,27 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <main>
 <h1>Boulebanor i Sotenäs</h1>
 <p class="sub">Orten och kommunen Sotenäs, Västra Götalands län.</p>
+<dialog open id="local-map" aria-label="Karta över banor i Sotenäs">
+<div class="map-bar"><strong>3 banor</strong><button type="button" aria-expanded="false" aria-controls="map-view" hidden>Visa karta i helskärm</button></div>
+<div id="map-view" hidden></div>
+<p role="status">Se banor och koordinater i listan nedan.</p>
+</dialog>
 <p class="aeo">I Sotenäs finns 3 gratis, allmänna boulebanor utomhus. Sidan gäller både orten och kommunen Sotenäs. Alla har grusunderlag där underlaget är angivet.</p>
 <p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
 
 <h2>Banorna i Sotenäs</h2>
 <ol class="courts">
-<li id="osm-1424109033">
+<li id="osm-1424109033" data-lat="58.359846" data-lng="11.225568">
 <h3>Boulebana i Sotenäs</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>58.359846, 11.225568</dd><dt>Underlag</dt><dd>Grus</dd><dt>Antal banor</dt><dd>2</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1424109033" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-1424109033">Visa på kartan</a>
 </li>
-<li id="osm-173961619">
+<li id="osm-173961619" data-lat="58.363208" data-lng="11.25686">
 <h3>Boulebana i Sotenäs</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>58.363208, 11.25686</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/173961619" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-173961619">Visa på kartan</a>
 </li>
-<li id="osm-583609722">
+<li id="osm-583609722" data-lat="58.380387" data-lng="11.262834">
 <h3>Boulebana i Sotenäs</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>58.380387, 11.262834</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/583609722" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-583609722">Visa på kartan</a>

@@ -71,6 +71,16 @@ a.map:hover{filter:brightness(.97)}
 .foot a{font-weight:700;text-underline-offset:2px}
 a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 </style>
+<link rel="stylesheet" href="/lib/leaflet.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.Default.css">
+<link rel="stylesheet" href="/lib/maplibre-gl.css">
+<link rel="stylesheet" href="/lib/local-map.css">
+<script defer src="/lib/leaflet.js"></script>
+<script defer src="/lib/leaflet.markercluster.js"></script>
+<script defer src="/lib/maplibre-gl.js"></script>
+<script defer src="/lib/leaflet-maplibre-gl.js"></script>
+<script defer src="/lib/local-map.js"></script>
 </head>
 <body>
 <div class="wrap">
@@ -82,17 +92,22 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <main>
 <h1>Boulebanor i Vänersborg</h1>
 <p class="sub">Orten och kommunen Vänersborg, Västra Götalands län.</p>
+<dialog open id="local-map" aria-label="Karta över banor i Vänersborg">
+<div class="map-bar"><strong>2 banor</strong><button type="button" aria-expanded="false" aria-controls="map-view" hidden>Visa karta i helskärm</button></div>
+<div id="map-view" hidden></div>
+<p role="status">Se banor och koordinater i listan nedan.</p>
+</dialog>
 <p class="aeo">I Vänersborg finns 2 gratis, allmänna boulebanor utomhus. Sidan gäller både orten och kommunen Vänersborg. Alla har grusunderlag där underlaget är angivet.</p>
 <p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
 
 <h2>Banorna i Vänersborg</h2>
 <ol class="courts">
-<li id="osm-1280961966">
+<li id="osm-1280961966" data-lat="58.365406" data-lng="12.320364">
 <h3>Boulebana i Vänersborg</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>58.365406, 12.320364</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1280961966" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-1280961966">Visa på kartan</a>
 </li>
-<li id="osm-170973802">
+<li id="osm-170973802" data-lat="58.381009" data-lng="12.335918">
 <h3>Boulebana i Vänersborg</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>58.381009, 12.335918</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/170973802" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-170973802">Visa på kartan</a>
