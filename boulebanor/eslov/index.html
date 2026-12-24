@@ -92,17 +92,15 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <main>
 <h1>Boulebanor i Eslöv</h1>
 <p class="sub">Skåne län. Samlingssida för orterna i kommunen.</p>
+<div class="explorer">
 <dialog open id="local-map" aria-label="Karta över banor i Eslöv">
 <div class="map-bar"><strong>3 banor</strong><button type="button" aria-expanded="false" aria-controls="map-view" hidden>Visa karta i helskärm</button></div>
 <div id="map-view" hidden></div>
 <p role="status">Se banor och koordinater i listan nedan.</p>
 </dialog>
-<p class="aeo">I kommunen Eslöv finns 3 gratis, allmänna boulebanor utomhus. Banorna ligger bland annat i Flyinge, Löberöd, Stockamöllan. Alla har grusunderlag där underlaget är angivet.</p>
-<p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
-<h2>Orter i kommunen Eslöv</h2>
-<p class="near"><a href="/boulebanor/flyinge/">Flyinge</a><a href="/boulebanor/loberod/">Löberöd</a><a href="/boulebanor/stockamollan/">Stockamöllan</a></p>
-<h2>Banorna i Eslöv</h2>
-<ol class="courts">
+<section class="results" aria-labelledby="results-title">
+<h2 id="results-title">Banorna i Eslöv</h2>
+<ol class="courts" tabindex="0" aria-labelledby="results-title">
 <li id="osm-343486260" data-lat="55.756096" data-lng="13.370684">
 <h3>Boulebana i Eslöv</h3>
 <p class="addr">Hörby</p>
@@ -122,6 +120,13 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <a class="map" href="/?bana=svalov%2Fosm-25590666">Visa på kartan</a>
 </li>
 </ol>
+</section>
+</div>
+<div class="details">
+<p class="aeo">I kommunen Eslöv finns 3 gratis, allmänna boulebanor utomhus. Banorna ligger bland annat i Flyinge, Löberöd, Stockamöllan. Alla har grusunderlag där underlaget är angivet.</p>
+<p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
+<h2>Orter i kommunen Eslöv</h2>
+<p class="near"><a href="/boulebanor/flyinge/">Flyinge</a><a href="/boulebanor/loberod/">Löberöd</a><a href="/boulebanor/stockamollan/">Stockamöllan</a></p>
 <h2>Närliggande sidor</h2>
 <p class="near"><a href="/boulebanor/lund/">Lund</a><a href="/boulebanor/horby/">Hörby</a><a href="/boulebanor/hoor/">Höör</a><a href="/boulebanor/kavlinge/">Kävlinge</a></p>
 <h2>Vanliga frågor</h2>
@@ -133,6 +138,7 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 </div>
 <h2>Välja bouleklot</h2>
 <p>Ska du köpa klot? Läs <a href="/guide/valja-bouleklot/">guiden om vilka bouleklot du ska välja</a>.</p>
+</div>
 </main>
 <footer class="foot">
 <a href="/">Till startsidan</a>

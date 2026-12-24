@@ -92,16 +92,15 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <main>
 <h1>Boulebanor i Stockholm</h1>
 <p class="sub">Orten och kommunen Stockholm, Stockholms län.</p>
+<div class="explorer">
 <dialog open id="local-map" aria-label="Karta över banor i Stockholm">
 <div class="map-bar"><strong>67 banor</strong><button type="button" aria-expanded="false" aria-controls="map-view" hidden>Visa karta i helskärm</button></div>
 <div id="map-view" hidden></div>
 <p role="status">Se banor och koordinater i listan nedan.</p>
 </dialog>
-<p class="aeo">I Stockholm finns 67 gratis, allmänna boulebanor utomhus. Sidan gäller både orten och kommunen Stockholm. Banor finns bland annat vid Bandhagen / Enskede-Årsta-Vantör, Södermalm, Björns trädgård, Medborgarplatsen. 61 av 67 har grusunderlag. 3 banor är belysta.</p>
-<p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
-
-<h2>Banorna i Stockholm</h2>
-<ol class="courts">
+<section class="results" aria-labelledby="results-title">
+<h2 id="results-title">Banorna i Stockholm</h2>
+<ol class="courts" tabindex="0" aria-labelledby="results-title">
 <li id="bjorksundsslingan" data-lat="59.268526" data-lng="18.051159">
 <h3>Björksundsslingans boulebana</h3>
 <p class="addr">Björksundsslingan 69 · Bandhagen / Enskede-Årsta-Vantör</p>
@@ -505,6 +504,12 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <a class="map" href="/?bana=stockholm%2Fostbergahojden">Visa på kartan</a>
 </li>
 </ol>
+</section>
+</div>
+<div class="details">
+<p class="aeo">I Stockholm finns 67 gratis, allmänna boulebanor utomhus. Sidan gäller både orten och kommunen Stockholm. Banor finns bland annat vid Bandhagen / Enskede-Årsta-Vantör, Södermalm, Björns trädgård, Medborgarplatsen. 61 av 67 har grusunderlag. 3 banor är belysta.</p>
+<p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
+
 <h2>Närliggande sidor</h2>
 <p class="near"><a href="/boulebanor/solna/">Solna</a><a href="/boulebanor/sundbyberg/">Sundbyberg</a><a href="/boulebanor/huddinge/">Huddinge</a><a href="/boulebanor/nacka/">Nacka</a></p>
 <h2>Vanliga frågor</h2>
@@ -516,6 +521,7 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 </div>
 <h2>Välja bouleklot</h2>
 <p>Ska du köpa klot? Läs <a href="/guide/valja-bouleklot/">guiden om vilka bouleklot du ska välja</a>.</p>
+</div>
 </main>
 <footer class="foot">
 <a href="/">Till startsidan</a>

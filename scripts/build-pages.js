@@ -476,18 +476,23 @@ ${PAGE_CSS}
 <main>
 <h1>${escapeHtml(h1)}</h1>
 ${sub ? '<p class="sub">' + escapeHtml(sub) + '</p>' : ''}
+<div class="explorer">
 <dialog open id="local-map" aria-label="Karta över banor i ${escapeHtml(page.name)}">
 <div class="map-bar"><strong>${banorWord(page.places.length)}</strong><button type="button" aria-expanded="false" aria-controls="map-view" hidden>Visa karta i helskärm</button></div>
 <div id="map-view" hidden></div>
 <p role="status">Se banor och koordinater i listan nedan.</p>
 </dialog>
+<section class="results" aria-labelledby="results-title">
+<h2 id="results-title">Banorna i ${escapeHtml(page.name)}</h2>
+<ol class="courts" tabindex="0" aria-labelledby="results-title">
+${courts}
+</ol>
+</section>
+</div>
+<div class="details">
 <p class="aeo">${escapeHtml(summary)}</p>
 <p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
 ${extra}
-<h2>Banorna i ${escapeHtml(page.name)}</h2>
-<ol class="courts">
-${courts}
-</ol>
 ${nearHtml}
 <h2>Vanliga frågor</h2>
 <div class="faq">
@@ -495,6 +500,7 @@ ${renderFaq(faq)}
 </div>
 <h2>Välja bouleklot</h2>
 <p>Ska du köpa klot? Läs <a href="/guide/valja-bouleklot/">guiden om vilka bouleklot du ska välja</a>.</p>
+</div>
 </main>
 <footer class="foot">
 <a href="/">Till startsidan</a>

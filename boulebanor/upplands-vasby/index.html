@@ -92,16 +92,15 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <main>
 <h1>Boulebanor i Upplands Väsby</h1>
 <p class="sub">Orten och kommunen Upplands Väsby, Stockholms län.</p>
+<div class="explorer">
 <dialog open id="local-map" aria-label="Karta över banor i Upplands Väsby">
 <div class="map-bar"><strong>3 banor</strong><button type="button" aria-expanded="false" aria-controls="map-view" hidden>Visa karta i helskärm</button></div>
 <div id="map-view" hidden></div>
 <p role="status">Se banor och koordinater i listan nedan.</p>
 </dialog>
-<p class="aeo">I Upplands Väsby finns 3 gratis, allmänna boulebanor utomhus. Sidan gäller både orten och kommunen Upplands Väsby. Banor finns bland annat vid Sollentuna, Bills backe, Kanalvägen. Alla har grusunderlag där underlaget är angivet.</p>
-<p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
-
-<h2>Banorna i Upplands Väsby</h2>
-<ol class="courts">
+<section class="results" aria-labelledby="results-title">
+<h2 id="results-title">Banorna i Upplands Väsby</h2>
+<ol class="courts" tabindex="0" aria-labelledby="results-title">
 <li id="osm-678897330" data-lat="59.519967" data-lng="17.895847">
 <h3>Boulebana vid Bills backe</h3>
 <p class="addr">Bills backe · Sollentuna</p>
@@ -121,6 +120,12 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <a class="map" href="/?bana=sollentuna%2Fosm-662903642">Visa på kartan</a>
 </li>
 </ol>
+</section>
+</div>
+<div class="details">
+<p class="aeo">I Upplands Väsby finns 3 gratis, allmänna boulebanor utomhus. Sidan gäller både orten och kommunen Upplands Väsby. Banor finns bland annat vid Sollentuna, Bills backe, Kanalvägen. Alla har grusunderlag där underlaget är angivet.</p>
+<p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
+
 <h2>Närliggande sidor</h2>
 <p class="near"><a href="/boulebanor/sollentuna/">Sollentuna</a><a href="/boulebanor/taby/">Täby</a><a href="/boulebanor/danderyd/">Danderyd</a><a href="/boulebanor/jarfalla/">Järfälla</a></p>
 <h2>Vanliga frågor</h2>
@@ -132,6 +137,7 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 </div>
 <h2>Välja bouleklot</h2>
 <p>Ska du köpa klot? Läs <a href="/guide/valja-bouleklot/">guiden om vilka bouleklot du ska välja</a>.</p>
+</div>
 </main>
 <footer class="foot">
 <a href="/">Till startsidan</a>

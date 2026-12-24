@@ -92,17 +92,15 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <main>
 <h1>Boulebanor i Stockamöllan</h1>
 <p class="sub">kommunen Eslöv, Skåne län.</p>
+<div class="explorer">
 <dialog open id="local-map" aria-label="Karta över banor i Stockamöllan">
 <div class="map-bar"><strong>1 bana</strong><button type="button" aria-expanded="false" aria-controls="map-view" hidden>Visa karta i helskärm</button></div>
 <div id="map-view" hidden></div>
 <p role="status">Se banor och koordinater i listan nedan.</p>
 </dialog>
-<p class="aeo">I Stockamöllan finns 1 gratis, allmän boulebana utomhus. Banor finns bland annat vid Svalöv. Alla har grusunderlag där underlaget är angivet.</p>
-<p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
-<h2>Kommunen</h2>
-<p>Fler banor finns på sidan för <a href="/boulebanor/eslov/">kommunen Eslöv</a>.</p>
-<h2>Banorna i Stockamöllan</h2>
-<ol class="courts">
+<section class="results" aria-labelledby="results-title">
+<h2 id="results-title">Banorna i Stockamöllan</h2>
+<ol class="courts" tabindex="0" aria-labelledby="results-title">
 <li id="osm-25590666" data-lat="55.946132" data-lng="13.371962">
 <h3>Boulebana i Eslöv</h3>
 <p class="addr">Svalöv</p>
@@ -110,6 +108,13 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <a class="map" href="/?bana=svalov%2Fosm-25590666">Visa på kartan</a>
 </li>
 </ol>
+</section>
+</div>
+<div class="details">
+<p class="aeo">I Stockamöllan finns 1 gratis, allmän boulebana utomhus. Banor finns bland annat vid Svalöv. Alla har grusunderlag där underlaget är angivet.</p>
+<p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
+<h2>Kommunen</h2>
+<p>Fler banor finns på sidan för <a href="/boulebanor/eslov/">kommunen Eslöv</a>.</p>
 <h2>Närliggande sidor</h2>
 <p class="near"><a href="/boulebanor/rostanga/">Röstånga</a><a href="/boulebanor/hoor/">Höör</a><a href="/boulebanor/ljungbyhed/">Ljungbyhed</a><a href="/boulebanor/kagerod/">Kågeröd</a></p>
 <h2>Vanliga frågor</h2>
@@ -121,6 +126,7 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 </div>
 <h2>Välja bouleklot</h2>
 <p>Ska du köpa klot? Läs <a href="/guide/valja-bouleklot/">guiden om vilka bouleklot du ska välja</a>.</p>
+</div>
 </main>
 <footer class="foot">
 <a href="/">Till startsidan</a>

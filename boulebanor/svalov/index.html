@@ -92,17 +92,15 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <main>
 <h1>Boulebanor i Svalöv</h1>
 <p class="sub">Skåne län. Samlingssida för orterna i kommunen.</p>
+<div class="explorer">
 <dialog open id="local-map" aria-label="Karta över banor i Svalöv">
 <div class="map-bar"><strong>6 banor</strong><button type="button" aria-expanded="false" aria-controls="map-view" hidden>Visa karta i helskärm</button></div>
 <div id="map-view" hidden></div>
 <p role="status">Se banor och koordinater i listan nedan.</p>
 </dialog>
-<p class="aeo">I kommunen Svalöv finns 6 gratis, allmänna boulebanor utomhus. Banorna ligger bland annat i Billeberga, Kågeröd, Röstånga, Teckomatorp. Alla har grusunderlag där underlaget är angivet.</p>
-<p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
-<h2>Orter i kommunen Svalöv</h2>
-<p class="near"><a href="/boulebanor/billeberga/">Billeberga</a><a href="/boulebanor/kagerod/">Kågeröd</a><a href="/boulebanor/rostanga/">Röstånga</a><a href="/boulebanor/teckomatorp/">Teckomatorp</a></p>
-<h2>Banorna i Svalöv</h2>
-<ol class="courts">
+<section class="results" aria-labelledby="results-title">
+<h2 id="results-title">Banorna i Svalöv</h2>
+<ol class="courts" tabindex="0" aria-labelledby="results-title">
 <li id="artillerigatan-boulebanor" data-lat="55.916456" data-lng="13.10182">
 <h3>Artillerigatan – boulebanor</h3>
 <p class="addr">Artillerigatan</p>
@@ -140,6 +138,13 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <a class="map" href="/?bana=svalov%2Ftagarp-fritidsgarden-boulebanor">Visa på kartan</a>
 </li>
 </ol>
+</section>
+</div>
+<div class="details">
+<p class="aeo">I kommunen Svalöv finns 6 gratis, allmänna boulebanor utomhus. Banorna ligger bland annat i Billeberga, Kågeröd, Röstånga, Teckomatorp. Alla har grusunderlag där underlaget är angivet.</p>
+<p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
+<h2>Orter i kommunen Svalöv</h2>
+<p class="near"><a href="/boulebanor/billeberga/">Billeberga</a><a href="/boulebanor/kagerod/">Kågeröd</a><a href="/boulebanor/rostanga/">Röstånga</a><a href="/boulebanor/teckomatorp/">Teckomatorp</a></p>
 <h2>Närliggande sidor</h2>
 <p class="near"><a href="/boulebanor/kavlinge/">Kävlinge</a><a href="/boulebanor/klippan/">Klippan</a><a href="/boulebanor/eslov/">Eslöv</a><a href="/boulebanor/helsingborg/">Helsingborg</a></p>
 <h2>Vanliga frågor</h2>
@@ -151,6 +156,7 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 </div>
 <h2>Välja bouleklot</h2>
 <p>Ska du köpa klot? Läs <a href="/guide/valja-bouleklot/">guiden om vilka bouleklot du ska välja</a>.</p>
+</div>
 </main>
 <footer class="foot">
 <a href="/">Till startsidan</a>

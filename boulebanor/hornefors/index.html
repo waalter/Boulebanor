@@ -92,17 +92,15 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <main>
 <h1>Boulebanor i Hörnefors</h1>
 <p class="sub">kommunen Umeå, Västerbottens län.</p>
+<div class="explorer">
 <dialog open id="local-map" aria-label="Karta över banor i Hörnefors">
 <div class="map-bar"><strong>1 bana</strong><button type="button" aria-expanded="false" aria-controls="map-view" hidden>Visa karta i helskärm</button></div>
 <div id="map-view" hidden></div>
 <p role="status">Se banor och koordinater i listan nedan.</p>
 </dialog>
-<p class="aeo">I Hörnefors finns 1 gratis, allmän boulebana utomhus. Banor finns bland annat vid Nordahlsvallen, Hörnefors. Alla har grusunderlag där underlaget är angivet.</p>
-<p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
-<h2>Kommunen</h2>
-<p>Fler banor finns på sidan för <a href="/boulebanor/umea/">kommunen Umeå</a>.</p>
-<h2>Banorna i Hörnefors</h2>
-<ol class="courts">
+<section class="results" aria-labelledby="results-title">
+<h2 id="results-title">Banorna i Hörnefors</h2>
+<ol class="courts" tabindex="0" aria-labelledby="results-title">
 <li id="nordahlsvallen" data-lat="63.621151" data-lng="19.906671">
 <h3>Nordahlsvallen (Hörnefors) – boulebana</h3>
 <p class="addr">Nordahlsvallen, Hörnefors · Hörnefors</p>
@@ -110,6 +108,13 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <a class="map" href="/?bana=umea%2Fnordahlsvallen">Visa på kartan</a>
 </li>
 </ol>
+</section>
+</div>
+<div class="details">
+<p class="aeo">I Hörnefors finns 1 gratis, allmän boulebana utomhus. Banor finns bland annat vid Nordahlsvallen, Hörnefors. Alla har grusunderlag där underlaget är angivet.</p>
+<p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
+<h2>Kommunen</h2>
+<p>Fler banor finns på sidan för <a href="/boulebanor/umea/">kommunen Umeå</a>.</p>
 <h2>Närliggande sidor</h2>
 <p class="near"><a href="/boulebanor/nordmaling/">Nordmaling</a><a href="/boulebanor/savar/">Sävar</a><a href="/boulebanor/bjurholm/">Bjurholm</a><a href="/boulebanor/bullmark/">Bullmark</a></p>
 <h2>Vanliga frågor</h2>
@@ -121,6 +126,7 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 </div>
 <h2>Välja bouleklot</h2>
 <p>Ska du köpa klot? Läs <a href="/guide/valja-bouleklot/">guiden om vilka bouleklot du ska välja</a>.</p>
+</div>
 </main>
 <footer class="foot">
 <a href="/">Till startsidan</a>

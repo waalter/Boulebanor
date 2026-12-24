@@ -92,17 +92,15 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <main>
 <h1>Boulebanor i Skiftinge</h1>
 <p class="sub">kommunen Eskilstuna, Södermanlands län.</p>
+<div class="explorer">
 <dialog open id="local-map" aria-label="Karta över banor i Skiftinge">
 <div class="map-bar"><strong>1 bana</strong><button type="button" aria-expanded="false" aria-controls="map-view" hidden>Visa karta i helskärm</button></div>
 <div id="map-view" hidden></div>
 <p role="status">Se banor och koordinater i listan nedan.</p>
 </dialog>
-<p class="aeo">I Skiftinge finns 1 gratis, allmän boulebana utomhus. Banor finns bland annat vid Långbergsparken. Alla har grusunderlag där underlaget är angivet.</p>
-<p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
-<h2>Kommunen</h2>
-<p>Fler banor finns på sidan för <a href="/boulebanor/eskilstuna/">kommunen Eskilstuna</a>.</p>
-<h2>Banorna i Skiftinge</h2>
-<ol class="courts">
+<section class="results" aria-labelledby="results-title">
+<h2 id="results-title">Banorna i Skiftinge</h2>
+<ol class="courts" tabindex="0" aria-labelledby="results-title">
 <li id="langbergsparken-boulebanor" data-lat="59.392667" data-lng="16.542883">
 <h3>Långbergsparken – boulebanor</h3>
 <p class="addr">Långbergsparken</p>
@@ -110,6 +108,13 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <a class="map" href="/?bana=eskilstuna%2Flangbergsparken-boulebanor">Visa på kartan</a>
 </li>
 </ol>
+</section>
+</div>
+<div class="details">
+<p class="aeo">I Skiftinge finns 1 gratis, allmän boulebana utomhus. Banor finns bland annat vid Långbergsparken. Alla har grusunderlag där underlaget är angivet.</p>
+<p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
+<h2>Kommunen</h2>
+<p>Fler banor finns på sidan för <a href="/boulebanor/eskilstuna/">kommunen Eskilstuna</a>.</p>
 <h2>Närliggande sidor</h2>
 <p class="near"><a href="/boulebanor/torshalla/">Torshälla</a><a href="/boulebanor/udden/">Udden</a><a href="/boulebanor/tido-lindo/">Tidö-Lindö</a><a href="/boulebanor/enhagen-ekbacken/">Enhagen-Ekbacken</a></p>
 <h2>Vanliga frågor</h2>
@@ -121,6 +126,7 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 </div>
 <h2>Välja bouleklot</h2>
 <p>Ska du köpa klot? Läs <a href="/guide/valja-bouleklot/">guiden om vilka bouleklot du ska välja</a>.</p>
+</div>
 </main>
 <footer class="foot">
 <a href="/">Till startsidan</a>

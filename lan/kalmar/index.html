@@ -92,17 +92,15 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <main>
 <h1>Boulebanor i Kalmar län</h1>
 
+<div class="explorer">
 <dialog open id="local-map" aria-label="Karta över banor i Kalmar län">
 <div class="map-bar"><strong>42 banor</strong><button type="button" aria-expanded="false" aria-controls="map-view" hidden>Visa karta i helskärm</button></div>
 <div id="map-view" hidden></div>
 <p role="status">Se banor och koordinater i listan nedan.</p>
 </dialog>
-<p class="aeo">I Kalmar län finns 42 gratis, allmänna boulebanor utomhus i 9 kommuner. Flest banor finns i Kalmar, Borgholm, Vimmerby. 24 av 42 har grusunderlag.</p>
-<p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
-<h2>Kommuner i Kalmar län</h2>
-<p class="near"><a href="/boulebanor/borgholm/">Borgholm</a><a href="/boulebanor/emmaboda/">Emmaboda</a><a href="/boulebanor/hultsfred/">Hultsfred</a><a href="/boulebanor/kalmar/">Kalmar</a><a href="/boulebanor/monsteras/">Mönsterås</a><a href="/boulebanor/morbylanga/">Mörbylånga</a><a href="/boulebanor/nybro/">Nybro</a><a href="/boulebanor/vimmerby/">Vimmerby</a><a href="/boulebanor/vastervik/">Västervik</a></p>
-<h2>Banorna i Kalmar län</h2>
-<ol class="courts">
+<section class="results" aria-labelledby="results-title">
+<h2 id="results-title">Banorna i Kalmar län</h2>
+<ol class="courts" tabindex="0" aria-labelledby="results-title">
 <li id="bjursnas" data-lat="56.541667" data-lng="16.176437">
 <h3>Bjursnäs bygdegård boulebana</h3>
 <p class="addr">Bjursnäs</p>
@@ -338,6 +336,13 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <a class="map" href="/?bana=kalmar%2Fango">Visa på kartan</a>
 </li>
 </ol>
+</section>
+</div>
+<div class="details">
+<p class="aeo">I Kalmar län finns 42 gratis, allmänna boulebanor utomhus i 9 kommuner. Flest banor finns i Kalmar, Borgholm, Vimmerby. 24 av 42 har grusunderlag.</p>
+<p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
+<h2>Kommuner i Kalmar län</h2>
+<p class="near"><a href="/boulebanor/borgholm/">Borgholm</a><a href="/boulebanor/emmaboda/">Emmaboda</a><a href="/boulebanor/hultsfred/">Hultsfred</a><a href="/boulebanor/kalmar/">Kalmar</a><a href="/boulebanor/monsteras/">Mönsterås</a><a href="/boulebanor/morbylanga/">Mörbylånga</a><a href="/boulebanor/nybro/">Nybro</a><a href="/boulebanor/vimmerby/">Vimmerby</a><a href="/boulebanor/vastervik/">Västervik</a></p>
 <h2>Närliggande sidor</h2>
 <p class="near"><a href="/lan/blekinge/">Blekinge län</a><a href="/lan/kronobergs/">Kronobergs län</a><a href="/lan/jonkopings/">Jönköpings län</a><a href="/lan/gotlands/">Gotlands län</a></p>
 <h2>Vanliga frågor</h2>
@@ -349,6 +354,7 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 </div>
 <h2>Välja bouleklot</h2>
 <p>Ska du köpa klot? Läs <a href="/guide/valja-bouleklot/">guiden om vilka bouleklot du ska välja</a>.</p>
+</div>
 </main>
 <footer class="foot">
 <a href="/">Till startsidan</a>

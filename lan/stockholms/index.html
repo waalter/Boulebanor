@@ -92,17 +92,15 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <main>
 <h1>Boulebanor i Stockholms län</h1>
 
+<div class="explorer">
 <dialog open id="local-map" aria-label="Karta över banor i Stockholms län">
 <div class="map-bar"><strong>238 banor</strong><button type="button" aria-expanded="false" aria-controls="map-view" hidden>Visa karta i helskärm</button></div>
 <div id="map-view" hidden></div>
 <p role="status">Se banor och koordinater i listan nedan.</p>
 </dialog>
-<p class="aeo">I Stockholms län finns 238 gratis, allmänna boulebanor utomhus i 25 kommuner. Flest banor finns i Stockholm, Nacka, Norrtälje. 232 av 238 har grusunderlag. 3 banor är belysta.</p>
-<p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
-<h2>Kommuner i Stockholms län</h2>
-<p class="near"><a href="/boulebanor/botkyrka/">Botkyrka</a><a href="/boulebanor/danderyd/">Danderyd</a><a href="/boulebanor/ekero/">Ekerö</a><a href="/boulebanor/haninge/">Haninge</a><a href="/boulebanor/huddinge/">Huddinge</a><a href="/boulebanor/jarfalla/">Järfälla</a><a href="/boulebanor/lidingo/">Lidingö</a><a href="/boulebanor/nacka/">Nacka</a><a href="/boulebanor/norrtalje/">Norrtälje</a><a href="/boulebanor/nynashamn/">Nynäshamn</a><a href="/boulebanor/salem/">Salem</a><a href="/boulebanor/sigtuna/">Sigtuna</a><a href="/boulebanor/sollentuna/">Sollentuna</a><a href="/boulebanor/solna/">Solna</a><a href="/boulebanor/stockholm/">Stockholm</a><a href="/boulebanor/sundbyberg/">Sundbyberg</a><a href="/boulebanor/sodertalje/">Södertälje</a><a href="/boulebanor/tyreso/">Tyresö</a><a href="/boulebanor/taby/">Täby</a><a href="/boulebanor/upplands-vasby/">Upplands Väsby</a><a href="/boulebanor/upplands-bro/">Upplands-Bro</a><a href="/boulebanor/vallentuna/">Vallentuna</a><a href="/boulebanor/vaxholm/">Vaxholm</a><a href="/boulebanor/varmdo/">Värmdö</a><a href="/boulebanor/osteraker/">Österåker</a></p>
-<h2>Banorna i Stockholms län</h2>
-<ol class="courts">
+<section class="results" aria-labelledby="results-title">
+<h2 id="results-title">Banorna i Stockholms län</h2>
+<ol class="courts" tabindex="0" aria-labelledby="results-title">
 <li id="aktivitetscontainer-bro-centrum-boulebana" data-lat="59.514251" data-lng="17.64252">
 <h3>Aktivitetscontainer Bro centrum – boulebana</h3>
 <p class="addr">Bro centrum · Bro</p>
@@ -1483,6 +1481,13 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <a class="map" href="/?bana=stockholm%2Fostbergahojden">Visa på kartan</a>
 </li>
 </ol>
+</section>
+</div>
+<div class="details">
+<p class="aeo">I Stockholms län finns 238 gratis, allmänna boulebanor utomhus i 25 kommuner. Flest banor finns i Stockholm, Nacka, Norrtälje. 232 av 238 har grusunderlag. 3 banor är belysta.</p>
+<p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
+<h2>Kommuner i Stockholms län</h2>
+<p class="near"><a href="/boulebanor/botkyrka/">Botkyrka</a><a href="/boulebanor/danderyd/">Danderyd</a><a href="/boulebanor/ekero/">Ekerö</a><a href="/boulebanor/haninge/">Haninge</a><a href="/boulebanor/huddinge/">Huddinge</a><a href="/boulebanor/jarfalla/">Järfälla</a><a href="/boulebanor/lidingo/">Lidingö</a><a href="/boulebanor/nacka/">Nacka</a><a href="/boulebanor/norrtalje/">Norrtälje</a><a href="/boulebanor/nynashamn/">Nynäshamn</a><a href="/boulebanor/salem/">Salem</a><a href="/boulebanor/sigtuna/">Sigtuna</a><a href="/boulebanor/sollentuna/">Sollentuna</a><a href="/boulebanor/solna/">Solna</a><a href="/boulebanor/stockholm/">Stockholm</a><a href="/boulebanor/sundbyberg/">Sundbyberg</a><a href="/boulebanor/sodertalje/">Södertälje</a><a href="/boulebanor/tyreso/">Tyresö</a><a href="/boulebanor/taby/">Täby</a><a href="/boulebanor/upplands-vasby/">Upplands Väsby</a><a href="/boulebanor/upplands-bro/">Upplands-Bro</a><a href="/boulebanor/vallentuna/">Vallentuna</a><a href="/boulebanor/vaxholm/">Vaxholm</a><a href="/boulebanor/varmdo/">Värmdö</a><a href="/boulebanor/osteraker/">Österåker</a></p>
 <h2>Närliggande sidor</h2>
 <p class="near"><a href="/lan/uppsala/">Uppsala län</a><a href="/lan/sodermanlands/">Södermanlands län</a><a href="/lan/vastmanlands/">Västmanlands län</a><a href="/lan/orebro/">Örebro län</a></p>
 <h2>Vanliga frågor</h2>
@@ -1494,6 +1499,7 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 </div>
 <h2>Välja bouleklot</h2>
 <p>Ska du köpa klot? Läs <a href="/guide/valja-bouleklot/">guiden om vilka bouleklot du ska välja</a>.</p>
+</div>
 </main>
 <footer class="foot">
 <a href="/">Till startsidan</a>

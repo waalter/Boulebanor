@@ -92,17 +92,15 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <main>
 <h1>Boulebanor i Västernorrlands län</h1>
 
+<div class="explorer">
 <dialog open id="local-map" aria-label="Karta över banor i Västernorrlands län">
 <div class="map-bar"><strong>25 banor</strong><button type="button" aria-expanded="false" aria-controls="map-view" hidden>Visa karta i helskärm</button></div>
 <div id="map-view" hidden></div>
 <p role="status">Se banor och koordinater i listan nedan.</p>
 </dialog>
-<p class="aeo">I Västernorrlands län finns 25 gratis, allmänna boulebanor utomhus i 6 kommuner. Flest banor finns i Sundsvall, Sollefteå, Härnösand. Alla har grusunderlag där underlaget är angivet.</p>
-<p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
-<h2>Kommuner i Västernorrlands län</h2>
-<p class="near"><a href="/boulebanor/harnosand/">Härnösand</a><a href="/boulebanor/kramfors/">Kramfors</a><a href="/boulebanor/solleftea/">Sollefteå</a><a href="/boulebanor/sundsvall/">Sundsvall</a><a href="/boulebanor/timra/">Timrå</a><a href="/boulebanor/ornskoldsvik/">Örnsköldsvik</a></p>
-<h2>Banorna i Västernorrlands län</h2>
-<ol class="courts">
+<section class="results" aria-labelledby="results-title">
+<h2 id="results-title">Banorna i Västernorrlands län</h2>
+<ol class="courts" tabindex="0" aria-labelledby="results-title">
 <li id="arenaomradet-boule" data-lat="62.506199" data-lng="17.349457">
 <h3>Arenaområdet – boule</h3>
 <p class="addr">Arenaområdet</p>
@@ -240,6 +238,13 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <a class="map" href="/?bana=timra%2Fsoraker-boule">Visa på kartan</a>
 </li>
 </ol>
+</section>
+</div>
+<div class="details">
+<p class="aeo">I Västernorrlands län finns 25 gratis, allmänna boulebanor utomhus i 6 kommuner. Flest banor finns i Sundsvall, Sollefteå, Härnösand. Alla har grusunderlag där underlaget är angivet.</p>
+<p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
+<h2>Kommuner i Västernorrlands län</h2>
+<p class="near"><a href="/boulebanor/harnosand/">Härnösand</a><a href="/boulebanor/kramfors/">Kramfors</a><a href="/boulebanor/solleftea/">Sollefteå</a><a href="/boulebanor/sundsvall/">Sundsvall</a><a href="/boulebanor/timra/">Timrå</a><a href="/boulebanor/ornskoldsvik/">Örnsköldsvik</a></p>
 <h2>Närliggande sidor</h2>
 <p class="near"><a href="/lan/jamtlands/">Jämtlands län</a><a href="/lan/gavleborgs/">Gävleborgs län</a><a href="/lan/vasterbottens/">Västerbottens län</a><a href="/lan/dalarnas/">Dalarnas län</a></p>
 <h2>Vanliga frågor</h2>
@@ -251,6 +256,7 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 </div>
 <h2>Välja bouleklot</h2>
 <p>Ska du köpa klot? Läs <a href="/guide/valja-bouleklot/">guiden om vilka bouleklot du ska välja</a>.</p>
+</div>
 </main>
 <footer class="foot">
 <a href="/">Till startsidan</a>

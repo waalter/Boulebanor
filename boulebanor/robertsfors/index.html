@@ -92,17 +92,15 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <main>
 <h1>Boulebanor i Robertsfors</h1>
 <p class="sub">Västerbottens län. Samlingssida för orterna i kommunen.</p>
+<div class="explorer">
 <dialog open id="local-map" aria-label="Karta över banor i Robertsfors">
 <div class="map-bar"><strong>4 banor</strong><button type="button" aria-expanded="false" aria-controls="map-view" hidden>Visa karta i helskärm</button></div>
 <div id="map-view" hidden></div>
 <p role="status">Se banor och koordinater i listan nedan.</p>
 </dialog>
-<p class="aeo">I kommunen Robertsfors finns 4 gratis, allmänna boulebanor utomhus. Banorna ligger bland annat i Bygdeå, Ånäset. Alla har grusunderlag där underlaget är angivet.</p>
-<p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
-<h2>Orter i kommunen Robertsfors</h2>
-<p class="near"><a href="/boulebanor/bygdea/">Bygdeå</a><a href="/boulebanor/anaset/">Ånäset</a></p>
-<h2>Banorna i Robertsfors</h2>
-<ol class="courts">
+<section class="results" aria-labelledby="results-title">
+<h2 id="results-title">Banorna i Robertsfors</h2>
+<ol class="courts" tabindex="0" aria-labelledby="results-title">
 <li id="osm-1061737546" data-lat="64.281748" data-lng="21.045791">
 <h3>Boulebana i Robertsfors</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>64.281748, 21.045791</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1061737546" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
@@ -125,6 +123,13 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <a class="map" href="/?bana=robertsfors%2Fstenmyrparken-boulebana">Visa på kartan</a>
 </li>
 </ol>
+</section>
+</div>
+<div class="details">
+<p class="aeo">I kommunen Robertsfors finns 4 gratis, allmänna boulebanor utomhus. Banorna ligger bland annat i Bygdeå, Ånäset. Alla har grusunderlag där underlaget är angivet.</p>
+<p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
+<h2>Orter i kommunen Robertsfors</h2>
+<p class="near"><a href="/boulebanor/bygdea/">Bygdeå</a><a href="/boulebanor/anaset/">Ånäset</a></p>
 <h2>Närliggande sidor</h2>
 <p class="near"><a href="/boulebanor/umea/">Umeå</a><a href="/boulebanor/vindeln/">Vindeln</a><a href="/boulebanor/skelleftea/">Skellefteå</a><a href="/boulebanor/bjurholm/">Bjurholm</a></p>
 <h2>Vanliga frågor</h2>
@@ -136,6 +141,7 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 </div>
 <h2>Välja bouleklot</h2>
 <p>Ska du köpa klot? Läs <a href="/guide/valja-bouleklot/">guiden om vilka bouleklot du ska välja</a>.</p>
+</div>
 </main>
 <footer class="foot">
 <a href="/">Till startsidan</a>

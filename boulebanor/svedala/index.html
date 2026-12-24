@@ -92,17 +92,15 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <main>
 <h1>Boulebanor i Svedala</h1>
 <p class="sub">Skåne län. Samlingssida för orterna i kommunen.</p>
+<div class="explorer">
 <dialog open id="local-map" aria-label="Karta över banor i Svedala">
 <div class="map-bar"><strong>1 bana</strong><button type="button" aria-expanded="false" aria-controls="map-view" hidden>Visa karta i helskärm</button></div>
 <div id="map-view" hidden></div>
 <p role="status">Se banor och koordinater i listan nedan.</p>
 </dialog>
-<p class="aeo">I kommunen Svedala finns 1 gratis, allmän boulebana utomhus. Banan ligger i Holmeja. Alla har grusunderlag där underlaget är angivet.</p>
-<p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
-<h2>Orter i kommunen Svedala</h2>
-<p class="near"><a href="/boulebanor/holmeja/">Holmeja</a></p>
-<h2>Banorna i Svedala</h2>
-<ol class="courts">
+<section class="results" aria-labelledby="results-title">
+<h2 id="results-title">Banorna i Svedala</h2>
+<ol class="courts" tabindex="0" aria-labelledby="results-title">
 <li id="osm-227365955" data-lat="55.554949" data-lng="13.272041">
 <h3>Boulebana nära Yddingevägen</h3>
 <p class="addr">Yddingevägen · Malmö</p>
@@ -110,6 +108,13 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <a class="map" href="/?bana=malmo%2Fosm-227365955">Visa på kartan</a>
 </li>
 </ol>
+</section>
+</div>
+<div class="details">
+<p class="aeo">I kommunen Svedala finns 1 gratis, allmän boulebana utomhus. Banan ligger i Holmeja. Alla har grusunderlag där underlaget är angivet.</p>
+<p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
+<h2>Orter i kommunen Svedala</h2>
+<p class="near"><a href="/boulebanor/holmeja/">Holmeja</a></p>
 <h2>Närliggande sidor</h2>
 <p class="near"><a href="/boulebanor/staffanstorp/">Staffanstorp</a><a href="/boulebanor/malmo/">Malmö</a><a href="/boulebanor/lund/">Lund</a><a href="/boulebanor/lomma/">Lomma</a></p>
 <h2>Vanliga frågor</h2>
@@ -121,6 +126,7 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 </div>
 <h2>Välja bouleklot</h2>
 <p>Ska du köpa klot? Läs <a href="/guide/valja-bouleklot/">guiden om vilka bouleklot du ska välja</a>.</p>
+</div>
 </main>
 <footer class="foot">
 <a href="/">Till startsidan</a>

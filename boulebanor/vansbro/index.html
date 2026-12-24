@@ -92,16 +92,15 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <main>
 <h1>Boulebanor i Vansbro</h1>
 <p class="sub">Orten och kommunen Vansbro, Dalarnas län.</p>
+<div class="explorer">
 <dialog open id="local-map" aria-label="Karta över banor i Vansbro">
 <div class="map-bar"><strong>1 bana</strong><button type="button" aria-expanded="false" aria-controls="map-view" hidden>Visa karta i helskärm</button></div>
 <div id="map-view" hidden></div>
 <p role="status">Se banor och koordinater i listan nedan.</p>
 </dialog>
-<p class="aeo">I Vansbro finns 1 gratis, allmän boulebana utomhus. Sidan gäller både orten och kommunen Vansbro. Banor finns bland annat vid Järnvägsgatan. Alla har grusunderlag där underlaget är angivet.</p>
-<p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
-
-<h2>Banorna i Vansbro</h2>
-<ol class="courts">
+<section class="results" aria-labelledby="results-title">
+<h2 id="results-title">Banorna i Vansbro</h2>
+<ol class="courts" tabindex="0" aria-labelledby="results-title">
 <li id="aktivitetsparken-jarnvagsgatan-boulebana" data-lat="60.512483" data-lng="14.224859">
 <h3>Aktivitetsparken Järnvägsgatan – boulebana</h3>
 <p class="addr">Järnvägsgatan</p>
@@ -109,6 +108,12 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <a class="map" href="/?bana=vansbro%2Faktivitetsparken-jarnvagsgatan-boulebana">Visa på kartan</a>
 </li>
 </ol>
+</section>
+</div>
+<div class="details">
+<p class="aeo">I Vansbro finns 1 gratis, allmän boulebana utomhus. Sidan gäller både orten och kommunen Vansbro. Banor finns bland annat vid Järnvägsgatan. Alla har grusunderlag där underlaget är angivet.</p>
+<p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
+
 <h2>Närliggande sidor</h2>
 <p class="near"><a href="/boulebanor/malung-salen/">Malung-Sälen</a><a href="/boulebanor/leksand/">Leksand</a><a href="/boulebanor/hagfors/">Hagfors</a><a href="/boulebanor/ludvika/">Ludvika</a></p>
 <h2>Vanliga frågor</h2>
@@ -120,6 +125,7 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 </div>
 <h2>Välja bouleklot</h2>
 <p>Ska du köpa klot? Läs <a href="/guide/valja-bouleklot/">guiden om vilka bouleklot du ska välja</a>.</p>
+</div>
 </main>
 <footer class="foot">
 <a href="/">Till startsidan</a>

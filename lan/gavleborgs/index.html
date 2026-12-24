@@ -92,17 +92,15 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <main>
 <h1>Boulebanor i Gävleborgs län</h1>
 
+<div class="explorer">
 <dialog open id="local-map" aria-label="Karta över banor i Gävleborgs län">
 <div class="map-bar"><strong>28 banor</strong><button type="button" aria-expanded="false" aria-controls="map-view" hidden>Visa karta i helskärm</button></div>
 <div id="map-view" hidden></div>
 <p role="status">Se banor och koordinater i listan nedan.</p>
 </dialog>
-<p class="aeo">I Gävleborgs län finns 28 gratis, allmänna boulebanor utomhus i 8 kommuner. Flest banor finns i Gävle, Hudiksvall, Ljusdal. Alla har grusunderlag där underlaget är angivet.</p>
-<p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
-<h2>Kommuner i Gävleborgs län</h2>
-<p class="near"><a href="/boulebanor/bollnas/">Bollnäs</a><a href="/boulebanor/gavle/">Gävle</a><a href="/boulebanor/hudiksvall/">Hudiksvall</a><a href="/boulebanor/ljusdal/">Ljusdal</a><a href="/boulebanor/nordanstig/">Nordanstig</a><a href="/boulebanor/ockelbo/">Ockelbo</a><a href="/boulebanor/ovanaker/">Ovanåker</a><a href="/boulebanor/sandviken/">Sandviken</a></p>
-<h2>Banorna i Gävleborgs län</h2>
-<ol class="courts">
+<section class="results" aria-labelledby="results-title">
+<h2 id="results-title">Banorna i Gävleborgs län</h2>
+<ol class="courts" tabindex="0" aria-labelledby="results-title">
 <li id="arentvagen" data-lat="60.722182" data-lng="17.16713">
 <h3>Arentvägen – boulebana</h3>
 <p class="addr">Arentvägen · Hille / Forsby</p>
@@ -250,6 +248,13 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <a class="map" href="/?bana=ljusdal%2Fsigneulparken-boulebana">Visa på kartan</a>
 </li>
 </ol>
+</section>
+</div>
+<div class="details">
+<p class="aeo">I Gävleborgs län finns 28 gratis, allmänna boulebanor utomhus i 8 kommuner. Flest banor finns i Gävle, Hudiksvall, Ljusdal. Alla har grusunderlag där underlaget är angivet.</p>
+<p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
+<h2>Kommuner i Gävleborgs län</h2>
+<p class="near"><a href="/boulebanor/bollnas/">Bollnäs</a><a href="/boulebanor/gavle/">Gävle</a><a href="/boulebanor/hudiksvall/">Hudiksvall</a><a href="/boulebanor/ljusdal/">Ljusdal</a><a href="/boulebanor/nordanstig/">Nordanstig</a><a href="/boulebanor/ockelbo/">Ockelbo</a><a href="/boulebanor/ovanaker/">Ovanåker</a><a href="/boulebanor/sandviken/">Sandviken</a></p>
 <h2>Närliggande sidor</h2>
 <p class="near"><a href="/lan/uppsala/">Uppsala län</a><a href="/lan/dalarnas/">Dalarnas län</a><a href="/lan/vastmanlands/">Västmanlands län</a><a href="/lan/stockholms/">Stockholms län</a></p>
 <h2>Vanliga frågor</h2>
@@ -261,6 +266,7 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 </div>
 <h2>Välja bouleklot</h2>
 <p>Ska du köpa klot? Läs <a href="/guide/valja-bouleklot/">guiden om vilka bouleklot du ska välja</a>.</p>
+</div>
 </main>
 <footer class="foot">
 <a href="/">Till startsidan</a>

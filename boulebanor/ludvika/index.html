@@ -92,17 +92,15 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <main>
 <h1>Boulebanor i Ludvika</h1>
 <p class="sub">Dalarnas län. Samlingssida för orterna i kommunen.</p>
+<div class="explorer">
 <dialog open id="local-map" aria-label="Karta över banor i Ludvika">
 <div class="map-bar"><strong>6 banor</strong><button type="button" aria-expanded="false" aria-controls="map-view" hidden>Visa karta i helskärm</button></div>
 <div id="map-view" hidden></div>
 <p role="status">Se banor och koordinater i listan nedan.</p>
 </dialog>
-<p class="aeo">I kommunen Ludvika finns 6 gratis, allmänna boulebanor utomhus. Banorna ligger bland annat i Grängesberg, Saxdalen. Alla har grusunderlag där underlaget är angivet.</p>
-<p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
-<h2>Orter i kommunen Ludvika</h2>
-<p class="near"><a href="/boulebanor/grangesberg/">Grängesberg</a><a href="/boulebanor/saxdalen/">Saxdalen</a></p>
-<h2>Banorna i Ludvika</h2>
-<ol class="courts">
+<section class="results" aria-labelledby="results-title">
+<h2 id="results-title">Banorna i Ludvika</h2>
+<ol class="courts" tabindex="0" aria-labelledby="results-title">
 <li id="blotberget-ip" data-lat="60.126775" data-lng="15.05879">
 <h3>Blötberget vid idrottsplatsen</h3>
 <p class="addr">Blötbergets IP · Blötberget</p>
@@ -140,6 +138,13 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <a class="map" href="/?bana=ludvika%2Fstadsparken">Visa på kartan</a>
 </li>
 </ol>
+</section>
+</div>
+<div class="details">
+<p class="aeo">I kommunen Ludvika finns 6 gratis, allmänna boulebanor utomhus. Banorna ligger bland annat i Grängesberg, Saxdalen. Alla har grusunderlag där underlaget är angivet.</p>
+<p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
+<h2>Orter i kommunen Ludvika</h2>
+<p class="near"><a href="/boulebanor/grangesberg/">Grängesberg</a><a href="/boulebanor/saxdalen/">Saxdalen</a></p>
 <h2>Närliggande sidor</h2>
 <p class="near"><a href="/boulebanor/smedjebacken/">Smedjebacken</a><a href="/boulebanor/ljusnarsberg/">Ljusnarsberg</a><a href="/boulebanor/sater/">Säter</a><a href="/boulebanor/borlange/">Borlänge</a></p>
 <h2>Vanliga frågor</h2>
@@ -151,6 +156,7 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 </div>
 <h2>Välja bouleklot</h2>
 <p>Ska du köpa klot? Läs <a href="/guide/valja-bouleklot/">guiden om vilka bouleklot du ska välja</a>.</p>
+</div>
 </main>
 <footer class="foot">
 <a href="/">Till startsidan</a>

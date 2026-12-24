@@ -92,16 +92,15 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <main>
 <h1>Boulebanor i Skellefteå</h1>
 <p class="sub">Orten och kommunen Skellefteå, Västerbottens län.</p>
+<div class="explorer">
 <dialog open id="local-map" aria-label="Karta över banor i Skellefteå">
 <div class="map-bar"><strong>7 banor</strong><button type="button" aria-expanded="false" aria-controls="map-view" hidden>Visa karta i helskärm</button></div>
 <div id="map-view" hidden></div>
 <p role="status">Se banor och koordinater i listan nedan.</p>
 </dialog>
-<p class="aeo">I Skellefteå finns 7 gratis, allmänna boulebanor utomhus. Sidan gäller både orten och kommunen Skellefteå. Banor finns bland annat vid Sjungande dalen, Ålund. Alla har grusunderlag där underlaget är angivet.</p>
-<p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
-
-<h2>Banorna i Skellefteå</h2>
-<ol class="courts">
+<section class="results" aria-labelledby="results-title">
+<h2 id="results-title">Banorna i Skellefteå</h2>
+<ol class="courts" tabindex="0" aria-labelledby="results-title">
 <li id="osm-1537800366" data-lat="65.035812" data-lng="21.55527">
 <h3>Boulebana i Skellefteå</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>65.035812, 21.55527</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1537800366" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
@@ -140,6 +139,12 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <a class="map" href="/?bana=skelleftea%2Falund-byagard-boule">Visa på kartan</a>
 </li>
 </ol>
+</section>
+</div>
+<div class="details">
+<p class="aeo">I Skellefteå finns 7 gratis, allmänna boulebanor utomhus. Sidan gäller både orten och kommunen Skellefteå. Banor finns bland annat vid Sjungande dalen, Ålund. Alla har grusunderlag där underlaget är angivet.</p>
+<p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
+
 <h2>Närliggande sidor</h2>
 <p class="near"><a href="/boulebanor/pitea/">Piteå</a><a href="/boulebanor/robertsfors/">Robertsfors</a><a href="/boulebanor/lulea/">Luleå</a><a href="/boulebanor/vindeln/">Vindeln</a></p>
 <h2>Vanliga frågor</h2>
@@ -151,6 +156,7 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 </div>
 <h2>Välja bouleklot</h2>
 <p>Ska du köpa klot? Läs <a href="/guide/valja-bouleklot/">guiden om vilka bouleklot du ska välja</a>.</p>
+</div>
 </main>
 <footer class="foot">
 <a href="/">Till startsidan</a>

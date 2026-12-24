@@ -92,17 +92,15 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <main>
 <h1>Boulebanor i Hudiksvall</h1>
 <p class="sub">Gävleborgs län. Samlingssida för orterna i kommunen.</p>
+<div class="explorer">
 <dialog open id="local-map" aria-label="Karta över banor i Hudiksvall">
 <div class="map-bar"><strong>4 banor</strong><button type="button" aria-expanded="false" aria-controls="map-view" hidden>Visa karta i helskärm</button></div>
 <div id="map-view" hidden></div>
 <p role="status">Se banor och koordinater i listan nedan.</p>
 </dialog>
-<p class="aeo">I kommunen Hudiksvall finns 4 gratis, allmänna boulebanor utomhus. Banorna ligger bland annat i Delsbo. Alla har grusunderlag där underlaget är angivet.</p>
-<p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
-<h2>Orter i kommunen Hudiksvall</h2>
-<p class="near"><a href="/boulebanor/delsbo/">Delsbo</a></p>
-<h2>Banorna i Hudiksvall</h2>
-<ol class="courts">
+<section class="results" aria-labelledby="results-title">
+<h2 id="results-title">Banorna i Hudiksvall</h2>
+<ol class="courts" tabindex="0" aria-labelledby="results-title">
 <li id="osm-1137674932" data-lat="61.800474" data-lng="16.560135">
 <h3>Boulebana i Hudiksvall</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>61.800474, 16.560135</dd><dt>Underlag</dt><dd>Grus</dd><dt>Antal banor</dt><dd>2</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1137674932" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
@@ -124,6 +122,13 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <a class="map" href="/?bana=osm-ovriga%2Fosm-300921933">Visa på kartan</a>
 </li>
 </ol>
+</section>
+</div>
+<div class="details">
+<p class="aeo">I kommunen Hudiksvall finns 4 gratis, allmänna boulebanor utomhus. Banorna ligger bland annat i Delsbo. Alla har grusunderlag där underlaget är angivet.</p>
+<p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
+<h2>Orter i kommunen Hudiksvall</h2>
+<p class="near"><a href="/boulebanor/delsbo/">Delsbo</a></p>
 <h2>Närliggande sidor</h2>
 <p class="near"><a href="/boulebanor/ljusdal/">Ljusdal</a><a href="/boulebanor/nordanstig/">Nordanstig</a><a href="/boulebanor/bollnas/">Bollnäs</a><a href="/boulebanor/ovanaker/">Ovanåker</a></p>
 <h2>Vanliga frågor</h2>
@@ -135,6 +140,7 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 </div>
 <h2>Välja bouleklot</h2>
 <p>Ska du köpa klot? Läs <a href="/guide/valja-bouleklot/">guiden om vilka bouleklot du ska välja</a>.</p>
+</div>
 </main>
 <footer class="foot">
 <a href="/">Till startsidan</a>

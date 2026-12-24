@@ -92,16 +92,15 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <main>
 <h1>Boulebanor i Hörby</h1>
 <p class="sub">Orten och kommunen Hörby, Skåne län.</p>
+<div class="explorer">
 <dialog open id="local-map" aria-label="Karta över banor i Hörby">
 <div class="map-bar"><strong>2 banor</strong><button type="button" aria-expanded="false" aria-controls="map-view" hidden>Visa karta i helskärm</button></div>
 <div id="map-view" hidden></div>
 <p role="status">Se banor och koordinater i listan nedan.</p>
 </dialog>
-<p class="aeo">I Hörby finns 2 gratis, allmänna boulebanor utomhus. Sidan gäller både orten och kommunen Hörby. Banor finns bland annat vid Karnas backe. Alla har grusunderlag där underlaget är angivet.</p>
-<p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
-
-<h2>Banorna i Hörby</h2>
-<ol class="courts">
+<section class="results" aria-labelledby="results-title">
+<h2 id="results-title">Banorna i Hörby</h2>
+<ol class="courts" tabindex="0" aria-labelledby="results-title">
 <li id="osm-1373309320" data-lat="55.853088" data-lng="13.675781">
 <h3>Boulebana i Hörby</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>55.853088, 13.675781</dd><dt>Underlag</dt><dd>Grus</dd><dt>Antal banor</dt><dd>2</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1373309320" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
@@ -114,6 +113,12 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <a class="map" href="/?bana=horby%2Fkarnas-backe-boulebanor">Visa på kartan</a>
 </li>
 </ol>
+</section>
+</div>
+<div class="details">
+<p class="aeo">I Hörby finns 2 gratis, allmänna boulebanor utomhus. Sidan gäller både orten och kommunen Hörby. Banor finns bland annat vid Karnas backe. Alla har grusunderlag där underlaget är angivet.</p>
+<p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
+
 <h2>Närliggande sidor</h2>
 <p class="near"><a href="/boulebanor/eslov/">Eslöv</a><a href="/boulebanor/hoor/">Höör</a><a href="/boulebanor/sjobo/">Sjöbo</a><a href="/boulebanor/tomelilla/">Tomelilla</a></p>
 <h2>Vanliga frågor</h2>
@@ -125,6 +130,7 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 </div>
 <h2>Välja bouleklot</h2>
 <p>Ska du köpa klot? Läs <a href="/guide/valja-bouleklot/">guiden om vilka bouleklot du ska välja</a>.</p>
+</div>
 </main>
 <footer class="foot">
 <a href="/">Till startsidan</a>

@@ -92,17 +92,15 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <main>
 <h1>Boulebanor i Kronobergs län</h1>
 
+<div class="explorer">
 <dialog open id="local-map" aria-label="Karta över banor i Kronobergs län">
 <div class="map-bar"><strong>12 banor</strong><button type="button" aria-expanded="false" aria-controls="map-view" hidden>Visa karta i helskärm</button></div>
 <div id="map-view" hidden></div>
 <p role="status">Se banor och koordinater i listan nedan.</p>
 </dialog>
-<p class="aeo">I Kronobergs län finns 12 gratis, allmänna boulebanor utomhus i 6 kommuner. Flest banor finns i Växjö, Ljungby, Tingsryd. Alla har grusunderlag där underlaget är angivet.</p>
-<p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
-<h2>Kommuner i Kronobergs län</h2>
-<p class="near"><a href="/boulebanor/alvesta/">Alvesta</a><a href="/boulebanor/ljungby/">Ljungby</a><a href="/boulebanor/tingsryd/">Tingsryd</a><a href="/boulebanor/uppvidinge/">Uppvidinge</a><a href="/boulebanor/vaxjo/">Växjö</a><a href="/boulebanor/almhult/">Älmhult</a></p>
-<h2>Banorna i Kronobergs län</h2>
-<ol class="courts">
+<section class="results" aria-labelledby="results-title">
+<h2 id="results-title">Banorna i Kronobergs län</h2>
+<ol class="courts" tabindex="0" aria-labelledby="results-title">
 <li id="osm-171791072" data-lat="56.959962" data-lng="14.63887">
 <h3>Boulebana i Alvesta</h3>
 <p class="addr">Växjö</p>
@@ -166,6 +164,13 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <a class="map" href="/?bana=vaxjo%2Fboulehallen-arenastaden-utomhus">Visa på kartan</a>
 </li>
 </ol>
+</section>
+</div>
+<div class="details">
+<p class="aeo">I Kronobergs län finns 12 gratis, allmänna boulebanor utomhus i 6 kommuner. Flest banor finns i Växjö, Ljungby, Tingsryd. Alla har grusunderlag där underlaget är angivet.</p>
+<p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
+<h2>Kommuner i Kronobergs län</h2>
+<p class="near"><a href="/boulebanor/alvesta/">Alvesta</a><a href="/boulebanor/ljungby/">Ljungby</a><a href="/boulebanor/tingsryd/">Tingsryd</a><a href="/boulebanor/uppvidinge/">Uppvidinge</a><a href="/boulebanor/vaxjo/">Växjö</a><a href="/boulebanor/almhult/">Älmhult</a></p>
 <h2>Närliggande sidor</h2>
 <p class="near"><a href="/lan/jonkopings/">Jönköpings län</a><a href="/lan/blekinge/">Blekinge län</a><a href="/lan/kalmar/">Kalmar län</a><a href="/lan/hallands/">Hallands län</a></p>
 <h2>Vanliga frågor</h2>
@@ -177,6 +182,7 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 </div>
 <h2>Välja bouleklot</h2>
 <p>Ska du köpa klot? Läs <a href="/guide/valja-bouleklot/">guiden om vilka bouleklot du ska välja</a>.</p>
+</div>
 </main>
 <footer class="foot">
 <a href="/">Till startsidan</a>

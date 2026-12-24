@@ -92,16 +92,15 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <main>
 <h1>Boulebanor i Partille</h1>
 <p class="sub">Orten och kommunen Partille, Västra Götalands län.</p>
+<div class="explorer">
 <dialog open id="local-map" aria-label="Karta över banor i Partille">
 <div class="map-bar"><strong>1 bana</strong><button type="button" aria-expanded="false" aria-controls="map-view" hidden>Visa karta i helskärm</button></div>
 <div id="map-view" hidden></div>
 <p role="status">Se banor och koordinater i listan nedan.</p>
 </dialog>
-<p class="aeo">I Partille finns 1 gratis, allmän boulebana utomhus. Sidan gäller både orten och kommunen Partille. Banor finns bland annat vid Göteborg, Stationsvägen. Alla har grusunderlag där underlaget är angivet.</p>
-<p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
-
-<h2>Banorna i Partille</h2>
-<ol class="courts">
+<section class="results" aria-labelledby="results-title">
+<h2 id="results-title">Banorna i Partille</h2>
+<ol class="courts" tabindex="0" aria-labelledby="results-title">
 <li id="osm-18254464" data-lat="57.740966" data-lng="12.105833">
 <h3>Boulebana vid Stationsvägen</h3>
 <p class="addr">Stationsvägen · Göteborg</p>
@@ -109,6 +108,12 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <a class="map" href="/?bana=goteborg%2Fosm-18254464">Visa på kartan</a>
 </li>
 </ol>
+</section>
+</div>
+<div class="details">
+<p class="aeo">I Partille finns 1 gratis, allmän boulebana utomhus. Sidan gäller både orten och kommunen Partille. Banor finns bland annat vid Göteborg, Stationsvägen. Alla har grusunderlag där underlaget är angivet.</p>
+<p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
+
 <h2>Närliggande sidor</h2>
 <p class="near"><a href="/boulebanor/harryda/">Härryda</a><a href="/boulebanor/goteborg/">Göteborg</a><a href="/boulebanor/lerum/">Lerum</a><a href="/boulebanor/ale/">Ale</a></p>
 <h2>Vanliga frågor</h2>
@@ -120,6 +125,7 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 </div>
 <h2>Välja bouleklot</h2>
 <p>Ska du köpa klot? Läs <a href="/guide/valja-bouleklot/">guiden om vilka bouleklot du ska välja</a>.</p>
+</div>
 </main>
 <footer class="foot">
 <a href="/">Till startsidan</a>

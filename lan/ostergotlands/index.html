@@ -92,17 +92,15 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <main>
 <h1>Boulebanor i Östergötlands län</h1>
 
+<div class="explorer">
 <dialog open id="local-map" aria-label="Karta över banor i Östergötlands län">
 <div class="map-bar"><strong>50 banor</strong><button type="button" aria-expanded="false" aria-controls="map-view" hidden>Visa karta i helskärm</button></div>
 <div id="map-view" hidden></div>
 <p role="status">Se banor och koordinater i listan nedan.</p>
 </dialog>
-<p class="aeo">I Östergötlands län finns 50 gratis, allmänna boulebanor utomhus i 10 kommuner. Flest banor finns i Linköping, Norrköping, Motala. Alla har grusunderlag där underlaget är angivet.</p>
-<p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
-<h2>Kommuner i Östergötlands län</h2>
-<p class="near"><a href="/boulebanor/boxholm/">Boxholm</a><a href="/boulebanor/finspang/">Finspång</a><a href="/boulebanor/kinda/">Kinda</a><a href="/boulebanor/linkoping/">Linköping</a><a href="/boulebanor/mjolby/">Mjölby</a><a href="/boulebanor/motala/">Motala</a><a href="/boulebanor/norrkoping/">Norrköping</a><a href="/boulebanor/soderkoping/">Söderköping</a><a href="/boulebanor/valdemarsvik/">Valdemarsvik</a><a href="/boulebanor/atvidaberg/">Åtvidaberg</a></p>
-<h2>Banorna i Östergötlands län</h2>
-<ol class="courts">
+<section class="results" aria-labelledby="results-title">
+<h2 id="results-title">Banorna i Östergötlands län</h2>
+<ol class="courts" tabindex="0" aria-labelledby="results-title">
 <li id="borensberg-boulebanor" data-lat="58.565659" data-lng="15.280218">
 <h3>Borensberg – boulebanor</h3>
 <p class="addr">Borensberg</p>
@@ -384,6 +382,13 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <a class="map" href="/?bana=mjolby%2Fvaderstad-boulebanor">Visa på kartan</a>
 </li>
 </ol>
+</section>
+</div>
+<div class="details">
+<p class="aeo">I Östergötlands län finns 50 gratis, allmänna boulebanor utomhus i 10 kommuner. Flest banor finns i Linköping, Norrköping, Motala. Alla har grusunderlag där underlaget är angivet.</p>
+<p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
+<h2>Kommuner i Östergötlands län</h2>
+<p class="near"><a href="/boulebanor/boxholm/">Boxholm</a><a href="/boulebanor/finspang/">Finspång</a><a href="/boulebanor/kinda/">Kinda</a><a href="/boulebanor/linkoping/">Linköping</a><a href="/boulebanor/mjolby/">Mjölby</a><a href="/boulebanor/motala/">Motala</a><a href="/boulebanor/norrkoping/">Norrköping</a><a href="/boulebanor/soderkoping/">Söderköping</a><a href="/boulebanor/valdemarsvik/">Valdemarsvik</a><a href="/boulebanor/atvidaberg/">Åtvidaberg</a></p>
 <h2>Närliggande sidor</h2>
 <p class="near"><a href="/lan/orebro/">Örebro län</a><a href="/lan/sodermanlands/">Södermanlands län</a><a href="/lan/jonkopings/">Jönköpings län</a><a href="/lan/vastmanlands/">Västmanlands län</a></p>
 <h2>Vanliga frågor</h2>
@@ -395,6 +400,7 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 </div>
 <h2>Välja bouleklot</h2>
 <p>Ska du köpa klot? Läs <a href="/guide/valja-bouleklot/">guiden om vilka bouleklot du ska välja</a>.</p>
+</div>
 </main>
 <footer class="foot">
 <a href="/">Till startsidan</a>
