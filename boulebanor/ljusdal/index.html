@@ -71,6 +71,16 @@ a.map:hover{filter:brightness(.97)}
 .foot a{font-weight:700;text-underline-offset:2px}
 a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 </style>
+<link rel="stylesheet" href="/lib/leaflet.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.Default.css">
+<link rel="stylesheet" href="/lib/maplibre-gl.css">
+<link rel="stylesheet" href="/lib/local-map.css">
+<script defer src="/lib/leaflet.js"></script>
+<script defer src="/lib/leaflet.markercluster.js"></script>
+<script defer src="/lib/maplibre-gl.js"></script>
+<script defer src="/lib/leaflet-maplibre-gl.js"></script>
+<script defer src="/lib/local-map.js"></script>
 </head>
 <body>
 <div class="wrap">
@@ -82,22 +92,27 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <main>
 <h1>Boulebanor i Ljusdal</h1>
 <p class="sub">Orten och kommunen Ljusdal, Gävleborgs län.</p>
+<dialog open id="local-map" aria-label="Karta över banor i Ljusdal">
+<div class="map-bar"><strong>3 banor</strong><button type="button" aria-expanded="false" aria-controls="map-view" hidden>Visa karta i helskärm</button></div>
+<div id="map-view" hidden></div>
+<p role="status">Se banor och koordinater i listan nedan.</p>
+</dialog>
 <p class="aeo">I Ljusdal finns 3 gratis, allmänna boulebanor utomhus. Sidan gäller både orten och kommunen Ljusdal. Banor finns bland annat vid Signeulparken. Alla har grusunderlag där underlaget är angivet.</p>
 <p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
 
 <h2>Banorna i Ljusdal</h2>
 <ol class="courts">
-<li id="osm-1547832226">
+<li id="osm-1547832226" data-lat="61.819926" data-lng="16.134714">
 <h3>Boulebana i Ljusdal</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>61.819926, 16.134714</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1547832226" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=ljusdal%2Fosm-1547832226">Visa på kartan</a>
 </li>
-<li id="osm-889380268">
+<li id="osm-889380268" data-lat="61.70989" data-lng="16.312128">
 <h3>Boulebana i Ljusdal</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>61.70989, 16.312128</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/889380268" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=ljusdal%2Fosm-889380268">Visa på kartan</a>
 </li>
-<li id="signeulparken-boulebana">
+<li id="signeulparken-boulebana" data-lat="61.829375" data-lng="16.09536">
 <h3>Signeulparken – boulebana</h3>
 <p class="addr">Signeulparken</p>
 <dl class="meta"><dt>Koordinater</dt><dd>61.829375, 16.09536</dd><dt>Underlag</dt><dd>Grus</dd><dt>Position</dt><dd>Ungefärlig</dd><dt>Källa</dt><dd><a href="https://www.ljusdal.se/samhallegator/lekplatserochparker/ljusdal/signeulparkeniljusdal.4.7b4b850a15065e32c0fadd96.html" rel="noopener noreferrer">Kommun</a></dd></dl>

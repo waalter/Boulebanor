@@ -71,6 +71,16 @@ a.map:hover{filter:brightness(.97)}
 .foot a{font-weight:700;text-underline-offset:2px}
 a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 </style>
+<link rel="stylesheet" href="/lib/leaflet.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.Default.css">
+<link rel="stylesheet" href="/lib/maplibre-gl.css">
+<link rel="stylesheet" href="/lib/local-map.css">
+<script defer src="/lib/leaflet.js"></script>
+<script defer src="/lib/leaflet.markercluster.js"></script>
+<script defer src="/lib/maplibre-gl.js"></script>
+<script defer src="/lib/leaflet-maplibre-gl.js"></script>
+<script defer src="/lib/local-map.js"></script>
 </head>
 <body>
 <div class="wrap">
@@ -82,63 +92,68 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <main>
 <h1>Boulebanor i Jämtlands län</h1>
 
+<dialog open id="local-map" aria-label="Karta över banor i Jämtlands län">
+<div class="map-bar"><strong>11 banor</strong><button type="button" aria-expanded="false" aria-controls="map-view" hidden>Visa karta i helskärm</button></div>
+<div id="map-view" hidden></div>
+<p role="status">Se banor och koordinater i listan nedan.</p>
+</dialog>
 <p class="aeo">I Jämtlands län finns 11 gratis, allmänna boulebanor utomhus i 5 kommuner. Flest banor finns i Östersund, Härjedalen, Ragunda. Alla har grusunderlag där underlaget är angivet.</p>
 <p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
 <h2>Kommuner i Jämtlands län</h2>
 <p class="near"><a href="/boulebanor/bracke/">Bräcke</a><a href="/boulebanor/harjedalen/">Härjedalen</a><a href="/boulebanor/ragunda/">Ragunda</a><a href="/boulebanor/are/">Åre</a><a href="/boulebanor/ostersund/">Östersund</a></p>
 <h2>Banorna i Jämtlands län</h2>
 <ol class="courts">
-<li id="osm-742471030">
+<li id="osm-742471030" data-lat="62.994833" data-lng="15.140572">
 <h3>Boulebana i Bräcke</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>62.994833, 15.140572</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/742471030" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-742471030">Visa på kartan</a>
 </li>
-<li id="osm-11704046706">
+<li id="osm-11704046706" data-lat="62.394724" data-lng="13.524332">
 <h3>Boulebana i Härjedalen</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>62.394724, 13.524332</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/11704046706" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-11704046706">Visa på kartan</a>
 </li>
-<li id="osm-965965816">
+<li id="osm-965965816" data-lat="62.441437" data-lng="12.667964">
 <h3>Boulebana i Härjedalen</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>62.441437, 12.667964</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/965965816" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-965965816">Visa på kartan</a>
 </li>
-<li id="osm-1087674584">
+<li id="osm-1087674584" data-lat="63.024207" data-lng="16.631735">
 <h3>Boulebana i Ragunda</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>63.024207, 16.631735</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1087674584" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-1087674584">Visa på kartan</a>
 </li>
-<li id="osm-13043428363">
+<li id="osm-13043428363" data-lat="63.166883" data-lng="15.593961">
 <h3>Boulebana i Ragunda</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>63.166883, 15.593961</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/13043428363" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-13043428363">Visa på kartan</a>
 </li>
-<li id="osm-1529862670">
+<li id="osm-1529862670" data-lat="63.344894" data-lng="13.468455">
 <h3>Boulebana i Åre</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>63.344894, 13.468455</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1529862670" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-1529862670">Visa på kartan</a>
 </li>
-<li id="osm-105882749">
+<li id="osm-105882749" data-lat="63.167304" data-lng="14.59781">
 <h3>Boulebana i Östersund</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>63.167304, 14.59781</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/105882749" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-105882749">Visa på kartan</a>
 </li>
-<li id="osm-1408233105">
+<li id="osm-1408233105" data-lat="63.175497" data-lng="14.675608">
 <h3>Boulebana i Östersund</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>63.175497, 14.675608</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1408233105" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-1408233105">Visa på kartan</a>
 </li>
-<li id="osm-518743798">
+<li id="osm-518743798" data-lat="63.147571" data-lng="14.699685">
 <h3>Boulebana i Östersund</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>63.147571, 14.699685</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/518743798" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-518743798">Visa på kartan</a>
 </li>
-<li id="osm-320312309">
+<li id="osm-320312309" data-lat="62.034163" data-lng="14.371788">
 <h3>Bouleparken</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>62.034163, 14.371788</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/320312309" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-320312309">Visa på kartan</a>
 </li>
-<li id="osm-359756158">
+<li id="osm-359756158" data-lat="63.181163" data-lng="14.662475">
 <h3>Lövberga Boulebana</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>63.181163, 14.662475</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/359756158" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-359756158">Visa på kartan</a>

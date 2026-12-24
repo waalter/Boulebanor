@@ -71,6 +71,16 @@ a.map:hover{filter:brightness(.97)}
 .foot a{font-weight:700;text-underline-offset:2px}
 a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 </style>
+<link rel="stylesheet" href="/lib/leaflet.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.Default.css">
+<link rel="stylesheet" href="/lib/maplibre-gl.css">
+<link rel="stylesheet" href="/lib/local-map.css">
+<script defer src="/lib/leaflet.js"></script>
+<script defer src="/lib/leaflet.markercluster.js"></script>
+<script defer src="/lib/maplibre-gl.js"></script>
+<script defer src="/lib/leaflet-maplibre-gl.js"></script>
+<script defer src="/lib/local-map.js"></script>
 </head>
 <body>
 <div class="wrap">
@@ -82,94 +92,99 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <main>
 <h1>Boulebanor i Värmlands län</h1>
 
+<dialog open id="local-map" aria-label="Karta över banor i Värmlands län">
+<div class="map-bar"><strong>17 banor</strong><button type="button" aria-expanded="false" aria-controls="map-view" hidden>Visa karta i helskärm</button></div>
+<div id="map-view" hidden></div>
+<p role="status">Se banor och koordinater i listan nedan.</p>
+</dialog>
 <p class="aeo">I Värmlands län finns 17 gratis, allmänna boulebanor utomhus i 9 kommuner. Flest banor finns i Karlstad, Forshaga, Hagfors. Alla har grusunderlag där underlaget är angivet.</p>
 <p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
 <h2>Kommuner i Värmlands län</h2>
 <p class="near"><a href="/boulebanor/forshaga/">Forshaga</a><a href="/boulebanor/hagfors/">Hagfors</a><a href="/boulebanor/hammaro/">Hammarö</a><a href="/boulebanor/karlstad/">Karlstad</a><a href="/boulebanor/kristinehamn/">Kristinehamn</a><a href="/boulebanor/munkfors/">Munkfors</a><a href="/boulebanor/storfors/">Storfors</a><a href="/boulebanor/torsby/">Torsby</a><a href="/boulebanor/arjang/">Årjäng</a></p>
 <h2>Banorna i Värmlands län</h2>
 <ol class="courts">
-<li id="osm-1191372494">
+<li id="osm-1191372494" data-lat="59.528156" data-lng="13.487023">
 <h3>Boulebana i Forshaga</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>59.528156, 13.487023</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1191372494" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-1191372494">Visa på kartan</a>
 </li>
-<li id="osm-653345676">
+<li id="osm-653345676" data-lat="59.519761" data-lng="13.459676">
 <h3>Boulebana i Forshaga</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>59.519761, 13.459676</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/653345676" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-653345676">Visa på kartan</a>
 </li>
-<li id="osm-655585283">
+<li id="osm-655585283" data-lat="59.532239" data-lng="13.488514">
 <h3>Boulebana i Forshaga</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>59.532239, 13.488514</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/655585283" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-655585283">Visa på kartan</a>
 </li>
-<li id="osm-1193182663">
+<li id="osm-1193182663" data-lat="60.03123" data-lng="13.667806">
 <h3>Boulebana i Hagfors</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>60.03123, 13.667806</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1193182663" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-1193182663">Visa på kartan</a>
 </li>
-<li id="osm-608725080">
+<li id="osm-608725080" data-lat="60.169139" data-lng="13.484897">
 <h3>Boulebana i Hagfors</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>60.169139, 13.484897</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/608725080" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-608725080">Visa på kartan</a>
 </li>
-<li id="osm-614596246">
+<li id="osm-614596246" data-lat="59.327027" data-lng="13.471068">
 <h3>Boulebana i Hammarö</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>59.327027, 13.471068</dd><dt>Underlag</dt><dd>Grus</dd><dt>Antal banor</dt><dd>2</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/614596246" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-614596246">Visa på kartan</a>
 </li>
-<li id="osm-1119415608">
+<li id="osm-1119415608" data-lat="59.415735" data-lng="13.668775">
 <h3>Boulebana i Karlstad</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>59.415735, 13.668775</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1119415608" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-1119415608">Visa på kartan</a>
 </li>
-<li id="osm-1167081374">
+<li id="osm-1167081374" data-lat="59.394244" data-lng="13.195079">
 <h3>Boulebana i Karlstad</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>59.394244, 13.195079</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1167081374" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-1167081374">Visa på kartan</a>
 </li>
-<li id="osm-1205568291">
+<li id="osm-1205568291" data-lat="59.608726" data-lng="13.719213">
 <h3>Boulebana i Karlstad</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>59.608726, 13.719213</dd><dt>Underlag</dt><dd>Grus</dd><dt>Antal banor</dt><dd>6</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1205568291" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-1205568291">Visa på kartan</a>
 </li>
-<li id="osm-232458527">
+<li id="osm-232458527" data-lat="59.388174" data-lng="13.533172">
 <h3>Boulebana i Karlstad</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>59.388174, 13.533172</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/232458527" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-232458527">Visa på kartan</a>
 </li>
-<li id="osm-614212033">
+<li id="osm-614212033" data-lat="59.368899" data-lng="13.487381">
 <h3>Boulebana i Karlstad</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>59.368899, 13.487381</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/614212033" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-614212033">Visa på kartan</a>
 </li>
-<li id="osm-734387399">
+<li id="osm-734387399" data-lat="59.386207" data-lng="13.856635">
 <h3>Boulebana i Karlstad</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>59.386207, 13.856635</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/734387399" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-734387399">Visa på kartan</a>
 </li>
-<li id="osm-536328550">
+<li id="osm-536328550" data-lat="59.532627" data-lng="14.274611">
 <h3>Boulebana i Storfors</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>59.532627, 14.274611</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/536328550" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-536328550">Visa på kartan</a>
 </li>
-<li id="osm-1176472298">
+<li id="osm-1176472298" data-lat="59.390082" data-lng="12.137677">
 <h3>Boulebana i Årjäng</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>59.390082, 12.137677</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1176472298" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-1176472298">Visa på kartan</a>
 </li>
-<li id="forenings-och-konferenscenter-boulebana">
+<li id="forenings-och-konferenscenter-boulebana" data-lat="59.835681" data-lng="13.546729">
 <h3>Förenings- och konferenscenter – boulebana</h3>
 <p class="addr">Kapellvägen 26</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.835681, 13.546729</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.munkfors.se/uppleva-och-gora/fritid-och-idrott/hallar-och-idrottsanlaggningar/boulebanor/" rel="noopener noreferrer">munkfors.se</a></dd></dl>
 <a class="map" href="/?bana=munkfors%2Fforenings-och-konferenscenter-boulebana">Visa på kartan</a>
 </li>
-<li id="osm-5769769757">
+<li id="osm-5769769757" data-lat="59.097732" data-lng="14.271329">
 <h3>Skottlanda Boulebana</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>59.097732, 14.271329</dd><dt>Underlag</dt><dd>Grus</dd><dt>Antal banor</dt><dd>2</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/5769769757" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-5769769757">Visa på kartan</a>
 </li>
-<li id="torsby-skidtunnel-sportcenter-boulebana">
+<li id="torsby-skidtunnel-sportcenter-boulebana" data-lat="60.14802" data-lng="12.993189">
 <h3>Torsby Skidtunnel &amp; Sportcenter – boulebana</h3>
 <p class="addr">Sportcenter</p>
 <dl class="meta"><dt>Koordinater</dt><dd>60.14802, 12.993189</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://torsby.se/upplevagora/idrottmotionochfriluftsliv.4.39f7460415485c9fa0f90d.html" rel="noopener noreferrer">torsby.se</a></dd></dl>

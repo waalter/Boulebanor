@@ -71,6 +71,16 @@ a.map:hover{filter:brightness(.97)}
 .foot a{font-weight:700;text-underline-offset:2px}
 a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 </style>
+<link rel="stylesheet" href="/lib/leaflet.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.Default.css">
+<link rel="stylesheet" href="/lib/maplibre-gl.css">
+<link rel="stylesheet" href="/lib/local-map.css">
+<script defer src="/lib/leaflet.js"></script>
+<script defer src="/lib/leaflet.markercluster.js"></script>
+<script defer src="/lib/maplibre-gl.js"></script>
+<script defer src="/lib/leaflet-maplibre-gl.js"></script>
+<script defer src="/lib/local-map.js"></script>
 </head>
 <body>
 <div class="wrap">
@@ -82,79 +92,84 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <main>
 <h1>Boulebanor i Lund</h1>
 <p class="sub">Skåne län. Samlingssida för orterna i kommunen.</p>
+<dialog open id="local-map" aria-label="Karta över banor i Lund">
+<div class="map-bar"><strong>12 banor</strong><button type="button" aria-expanded="false" aria-controls="map-view" hidden>Visa karta i helskärm</button></div>
+<div id="map-view" hidden></div>
+<p role="status">Se banor och koordinater i listan nedan.</p>
+</dialog>
 <p class="aeo">I kommunen Lund finns 12 gratis, allmänna boulebanor utomhus. Banorna ligger bland annat i Dalby, Revinge, Stångby, Södra Sandby. Alla har grusunderlag där underlaget är angivet.</p>
 <p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
 <h2>Orter i kommunen Lund</h2>
 <p class="near"><a href="/boulebanor/dalby/">Dalby</a><a href="/boulebanor/revinge/">Revinge</a><a href="/boulebanor/stangby/">Stångby</a><a href="/boulebanor/sodra-sandby/">Södra Sandby</a></p>
 <h2>Banorna i Lund</h2>
 <ol class="courts">
-<li id="osm-1051455581">
+<li id="osm-1051455581" data-lat="55.714939" data-lng="13.347647">
 <h3>Boulebana i Lund</h3>
 <p class="addr">Lomma</p>
 <dl class="meta"><dt>Koordinater</dt><dd>55.714939, 13.347647</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1051455581" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=lomma%2Fosm-1051455581">Visa på kartan</a>
 </li>
-<li id="osm-1161028924">
+<li id="osm-1161028924" data-lat="55.70228" data-lng="13.229927">
 <h3>Boulebana i Lund</h3>
 <p class="addr">Lomma</p>
 <dl class="meta"><dt>Koordinater</dt><dd>55.70228, 13.229927</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1161028924" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=lomma%2Fosm-1161028924">Visa på kartan</a>
 </li>
-<li id="osm-1267115583">
+<li id="osm-1267115583" data-lat="55.719911" data-lng="13.191176">
 <h3>Boulebana i Lund</h3>
 <p class="addr">Lomma</p>
 <dl class="meta"><dt>Koordinater</dt><dd>55.719911, 13.191176</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1267115583" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=lomma%2Fosm-1267115583">Visa på kartan</a>
 </li>
-<li id="osm-1300359266">
+<li id="osm-1300359266" data-lat="55.752054" data-lng="13.196383">
 <h3>Boulebana i Lund</h3>
 <p class="addr">Lomma</p>
 <dl class="meta"><dt>Koordinater</dt><dd>55.752054, 13.196383</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1300359266" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=lomma%2Fosm-1300359266">Visa på kartan</a>
 </li>
-<li id="osm-1313153634">
+<li id="osm-1313153634" data-lat="55.670632" data-lng="13.339722">
 <h3>Boulebana i Lund</h3>
 <p class="addr">Lomma</p>
 <dl class="meta"><dt>Koordinater</dt><dd>55.670632, 13.339722</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1313153634" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=lomma%2Fosm-1313153634">Visa på kartan</a>
 </li>
-<li id="osm-1353980438">
+<li id="osm-1353980438" data-lat="55.718503" data-lng="13.193234">
 <h3>Boulebana i Lund</h3>
 <p class="addr">Lomma</p>
 <dl class="meta"><dt>Koordinater</dt><dd>55.718503, 13.193234</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1353980438" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=lomma%2Fosm-1353980438">Visa på kartan</a>
 </li>
-<li id="osm-152122894">
+<li id="osm-152122894" data-lat="55.725589" data-lng="13.175326">
 <h3>Boulebana i Lund</h3>
 <p class="addr">Lomma</p>
 <dl class="meta"><dt>Koordinater</dt><dd>55.725589, 13.175326</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/152122894" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=lomma%2Fosm-152122894">Visa på kartan</a>
 </li>
-<li id="osm-339999021">
+<li id="osm-339999021" data-lat="55.703837" data-lng="13.18478">
 <h3>Boulebana i Lund</h3>
 <p class="addr">Lomma</p>
 <dl class="meta"><dt>Koordinater</dt><dd>55.703837, 13.18478</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/339999021" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=lomma%2Fosm-339999021">Visa på kartan</a>
 </li>
-<li id="osm-38382261">
+<li id="osm-38382261" data-lat="55.723784" data-lng="13.207102">
 <h3>Boulebana i Lund</h3>
 <p class="addr">Lomma</p>
 <dl class="meta"><dt>Koordinater</dt><dd>55.723784, 13.207102</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/38382261" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=lomma%2Fosm-38382261">Visa på kartan</a>
 </li>
-<li id="osm-398073388">
+<li id="osm-398073388" data-lat="55.701183" data-lng="13.168285">
 <h3>Boulebana i Lund</h3>
 <p class="addr">Lomma</p>
 <dl class="meta"><dt>Koordinater</dt><dd>55.701183, 13.168285</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/398073388" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=lomma%2Fosm-398073388">Visa på kartan</a>
 </li>
-<li id="osm-575518257">
+<li id="osm-575518257" data-lat="55.713027" data-lng="13.240063">
 <h3>Boulebana i Lund</h3>
 <p class="addr">Lomma</p>
 <dl class="meta"><dt>Koordinater</dt><dd>55.713027, 13.240063</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/575518257" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=lomma%2Fosm-575518257">Visa på kartan</a>
 </li>
-<li id="osm-182384144">
+<li id="osm-182384144" data-lat="55.725737" data-lng="13.455546">
 <h3>Boulebana i Lund</h3>
 <p class="addr">Sjöbo</p>
 <dl class="meta"><dt>Koordinater</dt><dd>55.725737, 13.455546</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/182384144" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>

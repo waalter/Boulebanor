@@ -71,6 +71,16 @@ a.map:hover{filter:brightness(.97)}
 .foot a{font-weight:700;text-underline-offset:2px}
 a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 </style>
+<link rel="stylesheet" href="/lib/leaflet.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.Default.css">
+<link rel="stylesheet" href="/lib/maplibre-gl.css">
+<link rel="stylesheet" href="/lib/local-map.css">
+<script defer src="/lib/leaflet.js"></script>
+<script defer src="/lib/leaflet.markercluster.js"></script>
+<script defer src="/lib/maplibre-gl.js"></script>
+<script defer src="/lib/leaflet-maplibre-gl.js"></script>
+<script defer src="/lib/local-map.js"></script>
 </head>
 <body>
 <div class="wrap">
@@ -82,48 +92,53 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <main>
 <h1>Boulebanor i Skövde</h1>
 <p class="sub">Västra Götalands län. Samlingssida för orterna i kommunen.</p>
+<dialog open id="local-map" aria-label="Karta över banor i Skövde">
+<div class="map-bar"><strong>8 banor</strong><button type="button" aria-expanded="false" aria-controls="map-view" hidden>Visa karta i helskärm</button></div>
+<div id="map-view" hidden></div>
+<p role="status">Se banor och koordinater i listan nedan.</p>
+</dialog>
 <p class="aeo">I kommunen Skövde finns 8 gratis, allmänna boulebanor utomhus. Banorna ligger bland annat i Skultorp. Alla har grusunderlag där underlaget är angivet.</p>
 <p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
 <h2>Orter i kommunen Skövde</h2>
 <p class="near"><a href="/boulebanor/skultorp/">Skultorp</a></p>
 <h2>Banorna i Skövde</h2>
 <ol class="courts">
-<li id="osm-1003226048">
+<li id="osm-1003226048" data-lat="58.389525" data-lng="13.826927">
 <h3>Boulebana i Skövde</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>58.389525, 13.826927</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1003226048" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-1003226048">Visa på kartan</a>
 </li>
-<li id="osm-1067960130">
+<li id="osm-1067960130" data-lat="58.399162" data-lng="13.839613">
 <h3>Boulebana i Skövde</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>58.399162, 13.839613</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1067960130" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-1067960130">Visa på kartan</a>
 </li>
-<li id="osm-169121273">
+<li id="osm-169121273" data-lat="58.36224" data-lng="13.786664">
 <h3>Boulebana i Skövde</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>58.36224, 13.786664</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/169121273" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-169121273">Visa på kartan</a>
 </li>
-<li id="osm-5790701339">
+<li id="osm-5790701339" data-lat="58.343625" data-lng="13.825072">
 <h3>Boulebana i Skövde</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>58.343625, 13.825072</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/5790701339" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-5790701339">Visa på kartan</a>
 </li>
-<li id="osm-724531291">
+<li id="osm-724531291" data-lat="58.33526" data-lng="13.986233">
 <h3>Boulebana i Skövde</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>58.33526, 13.986233</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/724531291" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-724531291">Visa på kartan</a>
 </li>
-<li id="osm-841380380">
+<li id="osm-841380380" data-lat="58.40181" data-lng="13.845763">
 <h3>Boulebana i Skövde</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>58.40181, 13.845763</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/841380380" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-841380380">Visa på kartan</a>
 </li>
-<li id="osm-841723152">
+<li id="osm-841723152" data-lat="58.404369" data-lng="13.846075">
 <h3>Boulebana i Skövde</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>58.404369, 13.846075</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/841723152" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-841723152">Visa på kartan</a>
 </li>
-<li id="osm-875268141">
+<li id="osm-875268141" data-lat="58.413631" data-lng="13.899891">
 <h3>Boulebana i Skövde</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>58.413631, 13.899891</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/875268141" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-875268141">Visa på kartan</a>

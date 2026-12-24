@@ -71,6 +71,16 @@ a.map:hover{filter:brightness(.97)}
 .foot a{font-weight:700;text-underline-offset:2px}
 a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 </style>
+<link rel="stylesheet" href="/lib/leaflet.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.Default.css">
+<link rel="stylesheet" href="/lib/maplibre-gl.css">
+<link rel="stylesheet" href="/lib/local-map.css">
+<script defer src="/lib/leaflet.js"></script>
+<script defer src="/lib/leaflet.markercluster.js"></script>
+<script defer src="/lib/maplibre-gl.js"></script>
+<script defer src="/lib/leaflet-maplibre-gl.js"></script>
+<script defer src="/lib/local-map.js"></script>
 </head>
 <body>
 <div class="wrap">
@@ -82,30 +92,35 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <main>
 <h1>Boulebanor i Sollentuna</h1>
 <p class="sub">Orten och kommunen Sollentuna, Stockholms län.</p>
+<dialog open id="local-map" aria-label="Karta över banor i Sollentuna">
+<div class="map-bar"><strong>4 banor</strong><button type="button" aria-expanded="false" aria-controls="map-view" hidden>Visa karta i helskärm</button></div>
+<div id="map-view" hidden></div>
+<p role="status">Se banor och koordinater i listan nedan.</p>
+</dialog>
 <p class="aeo">I Sollentuna finns 4 gratis, allmänna boulebanor utomhus. Sidan gäller både orten och kommunen Sollentuna. Banor finns bland annat vid Annerovägen, Häggvikstunneln, Prästgårdsvägen. Alla har grusunderlag där underlaget är angivet.</p>
 <p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
 
 <h2>Banorna i Sollentuna</h2>
 <ol class="courts">
-<li id="osm-490582062">
+<li id="osm-490582062" data-lat="59.484959" data-lng="17.93855">
 <h3>Boulebana vid Annerovägen</h3>
 <p class="addr">Annerovägen</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.484959, 17.93855</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/490582062" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=sollentuna%2Fosm-490582062">Visa på kartan</a>
 </li>
-<li id="osm-822949333">
+<li id="osm-822949333" data-lat="59.444265" data-lng="17.93669">
 <h3>Boulebana vid Häggvikstunneln</h3>
 <p class="addr">Häggvikstunneln</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.444265, 17.93669</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/822949333" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=sollentuna%2Fosm-822949333">Visa på kartan</a>
 </li>
-<li id="osm-734429270">
+<li id="osm-734429270" data-lat="59.465547" data-lng="17.91601">
 <h3>Boulebana vid Prästgårdsvägen</h3>
 <p class="addr">Prästgårdsvägen</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.465547, 17.91601</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/734429270" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=sollentuna%2Fosm-734429270">Visa på kartan</a>
 </li>
-<li id="edsbergs-sportfalt-boulebana">
+<li id="edsbergs-sportfalt-boulebana" data-lat="59.450455" data-lng="17.968372">
 <h3>Edsbergs sportfält – boulebana</h3>
 <p class="addr">Edsberg</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.450455, 17.968372</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.sollentuna.se/boule" rel="noopener noreferrer">Kommun</a></dd></dl>

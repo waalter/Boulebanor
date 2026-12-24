@@ -71,6 +71,16 @@ a.map:hover{filter:brightness(.97)}
 .foot a{font-weight:700;text-underline-offset:2px}
 a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 </style>
+<link rel="stylesheet" href="/lib/leaflet.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.Default.css">
+<link rel="stylesheet" href="/lib/maplibre-gl.css">
+<link rel="stylesheet" href="/lib/local-map.css">
+<script defer src="/lib/leaflet.js"></script>
+<script defer src="/lib/leaflet.markercluster.js"></script>
+<script defer src="/lib/maplibre-gl.js"></script>
+<script defer src="/lib/leaflet-maplibre-gl.js"></script>
+<script defer src="/lib/local-map.js"></script>
 </head>
 <body>
 <div class="wrap">
@@ -82,54 +92,59 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <main>
 <h1>Boulebanor i Huddinge</h1>
 <p class="sub">Orten och kommunen Huddinge, Stockholms län.</p>
+<dialog open id="local-map" aria-label="Karta över banor i Huddinge">
+<div class="map-bar"><strong>8 banor</strong><button type="button" aria-expanded="false" aria-controls="map-view" hidden>Visa karta i helskärm</button></div>
+<div id="map-view" hidden></div>
+<p role="status">Se banor och koordinater i listan nedan.</p>
+</dialog>
 <p class="aeo">I Huddinge finns 8 gratis, allmänna boulebanor utomhus. Sidan gäller både orten och kommunen Huddinge. Banor finns bland annat vid Salem, Stockholm, Alkärrsstråket. Alla har grusunderlag där underlaget är angivet.</p>
 <p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
 
 <h2>Banorna i Huddinge</h2>
 <ol class="courts">
-<li id="osm-128979698">
+<li id="osm-128979698" data-lat="59.24695" data-lng="17.880107">
 <h3>Boulebana i Huddinge</h3>
 <p class="addr">Salem</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.24695, 17.880107</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/128979698" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=salem%2Fosm-128979698">Visa på kartan</a>
 </li>
-<li id="osm-95422996">
+<li id="osm-95422996" data-lat="59.277817" data-lng="17.95295">
 <h3>Boulebana nära Alkärrsstråket</h3>
 <p class="addr">Alkärrsstråket · Stockholm</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.277817, 17.95295</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/95422996" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=stockholm%2Fosm-95422996">Visa på kartan</a>
 </li>
-<li id="osm-363039035">
+<li id="osm-363039035" data-lat="59.219056" data-lng="18.155953">
 <h3>Boulebana vid Duettvägen</h3>
 <p class="addr">Duettvägen · Haninge</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.219056, 18.155953</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/363039035" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=haninge%2Fosm-363039035">Visa på kartan</a>
 </li>
-<li id="osm-6951500985">
+<li id="osm-6951500985" data-lat="59.172387" data-lng="18.064028">
 <h3>Boulebana vid Granbyvägen</h3>
 <p class="addr">Granbyvägen · Haninge</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.172387, 18.064028</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/6951500985" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=haninge%2Fosm-6951500985">Visa på kartan</a>
 </li>
-<li id="osm-369319863">
+<li id="osm-369319863" data-lat="59.22087" data-lng="18.143062">
 <h3>Boulebana vid Loftvägen</h3>
 <p class="addr">Loftvägen · Haninge</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.22087, 18.143062</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/369319863" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=haninge%2Fosm-369319863">Visa på kartan</a>
 </li>
-<li id="osm-1430043920">
+<li id="osm-1430043920" data-lat="59.242129" data-lng="17.996619">
 <h3>Boulebana vid Simhallsgången</h3>
 <p class="addr">Simhallsgången · Stockholm</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.242129, 17.996619</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1430043920" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=stockholm%2Fosm-1430043920">Visa på kartan</a>
 </li>
-<li id="osm-1018486482">
+<li id="osm-1018486482" data-lat="59.200704" data-lng="18.020583">
 <h3>Boulebana vid Sundby gårdsväg</h3>
 <p class="addr">Sundby gårdsväg · Haninge</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.200704, 18.020583</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1018486482" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=haninge%2Fosm-1018486482">Visa på kartan</a>
 </li>
-<li id="osm-497932961">
+<li id="osm-497932961" data-lat="59.22399" data-lng="18.148826">
 <h3>Boulebana vid Östra gymnasiet</h3>
 <p class="addr">Östra gymnasiet · Haninge</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.22399, 18.148826</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/497932961" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>

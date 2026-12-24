@@ -71,6 +71,16 @@ a.map:hover{filter:brightness(.97)}
 .foot a{font-weight:700;text-underline-offset:2px}
 a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 </style>
+<link rel="stylesheet" href="/lib/leaflet.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.Default.css">
+<link rel="stylesheet" href="/lib/maplibre-gl.css">
+<link rel="stylesheet" href="/lib/local-map.css">
+<script defer src="/lib/leaflet.js"></script>
+<script defer src="/lib/leaflet.markercluster.js"></script>
+<script defer src="/lib/maplibre-gl.js"></script>
+<script defer src="/lib/leaflet-maplibre-gl.js"></script>
+<script defer src="/lib/local-map.js"></script>
 </head>
 <body>
 <div class="wrap">
@@ -82,69 +92,74 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <main>
 <h1>Boulebanor i Kronobergs län</h1>
 
+<dialog open id="local-map" aria-label="Karta över banor i Kronobergs län">
+<div class="map-bar"><strong>12 banor</strong><button type="button" aria-expanded="false" aria-controls="map-view" hidden>Visa karta i helskärm</button></div>
+<div id="map-view" hidden></div>
+<p role="status">Se banor och koordinater i listan nedan.</p>
+</dialog>
 <p class="aeo">I Kronobergs län finns 12 gratis, allmänna boulebanor utomhus i 6 kommuner. Flest banor finns i Växjö, Ljungby, Tingsryd. Alla har grusunderlag där underlaget är angivet.</p>
 <p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
 <h2>Kommuner i Kronobergs län</h2>
 <p class="near"><a href="/boulebanor/alvesta/">Alvesta</a><a href="/boulebanor/ljungby/">Ljungby</a><a href="/boulebanor/tingsryd/">Tingsryd</a><a href="/boulebanor/uppvidinge/">Uppvidinge</a><a href="/boulebanor/vaxjo/">Växjö</a><a href="/boulebanor/almhult/">Älmhult</a></p>
 <h2>Banorna i Kronobergs län</h2>
 <ol class="courts">
-<li id="osm-171791072">
+<li id="osm-171791072" data-lat="56.959962" data-lng="14.63887">
 <h3>Boulebana i Alvesta</h3>
 <p class="addr">Växjö</p>
 <dl class="meta"><dt>Koordinater</dt><dd>56.959962, 14.63887</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/171791072" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=vaxjo%2Fosm-171791072">Visa på kartan</a>
 </li>
-<li id="osm-417638694">
+<li id="osm-417638694" data-lat="56.832579" data-lng="13.931468">
 <h3>Boulebana i Ljungby</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>56.832579, 13.931468</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/417638694" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-417638694">Visa på kartan</a>
 </li>
-<li id="osm-419844001">
+<li id="osm-419844001" data-lat="56.841075" data-lng="13.952073">
 <h3>Boulebana i Ljungby</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>56.841075, 13.952073</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/419844001" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-419844001">Visa på kartan</a>
 </li>
-<li id="osm-1304336406">
+<li id="osm-1304336406" data-lat="56.543671" data-lng="14.805884">
 <h3>Boulebana i Tingsryd</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>56.543671, 14.805884</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1304336406" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-1304336406">Visa på kartan</a>
 </li>
-<li id="osm-454643734">
+<li id="osm-454643734" data-lat="56.586129" data-lng="14.696015">
 <h3>Boulebana i Tingsryd</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>56.586129, 14.696015</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/454643734" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-454643734">Visa på kartan</a>
 </li>
-<li id="osm-1433618121">
+<li id="osm-1433618121" data-lat="56.977218" data-lng="15.644752">
 <h3>Boulebana i Uppvidinge</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>56.977218, 15.644752</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1433618121" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-1433618121">Visa på kartan</a>
 </li>
-<li id="osm-633995825">
+<li id="osm-633995825" data-lat="56.948962" data-lng="15.790176">
 <h3>Boulebana i Uppvidinge</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>56.948962, 15.790176</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/633995825" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-633995825">Visa på kartan</a>
 </li>
-<li id="osm-183267830">
+<li id="osm-183267830" data-lat="56.83912" data-lng="14.797446">
 <h3>Boulebana i Växjö</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>56.83912, 14.797446</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/183267830" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=vaxjo%2Fosm-183267830">Visa på kartan</a>
 </li>
-<li id="osm-540197733">
+<li id="osm-540197733" data-lat="56.927807" data-lng="14.811653">
 <h3>Boulebana i Växjö</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>56.927807, 14.811653</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/540197733" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=vaxjo%2Fosm-540197733">Visa på kartan</a>
 </li>
-<li id="osm-799590222">
+<li id="osm-799590222" data-lat="56.912478" data-lng="14.784115">
 <h3>Boulebana i Växjö</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>56.912478, 14.784115</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/799590222" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=vaxjo%2Fosm-799590222">Visa på kartan</a>
 </li>
-<li id="osm-1528893010">
+<li id="osm-1528893010" data-lat="56.551336" data-lng="14.139672">
 <h3>Boulebana i Älmhult</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>56.551336, 14.139672</dd><dt>Underlag</dt><dd>Grus</dd><dt>Antal banor</dt><dd>2</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1528893010" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-1528893010">Visa på kartan</a>
 </li>
-<li id="boulehallen-arenastaden-utomhus">
+<li id="boulehallen-arenastaden-utomhus" data-lat="56.879013" data-lng="14.77716">
 <h3>Boulehallen Arenastaden – utomhus</h3>
 <p class="addr">Bollgatan, Arenastaden</p>
 <dl class="meta"><dt>Koordinater</dt><dd>56.879013, 14.77716</dd><dt>Underlag</dt><dd>Grus</dd><dt>Antal banor</dt><dd>16</dd><dt>Källa</dt><dd><a href="https://www.vaxjo.se/sidor/se-och-gora/idrottsanlaggningar/arenastaden/boulehallen.html" rel="noopener noreferrer">Kommun</a></dd></dl>

@@ -71,6 +71,16 @@ a.map:hover{filter:brightness(.97)}
 .foot a{font-weight:700;text-underline-offset:2px}
 a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 </style>
+<link rel="stylesheet" href="/lib/leaflet.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.Default.css">
+<link rel="stylesheet" href="/lib/maplibre-gl.css">
+<link rel="stylesheet" href="/lib/local-map.css">
+<script defer src="/lib/leaflet.js"></script>
+<script defer src="/lib/leaflet.markercluster.js"></script>
+<script defer src="/lib/maplibre-gl.js"></script>
+<script defer src="/lib/leaflet-maplibre-gl.js"></script>
+<script defer src="/lib/local-map.js"></script>
 </head>
 <body>
 <div class="wrap">
@@ -82,150 +92,155 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <main>
 <h1>Boulebanor i Örebro län</h1>
 
+<dialog open id="local-map" aria-label="Karta över banor i Örebro län">
+<div class="map-bar"><strong>26 banor</strong><button type="button" aria-expanded="false" aria-controls="map-view" hidden>Visa karta i helskärm</button></div>
+<div id="map-view" hidden></div>
+<p role="status">Se banor och koordinater i listan nedan.</p>
+</dialog>
 <p class="aeo">I Örebro län finns 26 gratis, allmänna boulebanor utomhus i 10 kommuner. Flest banor finns i Örebro, Degerfors, Hällefors. Alla har grusunderlag där underlaget är angivet.</p>
 <p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
 <h2>Kommuner i Örebro län</h2>
 <p class="near"><a href="/boulebanor/askersund/">Askersund</a><a href="/boulebanor/degerfors/">Degerfors</a><a href="/boulebanor/hallsberg/">Hallsberg</a><a href="/boulebanor/hallefors/">Hällefors</a><a href="/boulebanor/karlskoga/">Karlskoga</a><a href="/boulebanor/kumla/">Kumla</a><a href="/boulebanor/lekeberg/">Lekeberg</a><a href="/boulebanor/ljusnarsberg/">Ljusnarsberg</a><a href="/boulebanor/nora/">Nora</a><a href="/boulebanor/orebro/">Örebro</a></p>
 <h2>Banorna i Örebro län</h2>
 <ol class="courts">
-<li id="osm-962822830">
+<li id="osm-962822830" data-lat="58.876839" data-lng="14.904783">
 <h3>Boulebana i Askersund</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>58.876839, 14.904783</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/962822830" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-962822830">Visa på kartan</a>
 </li>
-<li id="osm-721671137">
+<li id="osm-721671137" data-lat="59.251952" data-lng="14.458347">
 <h3>Boulebana i Degerfors</h3>
 <p class="addr">Lekeberg</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.251952, 14.458347</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/721671137" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=lekeberg%2Fosm-721671137">Visa på kartan</a>
 </li>
-<li id="osm-9596984443">
+<li id="osm-9596984443" data-lat="59.235948" data-lng="14.438679">
 <h3>Boulebana i Degerfors</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>59.235948, 14.438679</dd><dt>Underlag</dt><dd>Grus</dd><dt>Antal banor</dt><dd>2</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/9596984443" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-9596984443">Visa på kartan</a>
 </li>
-<li id="osm-1281995543">
+<li id="osm-1281995543" data-lat="59.603943" data-lng="14.480803">
 <h3>Boulebana i Hällefors</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>59.603943, 14.480803</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1281995543" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-1281995543">Visa på kartan</a>
 </li>
-<li id="osm-8558289451">
+<li id="osm-8558289451" data-lat="59.785361" data-lng="14.528938">
 <h3>Boulebana i Hällefors</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>59.785361, 14.528938</dd><dt>Underlag</dt><dd>Grus</dd><dt>Antal banor</dt><dd>5</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/8558289451" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-8558289451">Visa på kartan</a>
 </li>
-<li id="osm-641846143">
+<li id="osm-641846143" data-lat="59.328572" data-lng="14.543024">
 <h3>Boulebana i Karlskoga</h3>
 <p class="addr">Lekeberg</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.328572, 14.543024</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/641846143" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=lekeberg%2Fosm-641846143">Visa på kartan</a>
 </li>
-<li id="osm-698239456">
+<li id="osm-698239456" data-lat="59.320119" data-lng="14.524355">
 <h3>Boulebana i Karlskoga</h3>
 <p class="addr">Lekeberg</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.320119, 14.524355</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/698239456" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=lekeberg%2Fosm-698239456">Visa på kartan</a>
 </li>
-<li id="osm-329253061">
+<li id="osm-329253061" data-lat="59.129585" data-lng="15.137291">
 <h3>Boulebana i Kumla</h3>
 <p class="addr">Hallsberg</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.129585, 15.137291</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/329253061" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=hallsberg%2Fosm-329253061">Visa på kartan</a>
 </li>
-<li id="osm-8582126667">
+<li id="osm-8582126667" data-lat="59.126899" data-lng="15.156607">
 <h3>Boulebana i Kumla</h3>
 <p class="addr">Hallsberg</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.126899, 15.156607</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/8582126667" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=hallsberg%2Fosm-8582126667">Visa på kartan</a>
 </li>
-<li id="osm-1108544729">
+<li id="osm-1108544729" data-lat="59.391641" data-lng="15.242478">
 <h3>Boulebana i Örebro</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>59.391641, 15.242478</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1108544729" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=orebro%2Fosm-1108544729">Visa på kartan</a>
 </li>
-<li id="osm-175796101">
+<li id="osm-175796101" data-lat="59.267571" data-lng="15.176997">
 <h3>Boulebana i Örebro</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>59.267571, 15.176997</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/175796101" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=orebro%2Fosm-175796101">Visa på kartan</a>
 </li>
-<li id="osm-191231372">
+<li id="osm-191231372" data-lat="59.275746" data-lng="15.192617">
 <h3>Boulebana i Örebro</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>59.275746, 15.192617</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/191231372" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=orebro%2Fosm-191231372">Visa på kartan</a>
 </li>
-<li id="osm-364426859">
+<li id="osm-364426859" data-lat="59.346738" data-lng="15.221551">
 <h3>Boulebana i Örebro</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>59.346738, 15.221551</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/364426859" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=orebro%2Fosm-364426859">Visa på kartan</a>
 </li>
-<li id="osm-406460337">
+<li id="osm-406460337" data-lat="59.149275" data-lng="15.479451">
 <h3>Boulebana i Örebro</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>59.149275, 15.479451</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/406460337" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=orebro%2Fosm-406460337">Visa på kartan</a>
 </li>
-<li id="osm-621476168">
+<li id="osm-621476168" data-lat="59.266406" data-lng="15.217834">
 <h3>Boulebana i Örebro</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>59.266406, 15.217834</dd><dt>Underlag</dt><dd>Grus</dd><dt>Antal banor</dt><dd>2</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/621476168" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=orebro%2Fosm-621476168">Visa på kartan</a>
 </li>
-<li id="osm-699349527">
+<li id="osm-699349527" data-lat="59.210062" data-lng="15.505295">
 <h3>Boulebana i Örebro</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>59.210062, 15.505295</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/699349527" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=orebro%2Fosm-699349527">Visa på kartan</a>
 </li>
-<li id="osm-843480570">
+<li id="osm-843480570" data-lat="59.253273" data-lng="15.226956">
 <h3>Boulebana i Örebro</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>59.253273, 15.226956</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/843480570" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=orebro%2Fosm-843480570">Visa på kartan</a>
 </li>
-<li id="karlaparken">
+<li id="karlaparken" data-lat="59.276817" data-lng="15.198299">
 <h3>Karlaparken – boulebana</h3>
 <p class="addr">Karlaparken (Hertig Karls allé) · Västra Mark</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.276817, 15.198299</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.orebro.se/kultur--fritid/natur--parker/parker/karlaparken.html" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=orebro%2Fkarlaparken">Visa på kartan</a>
 </li>
-<li id="oskarsparken">
+<li id="oskarsparken" data-lat="59.270469" data-lng="15.219799">
 <h3>Oskarsparken – boulebana</h3>
 <p class="addr">Oskarsparken · Sörby / centrum</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.270469, 15.219799</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.orebro.se/kultur--fritid/natur--parker/parker/oskarsparken.html" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=orebro%2Foskarsparken">Visa på kartan</a>
 </li>
-<li id="parken-hagen">
+<li id="parken-hagen" data-lat="59.254515" data-lng="15.205807">
 <h3>Parken Hagen – boulebana</h3>
 <p class="addr">Parken Hagen · Ladugårdsängen</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.254515, 15.205807</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.orebro.se/kultur--fritid/natur--parker/parker/parken-hagen.html" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=orebro%2Fparken-hagen">Visa på kartan</a>
 </li>
-<li id="osm-9947265901">
+<li id="osm-9947265901" data-lat="59.862007" data-lng="15.026555">
 <h3>PRO&#39;s Boule-Bana</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>59.862007, 15.026555</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/9947265901" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-9947265901">Visa på kartan</a>
 </li>
-<li id="spontanlekpark-stocksatterskolan-boulebana">
+<li id="spontanlekpark-stocksatterskolan-boulebana" data-lat="59.071129" data-lng="15.088478">
 <h3>Spontanlekpark Stocksätterskolan – boulebana</h3>
 <p class="addr">Stocksätterskolan</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.071129, 15.088478</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.hallsberg.se/kultur-och-fritid/fritid-och-aktiviteter/spontanlekpark.html" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=hallsberg%2Fspontanlekpark-stocksatterskolan-boulebana">Visa på kartan</a>
 </li>
-<li id="strandpromenaden-boulebana">
+<li id="strandpromenaden-boulebana" data-lat="59.517693" data-lng="15.043304">
 <h3>Strandpromenaden – boulebana</h3>
 <p class="addr">Intill Strandpromenaden</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.517693, 15.043304</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.nora.se/uppleva-och-gora/idrott-motion-och-friluftsliv/aktiviteter/" rel="noopener noreferrer">nora.se</a></dd></dl>
 <a class="map" href="/?bana=nora%2Fstrandpromenaden-boulebana">Visa på kartan</a>
 </li>
-<li id="sveaparken">
+<li id="sveaparken" data-lat="59.266006" data-lng="15.214172">
 <h3>Sveaparken – boulebanor</h3>
 <p class="addr">Sveaparken · Eklunda</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.266006, 15.214172</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.orebro.se/kultur--fritid/natur--parker/parker/sveaparken.html" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=orebro%2Fsveaparken">Visa på kartan</a>
 </li>
-<li id="torget-boulebana">
+<li id="torget-boulebana" data-lat="59.174416" data-lng="14.872235">
 <h3>Torget – boulebana</h3>
 <p class="addr">Vid torget · Fjugesta</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.174416, 14.872235</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://lekeberg.se/upplevaochgora/idrottmotionochfriluftsliv/friluftslivochmotion/boule.4.568935a8179fd1f8631258df.html" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=lekeberg%2Ftorget-boulebana">Visa på kartan</a>
 </li>
-<li id="vallakraparken">
+<li id="vallakraparken" data-lat="59.29168" data-lng="15.166534">
 <h3>Vallåkraparken – boulebana</h3>
 <p class="addr">Vallåkraparken · Varberga</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.29168, 15.166534</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.orebro.se/kultur--fritid/natur--parker/parker/vallakraparken.html" rel="noopener noreferrer">Kommun</a></dd></dl>

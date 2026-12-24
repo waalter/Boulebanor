@@ -71,6 +71,16 @@ a.map:hover{filter:brightness(.97)}
 .foot a{font-weight:700;text-underline-offset:2px}
 a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 </style>
+<link rel="stylesheet" href="/lib/leaflet.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.Default.css">
+<link rel="stylesheet" href="/lib/maplibre-gl.css">
+<link rel="stylesheet" href="/lib/local-map.css">
+<script defer src="/lib/leaflet.js"></script>
+<script defer src="/lib/leaflet.markercluster.js"></script>
+<script defer src="/lib/maplibre-gl.js"></script>
+<script defer src="/lib/leaflet-maplibre-gl.js"></script>
+<script defer src="/lib/local-map.js"></script>
 </head>
 <body>
 <div class="wrap">
@@ -82,22 +92,27 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <main>
 <h1>Boulebanor i Tierp</h1>
 <p class="sub">Orten och kommunen Tierp, Uppsala län.</p>
+<dialog open id="local-map" aria-label="Karta över banor i Tierp">
+<div class="map-bar"><strong>3 banor</strong><button type="button" aria-expanded="false" aria-controls="map-view" hidden>Visa karta i helskärm</button></div>
+<div id="map-view" hidden></div>
+<p role="status">Se banor och koordinater i listan nedan.</p>
+</dialog>
 <p class="aeo">I Tierp finns 3 gratis, allmänna boulebanor utomhus. Sidan gäller både orten och kommunen Tierp. Alla har grusunderlag där underlaget är angivet.</p>
 <p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
 
 <h2>Banorna i Tierp</h2>
 <ol class="courts">
-<li id="osm-1419970497">
+<li id="osm-1419970497" data-lat="60.339593" data-lng="17.513054">
 <h3>Boulebana i Tierp</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>60.339593, 17.513054</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1419970497" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-1419970497">Visa på kartan</a>
 </li>
-<li id="osm-1420186410">
+<li id="osm-1420186410" data-lat="60.34969" data-lng="17.511507">
 <h3>Boulebana i Tierp</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>60.34969, 17.511507</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1420186410" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-1420186410">Visa på kartan</a>
 </li>
-<li id="osm-791511081">
+<li id="osm-791511081" data-lat="60.539673" data-lng="17.760289">
 <h3>Boulebana i Tierp</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>60.539673, 17.760289</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/791511081" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-791511081">Visa på kartan</a>

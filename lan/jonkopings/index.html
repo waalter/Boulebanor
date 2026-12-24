@@ -71,6 +71,16 @@ a.map:hover{filter:brightness(.97)}
 .foot a{font-weight:700;text-underline-offset:2px}
 a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 </style>
+<link rel="stylesheet" href="/lib/leaflet.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.Default.css">
+<link rel="stylesheet" href="/lib/maplibre-gl.css">
+<link rel="stylesheet" href="/lib/local-map.css">
+<script defer src="/lib/leaflet.js"></script>
+<script defer src="/lib/leaflet.markercluster.js"></script>
+<script defer src="/lib/maplibre-gl.js"></script>
+<script defer src="/lib/leaflet-maplibre-gl.js"></script>
+<script defer src="/lib/local-map.js"></script>
 </head>
 <body>
 <div class="wrap">
@@ -82,179 +92,184 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <main>
 <h1>Boulebanor i Jönköpings län</h1>
 
+<dialog open id="local-map" aria-label="Karta över banor i Jönköpings län">
+<div class="map-bar"><strong>31 banor</strong><button type="button" aria-expanded="false" aria-controls="map-view" hidden>Visa karta i helskärm</button></div>
+<div id="map-view" hidden></div>
+<p role="status">Se banor och koordinater i listan nedan.</p>
+</dialog>
 <p class="aeo">I Jönköpings län finns 31 gratis, allmänna boulebanor utomhus i 10 kommuner. Flest banor finns i Jönköping, Värnamo, Nässjö. Alla har grusunderlag där underlaget är angivet.</p>
 <p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
 <h2>Kommuner i Jönköpings län</h2>
 <p class="near"><a href="/boulebanor/aneby/">Aneby</a><a href="/boulebanor/eksjo/">Eksjö</a><a href="/boulebanor/gislaved/">Gislaved</a><a href="/boulebanor/jonkoping/">Jönköping</a><a href="/boulebanor/nassjo/">Nässjö</a><a href="/boulebanor/savsjo/">Sävsjö</a><a href="/boulebanor/tranas/">Tranås</a><a href="/boulebanor/vaggeryd/">Vaggeryd</a><a href="/boulebanor/vetlanda/">Vetlanda</a><a href="/boulebanor/varnamo/">Värnamo</a></p>
 <h2>Banorna i Jönköpings län</h2>
 <ol class="courts">
-<li id="osm-1524182476">
+<li id="osm-1524182476" data-lat="58.026466" data-lng="14.462459">
 <h3>Boule parken</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>58.026466, 14.462459</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1524182476" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-1524182476">Visa på kartan</a>
 </li>
-<li id="barnarp-lundenvagen">
+<li id="barnarp-lundenvagen" data-lat="57.696822" data-lng="14.18297">
 <h3>Boulebana Barnarp (Lundenvägen)</h3>
 <p class="addr">Barnarp / Odensjö</p>
 <dl class="meta"><dt>Koordinater</dt><dd>57.696822, 14.18297</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://gis.jonkoping.se/arcgis/rest/services/kommunatlas/Kommunatlas_Uppleva_och_Gora/MapServer/29" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=jonkoping%2Fbarnarp-lundenvagen">Visa på kartan</a>
 </li>
-<li id="hovslatt-huluang">
+<li id="hovslatt-huluang" data-lat="57.723397" data-lng="14.107267">
 <h3>Boulebana Huluäng / Hovslätt</h3>
 <p class="addr">Hovslätt</p>
 <dl class="meta"><dt>Koordinater</dt><dd>57.723397, 14.107267</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://gis.jonkoping.se/arcgis/rest/services/kommunatlas/Kommunatlas_Uppleva_och_Gora/MapServer/29" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=jonkoping%2Fhovslatt-huluang">Visa på kartan</a>
 </li>
-<li id="osm-591006598">
+<li id="osm-591006598" data-lat="57.836378" data-lng="14.815591">
 <h3>Boulebana i Aneby</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>57.836378, 14.815591</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/591006598" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-591006598">Visa på kartan</a>
 </li>
-<li id="osm-246147275">
+<li id="osm-246147275" data-lat="57.636563" data-lng="15.409631">
 <h3>Boulebana i Eksjö</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>57.636563, 15.409631</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/246147275" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-246147275">Visa på kartan</a>
 </li>
-<li id="osm-1382112039">
+<li id="osm-1382112039" data-lat="57.419341" data-lng="13.62706">
 <h3>Boulebana i Gislaved</h3>
 <p class="addr">Tranemo</p>
 <dl class="meta"><dt>Koordinater</dt><dd>57.419341, 13.62706</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1382112039" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=tranemo%2Fosm-1382112039">Visa på kartan</a>
 </li>
-<li id="osm-1322368163">
+<li id="osm-1322368163" data-lat="57.792473" data-lng="14.143681">
 <h3>Boulebana i Jönköping</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>57.792473, 14.143681</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1322368163" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=jonkoping%2Fosm-1322368163">Visa på kartan</a>
 </li>
-<li id="osm-186962693">
+<li id="osm-186962693" data-lat="57.719647" data-lng="14.803525">
 <h3>Boulebana i Nässjö</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>57.719647, 14.803525</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/186962693" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-186962693">Visa på kartan</a>
 </li>
-<li id="osm-98809685">
+<li id="osm-98809685" data-lat="57.352953" data-lng="14.483661">
 <h3>Boulebana i Sävsjö</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>57.352953, 14.483661</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/98809685" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-98809685">Visa på kartan</a>
 </li>
-<li id="osm-482305531">
+<li id="osm-482305531" data-lat="58.032145" data-lng="14.985516">
 <h3>Boulebana i Tranås</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>58.032145, 14.985516</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/482305531" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-482305531">Visa på kartan</a>
 </li>
-<li id="osm-1117236047">
+<li id="osm-1117236047" data-lat="57.505683" data-lng="14.162491">
 <h3>Boulebana i Vaggeryd</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>57.505683, 14.162491</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1117236047" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-1117236047">Visa på kartan</a>
 </li>
-<li id="osm-1309357151">
+<li id="osm-1309357151" data-lat="57.367598" data-lng="14.896994">
 <h3>Boulebana i Vetlanda</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>57.367598, 14.896994</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1309357151" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-1309357151">Visa på kartan</a>
 </li>
-<li id="osm-1540229614">
+<li id="osm-1540229614" data-lat="57.037363" data-lng="14.181149">
 <h3>Boulebana i Värnamo</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>57.037363, 14.181149</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1540229614" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-1540229614">Visa på kartan</a>
 </li>
-<li id="osm-556542216">
+<li id="osm-556542216" data-lat="57.184871" data-lng="14.03005">
 <h3>Boulebana i Värnamo</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>57.184871, 14.03005</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/556542216" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-556542216">Visa på kartan</a>
 </li>
-<li id="osm-749049880">
+<li id="osm-749049880" data-lat="57.18401" data-lng="14.064027">
 <h3>Boulebana i Värnamo</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>57.18401, 14.064027</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/749049880" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-749049880">Visa på kartan</a>
 </li>
-<li id="osm-986795330">
+<li id="osm-986795330" data-lat="57.164095" data-lng="14.034441">
 <h3>Boulebana i Värnamo</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>57.164095, 14.034441</dd><dt>Underlag</dt><dd>Grus</dd><dt>Antal banor</dt><dd>2</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/986795330" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-986795330">Visa på kartan</a>
 </li>
-<li id="kaxholmen">
+<li id="kaxholmen" data-lat="57.850223" data-lng="14.312489">
 <h3>Boulebana Kaxholmen</h3>
 <p class="addr">Kaxholmen</p>
 <dl class="meta"><dt>Koordinater</dt><dd>57.850223, 14.312489</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://gis.jonkoping.se/arcgis/rest/services/kommunatlas/Kommunatlas_Uppleva_och_Gora/MapServer/29" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=jonkoping%2Fkaxholmen">Visa på kartan</a>
 </li>
-<li id="lekeryd">
+<li id="lekeryd" data-lat="57.772648" data-lng="14.42126">
 <h3>Boulebana Lekeryd</h3>
 <p class="addr">Lekeryd</p>
 <dl class="meta"><dt>Koordinater</dt><dd>57.772648, 14.42126</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://gis.jonkoping.se/arcgis/rest/services/kommunatlas/Kommunatlas_Uppleva_och_Gora/MapServer/29" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=jonkoping%2Flekeryd">Visa på kartan</a>
 </li>
-<li id="bankeryd-sjoakra">
+<li id="bankeryd-sjoakra" data-lat="57.867334" data-lng="14.133532">
 <h3>Boulebana Sjöåkra / Bankeryd</h3>
 <p class="addr">Bankeryd</p>
 <dl class="meta"><dt>Koordinater</dt><dd>57.867334, 14.133532</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://gis.jonkoping.se/arcgis/rest/services/kommunatlas/Kommunatlas_Uppleva_och_Gora/MapServer/29" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=jonkoping%2Fbankeryd-sjoakra">Visa på kartan</a>
 </li>
-<li id="skarstad">
+<li id="skarstad" data-lat="57.887759" data-lng="14.365654">
 <h3>Boulebana Skärstad</h3>
 <p class="addr">Skärstad</p>
 <dl class="meta"><dt>Koordinater</dt><dd>57.887759, 14.365654</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://gis.jonkoping.se/arcgis/rest/services/kommunatlas/Kommunatlas_Uppleva_och_Gora/MapServer/29" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=jonkoping%2Fskarstad">Visa på kartan</a>
 </li>
-<li id="taberg">
+<li id="taberg" data-lat="57.677878" data-lng="14.087449">
 <h3>Boulebana Taberg</h3>
 <p class="addr">Taberg</p>
 <dl class="meta"><dt>Koordinater</dt><dd>57.677878, 14.087449</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://gis.jonkoping.se/arcgis/rest/services/kommunatlas/Kommunatlas_Uppleva_och_Gora/MapServer/29" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=jonkoping%2Ftaberg">Visa på kartan</a>
 </li>
-<li id="tenhult">
+<li id="tenhult" data-lat="57.7037" data-lng="14.316845">
 <h3>Boulebana Tenhult</h3>
 <p class="addr">Tenhult</p>
 <dl class="meta"><dt>Koordinater</dt><dd>57.7037, 14.316845</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://gis.jonkoping.se/arcgis/rest/services/kommunatlas/Kommunatlas_Uppleva_och_Gora/MapServer/29" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=jonkoping%2Ftenhult">Visa på kartan</a>
 </li>
-<li id="tunnerstad">
+<li id="tunnerstad" data-lat="58.052852" data-lng="14.343568">
 <h3>Boulebana Tunnerstad</h3>
 <p class="addr">Tunnerstad / Visingsö</p>
 <dl class="meta"><dt>Koordinater</dt><dd>58.052852, 14.343568</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://gis.jonkoping.se/arcgis/rest/services/kommunatlas/Kommunatlas_Uppleva_och_Gora/MapServer/29" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=jonkoping%2Ftunnerstad">Visa på kartan</a>
 </li>
-<li id="jonkoping-vaster">
+<li id="jonkoping-vaster" data-lat="57.779765" data-lng="14.15776">
 <h3>Boulebana Väster (Fabriksgatan)</h3>
 <p class="addr">Väster / Jönköping</p>
 <dl class="meta"><dt>Koordinater</dt><dd>57.779765, 14.15776</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://gis.jonkoping.se/arcgis/rest/services/kommunatlas/Kommunatlas_Uppleva_och_Gora/MapServer/29" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=jonkoping%2Fjonkoping-vaster">Visa på kartan</a>
 </li>
-<li id="oxnehaga">
+<li id="oxnehaga" data-lat="57.77676" data-lng="14.262535">
 <h3>Boulebana Öxnehaga</h3>
 <p class="addr">Öxnehaga / Huskvarna</p>
 <dl class="meta"><dt>Koordinater</dt><dd>57.77676, 14.262535</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://gis.jonkoping.se/arcgis/rest/services/kommunatlas/Kommunatlas_Uppleva_och_Gora/MapServer/29" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=jonkoping%2Foxnehaga">Visa på kartan</a>
 </li>
-<li id="granna-bouleparken">
+<li id="granna-bouleparken" data-lat="58.02647" data-lng="14.462673">
 <h3>Bouleparken Gränna</h3>
 <p class="addr">Gränna</p>
 <dl class="meta"><dt>Koordinater</dt><dd>58.02647, 14.462673</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://gis.jonkoping.se/arcgis/rest/services/kommunatlas/Kommunatlas_Uppleva_och_Gora/MapServer/29" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=jonkoping%2Fgranna-bouleparken">Visa på kartan</a>
 </li>
-<li id="club-istan-hovslatt">
+<li id="club-istan-hovslatt" data-lat="57.732808" data-lng="14.122499">
 <h3>Club I´Stan Boule – utomhusbana Hovslätt</h3>
 <p class="addr">Hovslätt</p>
 <dl class="meta"><dt>Koordinater</dt><dd>57.732808, 14.122499</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://idrottonline.se/ClubIStanBoule-Boule/" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=jonkoping%2Fclub-istan-hovslatt">Visa på kartan</a>
 </li>
-<li id="huskvarna-sportcenter">
+<li id="huskvarna-sportcenter" data-lat="57.788384" data-lng="14.273302">
 <h3>Huskvarna sportcenter – boulebana</h3>
 <p class="addr">Huskvarna</p>
 <dl class="meta"><dt>Koordinater</dt><dd>57.788384, 14.273302</dd><dt>Underlag</dt><dd>Grus</dd><dt>Antal banor</dt><dd>2</dd><dt>Källa</dt><dd><a href="https://gis.jonkoping.se/arcgis/rest/services/kommunatlas/Kommunatlas_Uppleva_och_Gora/MapServer/29" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=jonkoping%2Fhuskvarna-sportcenter">Visa på kartan</a>
 </li>
-<li id="osm-983519904">
+<li id="osm-983519904" data-lat="57.656752" data-lng="14.700806">
 <h3>Höglandets Boulesällskap</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>57.656752, 14.700806</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/983519904" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-983519904">Visa på kartan</a>
 </li>
-<li id="mansarp">
+<li id="mansarp" data-lat="57.654049" data-lng="14.062763">
 <h3>Månsarps IF – boulebana</h3>
 <p class="addr">Månsarp</p>
 <dl class="meta"><dt>Koordinater</dt><dd>57.654049, 14.062763</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="http://www.mansarpsif.se" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=jonkoping%2Fmansarp">Visa på kartan</a>
 </li>
-<li id="norrahammar">
+<li id="norrahammar" data-lat="57.704801" data-lng="14.116225">
 <h3>Norrahammar – boulebana</h3>
 <p class="addr">Norrahammar</p>
 <dl class="meta"><dt>Koordinater</dt><dd>57.704801, 14.116225</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://gis.jonkoping.se/arcgis/rest/services/kommunatlas/Kommunatlas_Uppleva_och_Gora/MapServer/29" rel="noopener noreferrer">Kommun</a></dd></dl>

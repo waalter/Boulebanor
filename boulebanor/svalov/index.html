@@ -71,6 +71,16 @@ a.map:hover{filter:brightness(.97)}
 .foot a{font-weight:700;text-underline-offset:2px}
 a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 </style>
+<link rel="stylesheet" href="/lib/leaflet.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.Default.css">
+<link rel="stylesheet" href="/lib/maplibre-gl.css">
+<link rel="stylesheet" href="/lib/local-map.css">
+<script defer src="/lib/leaflet.js"></script>
+<script defer src="/lib/leaflet.markercluster.js"></script>
+<script defer src="/lib/maplibre-gl.js"></script>
+<script defer src="/lib/leaflet-maplibre-gl.js"></script>
+<script defer src="/lib/local-map.js"></script>
 </head>
 <body>
 <div class="wrap">
@@ -82,43 +92,48 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <main>
 <h1>Boulebanor i Svalöv</h1>
 <p class="sub">Skåne län. Samlingssida för orterna i kommunen.</p>
+<dialog open id="local-map" aria-label="Karta över banor i Svalöv">
+<div class="map-bar"><strong>6 banor</strong><button type="button" aria-expanded="false" aria-controls="map-view" hidden>Visa karta i helskärm</button></div>
+<div id="map-view" hidden></div>
+<p role="status">Se banor och koordinater i listan nedan.</p>
+</dialog>
 <p class="aeo">I kommunen Svalöv finns 6 gratis, allmänna boulebanor utomhus. Banorna ligger bland annat i Billeberga, Kågeröd, Röstånga, Teckomatorp. Alla har grusunderlag där underlaget är angivet.</p>
 <p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
 <h2>Orter i kommunen Svalöv</h2>
 <p class="near"><a href="/boulebanor/billeberga/">Billeberga</a><a href="/boulebanor/kagerod/">Kågeröd</a><a href="/boulebanor/rostanga/">Röstånga</a><a href="/boulebanor/teckomatorp/">Teckomatorp</a></p>
 <h2>Banorna i Svalöv</h2>
 <ol class="courts">
-<li id="artillerigatan-boulebanor">
+<li id="artillerigatan-boulebanor" data-lat="55.916456" data-lng="13.10182">
 <h3>Artillerigatan – boulebanor</h3>
 <p class="addr">Artillerigatan</p>
 <dl class="meta"><dt>Koordinater</dt><dd>55.916456, 13.10182</dd><dt>Underlag</dt><dd>Grus</dd><dt>Antal banor</dt><dd>20</dd><dt>Källa</dt><dd><a href="https://www.svalov.se/uppleva--gora/idrott--motion" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=svalov%2Fartillerigatan-boulebanor">Visa på kartan</a>
 </li>
-<li id="billeberga-boulebanor">
+<li id="billeberga-boulebanor" data-lat="55.882467" data-lng="13.001222">
 <h3>Billeberga – boulebanor</h3>
 <p class="addr">Prästvägen · Billeberga</p>
 <dl class="meta"><dt>Koordinater</dt><dd>55.882467, 13.001222</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.svalov.se/uppleva--gora/idrott--motion" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=svalov%2Fbilleberga-boulebanor">Visa på kartan</a>
 </li>
-<li id="kagerod-boulebanor">
+<li id="kagerod-boulebanor" data-lat="55.999056" data-lng="13.088314">
 <h3>Kågeröd – boulebanor</h3>
 <p class="addr">Söderåsvägen / Torget · Kågeröd</p>
 <dl class="meta"><dt>Koordinater</dt><dd>55.999056, 13.088314</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.svalov.se/uppleva--gora/idrott--motion" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=svalov%2Fkagerod-boulebanor">Visa på kartan</a>
 </li>
-<li id="rostanga-boulebanor">
+<li id="rostanga-boulebanor" data-lat="55.995928" data-lng="13.287352">
 <h3>Röstånga – boulebanor</h3>
 <p class="addr">Lingatan · Röstånga</p>
 <dl class="meta"><dt>Koordinater</dt><dd>55.995928, 13.287352</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.svalov.se/uppleva--gora/idrott--motion" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=svalov%2Frostanga-boulebanor">Visa på kartan</a>
 </li>
-<li id="teckomatorp-torgskolan-boulebanor">
+<li id="teckomatorp-torgskolan-boulebanor" data-lat="55.871997" data-lng="13.086423">
 <h3>Teckomatorp Torgskolan – boulebanor</h3>
 <p class="addr">Skolgatan · Teckomatorp</p>
 <dl class="meta"><dt>Koordinater</dt><dd>55.871997, 13.086423</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.svalov.se/uppleva--gora/idrott--motion" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=svalov%2Fteckomatorp-torgskolan-boulebanor">Visa på kartan</a>
 </li>
-<li id="tagarp-fritidsgarden-boulebanor">
+<li id="tagarp-fritidsgarden-boulebanor" data-lat="55.921434" data-lng="12.979949">
 <h3>Tågarp Fritidsgården – boulebanor</h3>
 <p class="addr">Kläsingevägen · Tågarp</p>
 <dl class="meta"><dt>Koordinater</dt><dd>55.921434, 12.979949</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.svalov.se/uppleva--gora/idrott--motion" rel="noopener noreferrer">Kommun</a></dd></dl>

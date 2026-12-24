@@ -71,6 +71,16 @@ a.map:hover{filter:brightness(.97)}
 .foot a{font-weight:700;text-underline-offset:2px}
 a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 </style>
+<link rel="stylesheet" href="/lib/leaflet.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.Default.css">
+<link rel="stylesheet" href="/lib/maplibre-gl.css">
+<link rel="stylesheet" href="/lib/local-map.css">
+<script defer src="/lib/leaflet.js"></script>
+<script defer src="/lib/leaflet.markercluster.js"></script>
+<script defer src="/lib/maplibre-gl.js"></script>
+<script defer src="/lib/leaflet-maplibre-gl.js"></script>
+<script defer src="/lib/local-map.js"></script>
 </head>
 <body>
 <div class="wrap">
@@ -82,32 +92,37 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <main>
 <h1>Boulebanor i Ystad</h1>
 <p class="sub">Orten och kommunen Ystad, Skåne län.</p>
+<dialog open id="local-map" aria-label="Karta över banor i Ystad">
+<div class="map-bar"><strong>5 banor</strong><button type="button" aria-expanded="false" aria-controls="map-view" hidden>Visa karta i helskärm</button></div>
+<div id="map-view" hidden></div>
+<p role="status">Se banor och koordinater i listan nedan.</p>
+</dialog>
 <p class="aeo">I Ystad finns 5 gratis, allmänna boulebanor utomhus. Sidan gäller både orten och kommunen Ystad. Banor finns bland annat vid Vid Marinan, Småbåtshamnen. Alla har grusunderlag där underlaget är angivet.</p>
 <p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
 
 <h2>Banorna i Ystad</h2>
 <ol class="courts">
-<li id="osm-123559496">
+<li id="osm-123559496" data-lat="55.463347" data-lng="13.70646">
 <h3>Boulebana i Ystad</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>55.463347, 13.70646</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/123559496" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=ystad%2Fosm-123559496">Visa på kartan</a>
 </li>
-<li id="osm-1455724005">
+<li id="osm-1455724005" data-lat="55.389195" data-lng="14.062574">
 <h3>Boulebana i Ystad</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>55.389195, 14.062574</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1455724005" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=ystad%2Fosm-1455724005">Visa på kartan</a>
 </li>
-<li id="osm-1553121274">
+<li id="osm-1553121274" data-lat="55.394678" data-lng="14.136689">
 <h3>Boulebana i Ystad</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>55.394678, 14.136689</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1553121274" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=ystad%2Fosm-1553121274">Visa på kartan</a>
 </li>
-<li id="osm-856937940">
+<li id="osm-856937940" data-lat="55.434778" data-lng="13.849205">
 <h3>Boulebana i Ystad</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>55.434778, 13.849205</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/856937940" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=ystad%2Fosm-856937940">Visa på kartan</a>
 </li>
-<li id="marinan-smabatshamnen-boulebanor">
+<li id="marinan-smabatshamnen-boulebanor" data-lat="55.428803" data-lng="13.821165">
 <h3>Marinan / Småbåtshamnen – boulebanor</h3>
 <p class="addr">Vid Marinan, Småbåtshamnen</p>
 <dl class="meta"><dt>Koordinater</dt><dd>55.428803, 13.821165</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://ystad.se/" rel="noopener noreferrer">Kommun</a></dd></dl>

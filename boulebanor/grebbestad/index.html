@@ -71,6 +71,16 @@ a.map:hover{filter:brightness(.97)}
 .foot a{font-weight:700;text-underline-offset:2px}
 a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 </style>
+<link rel="stylesheet" href="/lib/leaflet.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.Default.css">
+<link rel="stylesheet" href="/lib/maplibre-gl.css">
+<link rel="stylesheet" href="/lib/local-map.css">
+<script defer src="/lib/leaflet.js"></script>
+<script defer src="/lib/leaflet.markercluster.js"></script>
+<script defer src="/lib/maplibre-gl.js"></script>
+<script defer src="/lib/leaflet-maplibre-gl.js"></script>
+<script defer src="/lib/local-map.js"></script>
 </head>
 <body>
 <div class="wrap">
@@ -82,18 +92,23 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <main>
 <h1>Boulebanor i Grebbestad</h1>
 <p class="sub">kommunen Tanum, Västra Götalands län.</p>
+<dialog open id="local-map" aria-label="Karta över banor i Grebbestad">
+<div class="map-bar"><strong>2 banor</strong><button type="button" aria-expanded="false" aria-controls="map-view" hidden>Visa karta i helskärm</button></div>
+<div id="map-view" hidden></div>
+<p role="status">Se banor och koordinater i listan nedan.</p>
+</dialog>
 <p class="aeo">I Grebbestad finns 2 gratis, allmänna boulebanor utomhus. Alla har grusunderlag där underlaget är angivet.</p>
 <p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
 <h2>Kommunen</h2>
 <p>Fler banor finns på sidan för <a href="/boulebanor/tanum/">kommunen Tanum</a>.</p>
 <h2>Banorna i Grebbestad</h2>
 <ol class="courts">
-<li id="osm-3768714734">
+<li id="osm-3768714734" data-lat="58.695284" data-lng="11.238332">
 <h3>Boulebana i Tanum</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>58.695284, 11.238332</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/3768714734" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-3768714734">Visa på kartan</a>
 </li>
-<li id="osm-736318048">
+<li id="osm-736318048" data-lat="58.689515" data-lng="11.256615">
 <h3>Boulebana i Tanum</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>58.689515, 11.256615</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/736318048" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-736318048">Visa på kartan</a>

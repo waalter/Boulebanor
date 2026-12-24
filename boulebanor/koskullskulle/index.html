@@ -71,6 +71,16 @@ a.map:hover{filter:brightness(.97)}
 .foot a{font-weight:700;text-underline-offset:2px}
 a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 </style>
+<link rel="stylesheet" href="/lib/leaflet.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.Default.css">
+<link rel="stylesheet" href="/lib/maplibre-gl.css">
+<link rel="stylesheet" href="/lib/local-map.css">
+<script defer src="/lib/leaflet.js"></script>
+<script defer src="/lib/leaflet.markercluster.js"></script>
+<script defer src="/lib/maplibre-gl.js"></script>
+<script defer src="/lib/leaflet-maplibre-gl.js"></script>
+<script defer src="/lib/local-map.js"></script>
 </head>
 <body>
 <div class="wrap">
@@ -82,13 +92,18 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <main>
 <h1>Boulebanor i Koskullskulle</h1>
 <p class="sub">kommunen Gällivare, Norrbottens län.</p>
+<dialog open id="local-map" aria-label="Karta över banor i Koskullskulle">
+<div class="map-bar"><strong>1 bana</strong><button type="button" aria-expanded="false" aria-controls="map-view" hidden>Visa karta i helskärm</button></div>
+<div id="map-view" hidden></div>
+<p role="status">Se banor och koordinater i listan nedan.</p>
+</dialog>
 <p class="aeo">I Koskullskulle finns 1 gratis, allmän boulebana utomhus. Alla har grusunderlag där underlaget är angivet.</p>
 <p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
 <h2>Kommunen</h2>
 <p>Fler banor finns på sidan för <a href="/boulebanor/gallivare/">kommunen Gällivare</a>.</p>
 <h2>Banorna i Koskullskulle</h2>
 <ol class="courts">
-<li id="koskullskulle-boulebanor">
+<li id="koskullskulle-boulebanor" data-lat="67.185964" data-lng="20.738666">
 <h3>Koskullskulle – boulebanor</h3>
 <p class="addr">Koskullskulle</p>
 <dl class="meta"><dt>Koordinater</dt><dd>67.185964, 20.738666</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://gallivare.se/samhallsomvandlingen/samhallsomvandlingen/arkiv/nyheter/2022/2022-06-23-utemiljo-koskullskulle" rel="noopener noreferrer">Kommun</a></dd></dl>

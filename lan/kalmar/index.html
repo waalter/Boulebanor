@@ -71,6 +71,16 @@ a.map:hover{filter:brightness(.97)}
 .foot a{font-weight:700;text-underline-offset:2px}
 a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 </style>
+<link rel="stylesheet" href="/lib/leaflet.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.Default.css">
+<link rel="stylesheet" href="/lib/maplibre-gl.css">
+<link rel="stylesheet" href="/lib/local-map.css">
+<script defer src="/lib/leaflet.js"></script>
+<script defer src="/lib/leaflet.markercluster.js"></script>
+<script defer src="/lib/maplibre-gl.js"></script>
+<script defer src="/lib/leaflet-maplibre-gl.js"></script>
+<script defer src="/lib/local-map.js"></script>
 </head>
 <body>
 <div class="wrap">
@@ -82,241 +92,246 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <main>
 <h1>Boulebanor i Kalmar län</h1>
 
+<dialog open id="local-map" aria-label="Karta över banor i Kalmar län">
+<div class="map-bar"><strong>42 banor</strong><button type="button" aria-expanded="false" aria-controls="map-view" hidden>Visa karta i helskärm</button></div>
+<div id="map-view" hidden></div>
+<p role="status">Se banor och koordinater i listan nedan.</p>
+</dialog>
 <p class="aeo">I Kalmar län finns 42 gratis, allmänna boulebanor utomhus i 9 kommuner. Flest banor finns i Kalmar, Borgholm, Vimmerby. 24 av 42 har grusunderlag.</p>
 <p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
 <h2>Kommuner i Kalmar län</h2>
 <p class="near"><a href="/boulebanor/borgholm/">Borgholm</a><a href="/boulebanor/emmaboda/">Emmaboda</a><a href="/boulebanor/hultsfred/">Hultsfred</a><a href="/boulebanor/kalmar/">Kalmar</a><a href="/boulebanor/monsteras/">Mönsterås</a><a href="/boulebanor/morbylanga/">Mörbylånga</a><a href="/boulebanor/nybro/">Nybro</a><a href="/boulebanor/vimmerby/">Vimmerby</a><a href="/boulebanor/vastervik/">Västervik</a></p>
 <h2>Banorna i Kalmar län</h2>
 <ol class="courts">
-<li id="bjursnas">
+<li id="bjursnas" data-lat="56.541667" data-lng="16.176437">
 <h3>Bjursnäs bygdegård boulebana</h3>
 <p class="addr">Bjursnäs</p>
 <dl class="meta"><dt>Koordinater</dt><dd>56.541667, 16.176437</dd><dt>Källa</dt><dd><a href="https://kalmar.se/uppleva-och-gora/idrott-och-motion/idrottsanlaggningar/boulebanor.html" rel="noopener noreferrer">kalmar.se</a></dd></dl>
 <a class="map" href="/?bana=kalmar%2Fbjursnas">Visa på kartan</a>
 </li>
-<li id="osm-12697156015">
+<li id="osm-12697156015" data-lat="56.879063" data-lng="16.652322">
 <h3>Boulebana i Borgholm</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>56.879063, 16.652322</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/12697156015" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-12697156015">Visa på kartan</a>
 </li>
-<li id="osm-1399955683">
+<li id="osm-1399955683" data-lat="57.070976" data-lng="16.905129">
 <h3>Boulebana i Borgholm</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>57.070976, 16.905129</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1399955683" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-1399955683">Visa på kartan</a>
 </li>
-<li id="osm-574855999">
+<li id="osm-574855999" data-lat="56.858997" data-lng="16.731753">
 <h3>Boulebana i Borgholm</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>56.858997, 16.731753</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/574855999" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-574855999">Visa på kartan</a>
 </li>
-<li id="osm-919698624">
+<li id="osm-919698624" data-lat="57.27411" data-lng="17.048789">
 <h3>Boulebana i Borgholm</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>57.27411, 17.048789</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/919698624" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-919698624">Visa på kartan</a>
 </li>
-<li id="osm-137848000">
+<li id="osm-137848000" data-lat="56.632421" data-lng="15.54939">
 <h3>Boulebana i Emmaboda</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>56.632421, 15.54939</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/137848000" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-137848000">Visa på kartan</a>
 </li>
-<li id="osm-683954735">
+<li id="osm-683954735" data-lat="56.628018" data-lng="15.55565">
 <h3>Boulebana i Emmaboda</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>56.628018, 15.55565</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/683954735" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-683954735">Visa på kartan</a>
 </li>
-<li id="osm-13860078085">
+<li id="osm-13860078085" data-lat="57.364618" data-lng="15.8406">
 <h3>Boulebana i Hultsfred</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>57.364618, 15.8406</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/13860078085" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=hultsfred%2Fosm-13860078085">Visa på kartan</a>
 </li>
-<li id="osm-1433973298">
+<li id="osm-1433973298" data-lat="56.661448" data-lng="16.354704">
 <h3>Boulebana i Kalmar</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>56.661448, 16.354704</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1433973298" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=kalmar%2Fosm-1433973298">Visa på kartan</a>
 </li>
-<li id="osm-95424246">
+<li id="osm-95424246" data-lat="56.735607" data-lng="16.293868">
 <h3>Boulebana i Kalmar</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>56.735607, 16.293868</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/95424246" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=kalmar%2Fosm-95424246">Visa på kartan</a>
 </li>
-<li id="osm-970456349">
+<li id="osm-970456349" data-lat="56.660586" data-lng="16.358581">
 <h3>Boulebana i Kalmar</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>56.660586, 16.358581</dd><dt>Underlag</dt><dd>Grus</dd><dt>Antal banor</dt><dd>2</dd><dt>Källa</dt><dd><a href="https://kalmar.se/uppleva-och-gora/idrott-och-motion/idrottsanlaggningar/boulebanor.html" rel="noopener noreferrer">OpenStreetMap och kommun</a></dd></dl>
 <a class="map" href="/?bana=kalmar%2Fosm-970456349">Visa på kartan</a>
 </li>
-<li id="osm-1548282635">
+<li id="osm-1548282635" data-lat="56.568433" data-lng="15.925529">
 <h3>Boulebana i Kalmar</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>56.568433, 15.925529</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1548282635" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-1548282635">Visa på kartan</a>
 </li>
-<li id="osm-975633175">
+<li id="osm-975633175" data-lat="56.958392" data-lng="16.45141">
 <h3>Boulebana i Mönsterås</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>56.958392, 16.45141</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/975633175" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-975633175">Visa på kartan</a>
 </li>
-<li id="osm-1290035229">
+<li id="osm-1290035229" data-lat="56.633216" data-lng="16.463832">
 <h3>Boulebana i Mörbylånga</h3>
 <p class="addr">Kalmar</p>
 <dl class="meta"><dt>Koordinater</dt><dd>56.633216, 16.463832</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1290035229" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=kalmar%2Fosm-1290035229">Visa på kartan</a>
 </li>
-<li id="osm-170361870">
+<li id="osm-170361870" data-lat="56.688341" data-lng="16.479437">
 <h3>Boulebana i Mörbylånga</h3>
 <p class="addr">Kalmar</p>
 <dl class="meta"><dt>Koordinater</dt><dd>56.688341, 16.479437</dd><dt>Underlag</dt><dd>Grus</dd><dt>Antal banor</dt><dd>2</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/170361870" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=kalmar%2Fosm-170361870">Visa på kartan</a>
 </li>
-<li id="osm-233870109">
+<li id="osm-233870109" data-lat="56.844302" data-lng="15.708181">
 <h3>Boulebana i Nybro</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>56.844302, 15.708181</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/233870109" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-233870109">Visa på kartan</a>
 </li>
-<li id="osm-492623834">
+<li id="osm-492623834" data-lat="56.741175" data-lng="15.9127">
 <h3>Boulebana i Nybro</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>56.741175, 15.9127</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/492623834" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-492623834">Visa på kartan</a>
 </li>
-<li id="osm-1192144773">
+<li id="osm-1192144773" data-lat="57.676744" data-lng="15.841158">
 <h3>Boulebana i Vimmerby</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>57.676744, 15.841158</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1192144773" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=vimmerby%2Fosm-1192144773">Visa på kartan</a>
 </li>
-<li id="osm-739545458">
+<li id="osm-739545458" data-lat="57.666263" data-lng="15.861591">
 <h3>Boulebana i Vimmerby</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>57.666263, 15.861591</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/739545458" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=vimmerby%2Fosm-739545458">Visa på kartan</a>
 </li>
-<li id="osm-1053073834">
+<li id="osm-1053073834" data-lat="57.756639" data-lng="16.615533">
 <h3>Boulebana i Västervik</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>57.756639, 16.615533</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1053073834" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-1053073834">Visa på kartan</a>
 </li>
-<li id="osm-40771708">
+<li id="osm-40771708" data-lat="57.899236" data-lng="16.681152">
 <h3>Boulebana i Västervik</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>57.899236, 16.681152</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/40771708" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-40771708">Visa på kartan</a>
 </li>
-<li id="osm-717309111">
+<li id="osm-717309111" data-lat="57.631517" data-lng="16.184562">
 <h3>Boulebana i Västervik</h3>
 <p class="addr">Vimmerby</p>
 <dl class="meta"><dt>Koordinater</dt><dd>57.631517, 16.184562</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/717309111" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=vimmerby%2Fosm-717309111">Visa på kartan</a>
 </li>
-<li id="eken-s">
+<li id="eken-s" data-lat="56.511747" data-lng="16.182106">
 <h3>Ekenäs boulebana</h3>
 <p class="addr">Ekenäs</p>
 <dl class="meta"><dt>Koordinater</dt><dd>56.511747, 16.182106</dd><dt>Källa</dt><dd><a href="https://kalmar.se/uppleva-och-gora/idrott-och-motion/idrottsanlaggningar/boulebanor.html" rel="noopener noreferrer">kalmar.se</a></dd></dl>
 <a class="map" href="/?bana=kalmar%2Feken%C3%A4s">Visa på kartan</a>
 </li>
-<li id="folketspark">
+<li id="folketspark" data-lat="56.66407" data-lng="16.333074">
 <h3>Folkets park boulebana</h3>
 <p class="addr">Folkets park</p>
 <dl class="meta"><dt>Koordinater</dt><dd>56.66407, 16.333074</dd><dt>Källa</dt><dd><a href="https://kalmar.se/uppleva-och-gora/idrott-och-motion/idrottsanlaggningar/boulebanor.html" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=kalmar%2Ffolketspark">Visa på kartan</a>
 </li>
-<li id="fruskogsvallen">
+<li id="fruskogsvallen" data-lat="56.633975" data-lng="16.168375">
 <h3>Fruskogsvallen boulebana (Ljungbyholm)</h3>
 <p class="addr">Fruskogsvallen, Ljungbyholm · Ljungbyholm</p>
 <dl class="meta"><dt>Koordinater</dt><dd>56.633975, 16.168375</dd><dt>Källa</dt><dd><a href="https://kalmar.se/uppleva-och-gora/idrott-och-motion/idrottsanlaggningar/boulebanor.html" rel="noopener noreferrer">kalmar.se</a></dd></dl>
 <a class="map" href="/?bana=kalmar%2Ffruskogsvallen">Visa på kartan</a>
 </li>
-<li id="halltorp">
+<li id="halltorp" data-lat="56.499709" data-lng="16.103074">
 <h3>Halltorp boulebana</h3>
 <p class="addr">Halltorp</p>
 <dl class="meta"><dt>Koordinater</dt><dd>56.499709, 16.103074</dd><dt>Källa</dt><dd><a href="https://kalmar.se/uppleva-och-gora/idrott-och-motion/idrottsanlaggningar/boulebanor.html" rel="noopener noreferrer">kalmar.se</a></dd></dl>
 <a class="map" href="/?bana=kalmar%2Fhalltorp">Visa på kartan</a>
 </li>
-<li id="hultsfred-utomhusboulebanor">
+<li id="hultsfred-utomhusboulebanor" data-lat="57.54259" data-lng="15.743009">
 <h3>Hultsfred – utomhusboulebanor</h3>
 <p class="addr">Hultsfred</p>
 <dl class="meta"><dt>Koordinater</dt><dd>57.54259, 15.743009</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.hultsfred.se/kategori/invanare/kultur-fritid/sport-friluftsliv/sport-idrottsanlaggningar/" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=hultsfred%2Fhultsfred-utomhusboulebanor">Visa på kartan</a>
 </li>
-<li id="lindsdal">
+<li id="lindsdal" data-lat="56.733927" data-lng="16.297433">
 <h3>Lindsdal boulebana</h3>
 <p class="addr">Lindsdal</p>
 <dl class="meta"><dt>Koordinater</dt><dd>56.733927, 16.297433</dd><dt>Källa</dt><dd><a href="https://kalmar.se/uppleva-och-gora/idrott-och-motion/idrottsanlaggningar/boulebanor.html" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=kalmar%2Flindsdal">Visa på kartan</a>
 </li>
-<li id="langviken">
+<li id="langviken" data-lat="56.649848" data-lng="16.335554">
 <h3>Långviken boulebana</h3>
 <p class="addr">Långviken</p>
 <dl class="meta"><dt>Koordinater</dt><dd>56.649848, 16.335554</dd><dt>Källa</dt><dd><a href="https://kalmar.se/uppleva-och-gora/idrott-och-motion/idrottsanlaggningar/boulebanor.html" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=kalmar%2Flangviken">Visa på kartan</a>
 </li>
-<li id="lackeby">
+<li id="lackeby" data-lat="56.782908" data-lng="16.294941">
 <h3>Läckeby boulebana</h3>
 <p class="addr">Läckeby</p>
 <dl class="meta"><dt>Koordinater</dt><dd>56.782908, 16.294941</dd><dt>Källa</dt><dd><a href="https://kalmar.se/uppleva-och-gora/idrott-och-motion/idrottsanlaggningar/boulebanor.html" rel="noopener noreferrer">kalmar.se</a></dd></dl>
 <a class="map" href="/?bana=kalmar%2Flackeby">Visa på kartan</a>
 </li>
-<li id="paryd">
+<li id="paryd" data-lat="56.568073" data-lng="15.926524">
 <h3>Påryd boulebana</h3>
 <p class="addr">Påryd</p>
 <dl class="meta"><dt>Koordinater</dt><dd>56.568073, 15.926524</dd><dt>Källa</dt><dd><a href="https://kalmar.se/uppleva-och-gora/idrott-och-motion/idrottsanlaggningar/boulebanor.html" rel="noopener noreferrer">kalmar.se</a></dd></dl>
 <a class="map" href="/?bana=kalmar%2Fparyd">Visa på kartan</a>
 </li>
-<li id="rinkabyholm">
+<li id="rinkabyholm" data-lat="56.654594" data-lng="16.26119">
 <h3>Rinkabyholm boulebana</h3>
 <p class="addr">Rinkabyholm</p>
 <dl class="meta"><dt>Koordinater</dt><dd>56.654594, 16.26119</dd><dt>Källa</dt><dd><a href="https://kalmar.se/uppleva-och-gora/idrott-och-motion/idrottsanlaggningar/boulebanor.html" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=kalmar%2Frinkabyholm">Visa på kartan</a>
 </li>
-<li id="rockneby">
+<li id="rockneby" data-lat="56.804297" data-lng="16.349063">
 <h3>Rockneby boulebana</h3>
 <p class="addr">Rockneby</p>
 <dl class="meta"><dt>Koordinater</dt><dd>56.804297, 16.349063</dd><dt>Källa</dt><dd><a href="https://kalmar.se/uppleva-och-gora/idrott-och-motion/idrottsanlaggningar/boulebanor.html" rel="noopener noreferrer">kalmar.se</a></dd></dl>
 <a class="map" href="/?bana=kalmar%2Frockneby">Visa på kartan</a>
 </li>
-<li id="sandvik">
+<li id="sandvik" data-lat="56.554233" data-lng="16.222505">
 <h3>Sandvik boulebana</h3>
 <p class="addr">Sandvik</p>
 <dl class="meta"><dt>Koordinater</dt><dd>56.554233, 16.222505</dd><dt>Källa</dt><dd><a href="https://kalmar.se/uppleva-och-gora/idrott-och-motion/idrottsanlaggningar/boulebanor.html" rel="noopener noreferrer">kalmar.se</a></dd></dl>
 <a class="map" href="/?bana=kalmar%2Fsandvik">Visa på kartan</a>
 </li>
-<li id="skalby">
+<li id="skalby" data-lat="56.680067" data-lng="16.336795">
 <h3>Skälby boulebana</h3>
 <p class="addr">Skälby</p>
 <dl class="meta"><dt>Koordinater</dt><dd>56.680067, 16.336795</dd><dt>Källa</dt><dd><a href="https://kalmar.se/uppleva-och-gora/idrott-och-motion/idrottsanlaggningar/boulebanor.html" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=kalmar%2Fskalby">Visa på kartan</a>
 </li>
-<li id="skalby-cirkusplatsen">
+<li id="skalby-cirkusplatsen" data-lat="56.680067" data-lng="16.336795">
 <h3>Skälby, cirkusplatsen boulebana</h3>
 <p class="addr">Cirkusplatsen, Skälby · Skälby</p>
 <dl class="meta"><dt>Koordinater</dt><dd>56.680067, 16.336795</dd><dt>Källa</dt><dd><a href="https://kalmar.se/uppleva-och-gora/idrott-och-motion/idrottsanlaggningar/boulebanor.html" rel="noopener noreferrer">kalmar.se</a></dd></dl>
 <a class="map" href="/?bana=kalmar%2Fskalby-cirkusplatsen">Visa på kartan</a>
 </li>
-<li id="storebro-boulebanor">
+<li id="storebro-boulebanor" data-lat="57.58575" data-lng="15.840513">
 <h3>Storebro – boulebanor</h3>
 <p class="addr">Storebro</p>
 <dl class="meta"><dt>Koordinater</dt><dd>57.58575, 15.840513</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.vimmerby.se/uppleva-och-gora/idrott-motion-och-friluftsliv/hallar-och-idrottsanlaggningar/boule" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=vimmerby%2Fstorebro-boulebanor">Visa på kartan</a>
 </li>
-<li id="sylvanderparken">
+<li id="sylvanderparken" data-lat="56.659604" data-lng="16.359309">
 <h3>Sylvanderparken boulebana</h3>
 <p class="addr">Sylvanderparken</p>
 <dl class="meta"><dt>Koordinater</dt><dd>56.659604, 16.359309</dd><dt>Källa</dt><dd><a href="https://kalmar.se/uppleva-och-gora/idrott-och-motion/idrottsanlaggningar/boulebanor.html" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=kalmar%2Fsylvanderparken">Visa på kartan</a>
 </li>
-<li id="sodra-vi-boulebanor">
+<li id="sodra-vi-boulebanor" data-lat="57.741456" data-lng="15.796053">
 <h3>Södra Vi – boulebanor</h3>
 <p class="addr">Södra Vi</p>
 <dl class="meta"><dt>Koordinater</dt><dd>57.741456, 15.796053</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.vimmerby.se/uppleva-och-gora/idrott-motion-och-friluftsliv/hallar-och-idrottsanlaggningar/boule" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=vimmerby%2Fsodra-vi-boulebanor">Visa på kartan</a>
 </li>
-<li id="tingbyskans">
+<li id="tingbyskans" data-lat="56.67887" data-lng="16.237295">
 <h3>Tingbyskans boulebana (Smedby)</h3>
 <p class="addr">Smedbyvägen 106 · Smedby</p>
 <dl class="meta"><dt>Koordinater</dt><dd>56.67887, 16.237295</dd><dt>Källa</dt><dd><a href="https://kalmar.se/uppleva-och-gora/natur-friluftsliv-och-parker/parker-lek-och-odling/lekplatser/aktivitetsparker-i-kalmar/aktivitetspark-tingbyskans-smedby.html" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=kalmar%2Ftingbyskans">Visa på kartan</a>
 </li>
-<li id="tvarskog">
+<li id="tvarskog" data-lat="56.623633" data-lng="16.041255">
 <h3>Tvärskog boulebana</h3>
 <p class="addr">Tvärskog</p>
 <dl class="meta"><dt>Koordinater</dt><dd>56.623633, 16.041255</dd><dt>Källa</dt><dd><a href="https://kalmar.se/uppleva-och-gora/idrott-och-motion/idrottsanlaggningar/boulebanor.html" rel="noopener noreferrer">kalmar.se</a></dd></dl>
 <a class="map" href="/?bana=kalmar%2Ftvarskog">Visa på kartan</a>
 </li>
-<li id="ango">
+<li id="ango" data-lat="56.668813" data-lng="16.393227">
 <h3>Ängö boulebana</h3>
 <p class="addr">Ängö</p>
 <dl class="meta"><dt>Koordinater</dt><dd>56.668813, 16.393227</dd><dt>Källa</dt><dd><a href="https://kalmar.se/uppleva-och-gora/idrott-och-motion/idrottsanlaggningar/boulebanor.html" rel="noopener noreferrer">Kommun</a></dd></dl>

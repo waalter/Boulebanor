@@ -71,6 +71,16 @@ a.map:hover{filter:brightness(.97)}
 .foot a{font-weight:700;text-underline-offset:2px}
 a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 </style>
+<link rel="stylesheet" href="/lib/leaflet.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.Default.css">
+<link rel="stylesheet" href="/lib/maplibre-gl.css">
+<link rel="stylesheet" href="/lib/local-map.css">
+<script defer src="/lib/leaflet.js"></script>
+<script defer src="/lib/leaflet.markercluster.js"></script>
+<script defer src="/lib/maplibre-gl.js"></script>
+<script defer src="/lib/leaflet-maplibre-gl.js"></script>
+<script defer src="/lib/local-map.js"></script>
 </head>
 <body>
 <div class="wrap">
@@ -82,23 +92,28 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <main>
 <h1>Boulebanor i Härjedalen</h1>
 <p class="sub">Jämtlands län. Samlingssida för orterna i kommunen.</p>
+<dialog open id="local-map" aria-label="Karta över banor i Härjedalen">
+<div class="map-bar"><strong>3 banor</strong><button type="button" aria-expanded="false" aria-controls="map-view" hidden>Visa karta i helskärm</button></div>
+<div id="map-view" hidden></div>
+<p role="status">Se banor och koordinater i listan nedan.</p>
+</dialog>
 <p class="aeo">I kommunen Härjedalen finns 3 gratis, allmänna boulebanor utomhus. Banorna ligger bland annat i Hede, Sveg. Alla har grusunderlag där underlaget är angivet.</p>
 <p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
 <h2>Orter i kommunen Härjedalen</h2>
 <p class="near"><a href="/boulebanor/hede/">Hede</a><a href="/boulebanor/sveg/">Sveg</a></p>
 <h2>Banorna i Härjedalen</h2>
 <ol class="courts">
-<li id="osm-11704046706">
+<li id="osm-11704046706" data-lat="62.394724" data-lng="13.524332">
 <h3>Boulebana i Härjedalen</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>62.394724, 13.524332</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/11704046706" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-11704046706">Visa på kartan</a>
 </li>
-<li id="osm-965965816">
+<li id="osm-965965816" data-lat="62.441437" data-lng="12.667964">
 <h3>Boulebana i Härjedalen</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>62.441437, 12.667964</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/965965816" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-965965816">Visa på kartan</a>
 </li>
-<li id="osm-320312309">
+<li id="osm-320312309" data-lat="62.034163" data-lng="14.371788">
 <h3>Bouleparken</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>62.034163, 14.371788</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/320312309" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-320312309">Visa på kartan</a>

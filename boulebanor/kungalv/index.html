@@ -71,6 +71,16 @@ a.map:hover{filter:brightness(.97)}
 .foot a{font-weight:700;text-underline-offset:2px}
 a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 </style>
+<link rel="stylesheet" href="/lib/leaflet.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.Default.css">
+<link rel="stylesheet" href="/lib/maplibre-gl.css">
+<link rel="stylesheet" href="/lib/local-map.css">
+<script defer src="/lib/leaflet.js"></script>
+<script defer src="/lib/leaflet.markercluster.js"></script>
+<script defer src="/lib/maplibre-gl.js"></script>
+<script defer src="/lib/leaflet-maplibre-gl.js"></script>
+<script defer src="/lib/local-map.js"></script>
 </head>
 <body>
 <div class="wrap">
@@ -82,77 +92,82 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <main>
 <h1>Boulebanor i Kungälv</h1>
 <p class="sub">Västra Götalands län. Samlingssida för orterna i kommunen.</p>
+<dialog open id="local-map" aria-label="Karta över banor i Kungälv">
+<div class="map-bar"><strong>12 banor</strong><button type="button" aria-expanded="false" aria-controls="map-view" hidden>Visa karta i helskärm</button></div>
+<div id="map-view" hidden></div>
+<p role="status">Se banor och koordinater i listan nedan.</p>
+</dialog>
 <p class="aeo">I kommunen Kungälv finns 12 gratis, allmänna boulebanor utomhus. Banorna ligger bland annat i Arvidsvik, Kärna. Alla har grusunderlag där underlaget är angivet.</p>
 <p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
 <h2>Orter i kommunen Kungälv</h2>
 <p class="near"><a href="/boulebanor/arvidsvik/">Arvidsvik</a><a href="/boulebanor/karna/">Kärna</a></p>
 <h2>Banorna i Kungälv</h2>
 <ol class="courts">
-<li id="osm-10893420327">
+<li id="osm-10893420327" data-lat="57.870558" data-lng="11.961528">
 <h3>Boulebana i Kungälv</h3>
 <p class="addr">Ale</p>
 <dl class="meta"><dt>Koordinater</dt><dd>57.870558, 11.961528</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/10893420327" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=ale%2Fosm-10893420327">Visa på kartan</a>
 </li>
-<li id="osm-1172438828">
+<li id="osm-1172438828" data-lat="57.865645" data-lng="11.990616">
 <h3>Boulebana i Kungälv</h3>
 <p class="addr">Ale</p>
 <dl class="meta"><dt>Koordinater</dt><dd>57.865645, 11.990616</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1172438828" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=ale%2Fosm-1172438828">Visa på kartan</a>
 </li>
-<li id="osm-1172438829">
+<li id="osm-1172438829" data-lat="57.866652" data-lng="11.94537">
 <h3>Boulebana i Kungälv</h3>
 <p class="addr">Ale</p>
 <dl class="meta"><dt>Koordinater</dt><dd>57.866652, 11.94537</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1172438829" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=ale%2Fosm-1172438829">Visa på kartan</a>
 </li>
-<li id="osm-1172438834">
+<li id="osm-1172438834" data-lat="57.88567" data-lng="11.96057">
 <h3>Boulebana i Kungälv</h3>
 <p class="addr">Ale</p>
 <dl class="meta"><dt>Koordinater</dt><dd>57.88567, 11.96057</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1172438834" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=ale%2Fosm-1172438834">Visa på kartan</a>
 </li>
-<li id="osm-137267383">
+<li id="osm-137267383" data-lat="57.8635" data-lng="11.927151">
 <h3>Boulebana i Kungälv</h3>
 <p class="addr">Ale</p>
 <dl class="meta"><dt>Koordinater</dt><dd>57.8635, 11.927151</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/137267383" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=ale%2Fosm-137267383">Visa på kartan</a>
 </li>
-<li id="osm-1447716112">
+<li id="osm-1447716112" data-lat="57.865158" data-lng="11.818434">
 <h3>Boulebana i Kungälv</h3>
 <p class="addr">Ale</p>
 <dl class="meta"><dt>Koordinater</dt><dd>57.865158, 11.818434</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1447716112" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=ale%2Fosm-1447716112">Visa på kartan</a>
 </li>
-<li id="osm-577229228">
+<li id="osm-577229228" data-lat="57.860062" data-lng="11.923822">
 <h3>Boulebana i Kungälv</h3>
 <p class="addr">Ale</p>
 <dl class="meta"><dt>Koordinater</dt><dd>57.860062, 11.923822</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/577229228" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=ale%2Fosm-577229228">Visa på kartan</a>
 </li>
-<li id="osm-1394373778">
+<li id="osm-1394373778" data-lat="57.901881" data-lng="11.653698">
 <h3>Boulebana i Kungälv</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>57.901881, 11.653698</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1394373778" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-1394373778">Visa på kartan</a>
 </li>
-<li id="osm-276728665">
+<li id="osm-276728665" data-lat="57.890239" data-lng="11.58876">
 <h3>Boulebana i Kungälv</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>57.890239, 11.58876</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/276728665" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-276728665">Visa på kartan</a>
 </li>
-<li id="osm-7095715062">
+<li id="osm-7095715062" data-lat="57.852443" data-lng="11.71469">
 <h3>Boulebana nära Sjöhåla Strandväg</h3>
 <p class="addr">Sjöhåla Strandväg · Göteborg</p>
 <dl class="meta"><dt>Koordinater</dt><dd>57.852443, 11.71469</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/7095715062" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=goteborg%2Fosm-7095715062">Visa på kartan</a>
 </li>
-<li id="osm-1546211769">
+<li id="osm-1546211769" data-lat="57.84046" data-lng="11.698461">
 <h3>Boulebana vid Annas väg</h3>
 <p class="addr">Annas väg · Göteborg</p>
 <dl class="meta"><dt>Koordinater</dt><dd>57.84046, 11.698461</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1546211769" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=goteborg%2Fosm-1546211769">Visa på kartan</a>
 </li>
-<li id="osm-1172438851">
+<li id="osm-1172438851" data-lat="57.847623" data-lng="11.784887">
 <h3>Boulebana vid Slånvägen</h3>
 <p class="addr">Slånvägen · Göteborg</p>
 <dl class="meta"><dt>Koordinater</dt><dd>57.847623, 11.784887</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1172438851" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>

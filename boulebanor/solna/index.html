@@ -71,6 +71,16 @@ a.map:hover{filter:brightness(.97)}
 .foot a{font-weight:700;text-underline-offset:2px}
 a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 </style>
+<link rel="stylesheet" href="/lib/leaflet.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.Default.css">
+<link rel="stylesheet" href="/lib/maplibre-gl.css">
+<link rel="stylesheet" href="/lib/local-map.css">
+<script defer src="/lib/leaflet.js"></script>
+<script defer src="/lib/leaflet.markercluster.js"></script>
+<script defer src="/lib/maplibre-gl.js"></script>
+<script defer src="/lib/leaflet-maplibre-gl.js"></script>
+<script defer src="/lib/local-map.js"></script>
 </head>
 <body>
 <div class="wrap">
@@ -82,66 +92,71 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <main>
 <h1>Boulebanor i Solna</h1>
 <p class="sub">Orten och kommunen Solna, Stockholms län.</p>
+<dialog open id="local-map" aria-label="Karta över banor i Solna">
+<div class="map-bar"><strong>11 banor</strong><button type="button" aria-expanded="false" aria-controls="map-view" hidden>Visa karta i helskärm</button></div>
+<div id="map-view" hidden></div>
+<p role="status">Se banor och koordinater i listan nedan.</p>
+</dialog>
 <p class="aeo">I Solna finns 11 gratis, allmänna boulebanor utomhus. Sidan gäller både orten och kommunen Solna. Banor finns bland annat vid Furugatan / Spetsgatan, Danderyd, Byparken. Alla har grusunderlag där underlaget är angivet.</p>
 <p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
 
 <h2>Banorna i Solna</h2>
 <ol class="courts">
-<li id="bakom-olle-olsson-huset-bouleplan">
+<li id="bakom-olle-olsson-huset-bouleplan" data-lat="59.361316" data-lng="18.015932">
 <h3>Bakom Olle Olsson-huset – bouleplan</h3>
 <p class="addr">Furugatan / Spetsgatan</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.361316, 18.015932</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.solna.se/uppleva--gora/idrott-och-anlaggningar/spontanidrottsplatser" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=solna%2Fbakom-olle-olsson-huset-bouleplan">Visa på kartan</a>
 </li>
-<li id="osm-1524393688">
+<li id="osm-1524393688" data-lat="59.382084" data-lng="18.025547">
 <h3>Boulebana i Solna</h3>
 <p class="addr">Danderyd</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.382084, 18.025547</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1524393688" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=danderyd%2Fosm-1524393688">Visa på kartan</a>
 </li>
-<li id="osm-1395322917">
+<li id="osm-1395322917" data-lat="59.385149" data-lng="17.991173">
 <h3>Boulebana i Solna</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>59.385149, 17.991173</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1395322917" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=solna%2Fosm-1395322917">Visa på kartan</a>
 </li>
-<li id="osm-155447172">
+<li id="osm-155447172" data-lat="59.346953" data-lng="18.025965">
 <h3>Boulebana i Solna</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>59.346953, 18.025965</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/155447172" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=solna%2Fosm-155447172">Visa på kartan</a>
 </li>
-<li id="osm-328466324">
+<li id="osm-328466324" data-lat="59.360388" data-lng="18.013425">
 <h3>Boulebana i Solna</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>59.360388, 18.013425</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/328466324" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=solna%2Fosm-328466324">Visa på kartan</a>
 </li>
-<li id="osm-602700212">
+<li id="osm-602700212" data-lat="59.34772" data-lng="18.026984">
 <h3>Boulebana i Solna</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>59.34772, 18.026984</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/602700212" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=solna%2Fosm-602700212">Visa på kartan</a>
 </li>
-<li id="osm-683743391">
+<li id="osm-683743391" data-lat="59.360677" data-lng="18.016935">
 <h3>Boulebana i Solna</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>59.360677, 18.016935</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/683743391" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=solna%2Fosm-683743391">Visa på kartan</a>
 </li>
-<li id="osm-758396271">
+<li id="osm-758396271" data-lat="59.360905" data-lng="18.003984">
 <h3>Boulebana i Solna</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>59.360905, 18.003984</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/758396271" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=solna%2Fosm-758396271">Visa på kartan</a>
 </li>
-<li id="byparken-bouleplaner">
+<li id="byparken-bouleplaner" data-lat="59.352162" data-lng="17.984514">
 <h3>Byparken – bouleplaner</h3>
 <p class="addr">Byparken</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.352162, 17.984514</dd><dt>Underlag</dt><dd>Grus</dd><dt>Antal banor</dt><dd>2</dd><dt>Källa</dt><dd><a href="https://www.solna.se/uppleva--gora/idrott-och-anlaggningar/spontanidrottsplatser" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=solna%2Fbyparken-bouleplaner">Visa på kartan</a>
 </li>
-<li id="hagalund-vattentornet-bouleplan">
+<li id="hagalund-vattentornet-bouleplan" data-lat="59.366486" data-lng="18.009628">
 <h3>Hagalund vattentornet – bouleplan</h3>
 <p class="addr">Nedanför vattentornet · Hagalund</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.366486, 18.009628</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.solna.se/uppleva--gora/idrott-och-anlaggningar/spontanidrottsplatser" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=solna%2Fhagalund-vattentornet-bouleplan">Visa på kartan</a>
 </li>
-<li id="vasalundshallen-bouleplan">
+<li id="vasalundshallen-bouleplan" data-lat="59.367715" data-lng="17.998659">
 <h3>Vasalundshallen – bouleplan</h3>
 <p class="addr">Mellan bostadshusen och Läroverkets bollplan</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.367715, 17.998659</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.solna.se/uppleva--gora/idrott-och-anlaggningar/spontanidrottsplatser" rel="noopener noreferrer">Kommun</a></dd></dl>

@@ -71,6 +71,16 @@ a.map:hover{filter:brightness(.97)}
 .foot a{font-weight:700;text-underline-offset:2px}
 a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 </style>
+<link rel="stylesheet" href="/lib/leaflet.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.Default.css">
+<link rel="stylesheet" href="/lib/maplibre-gl.css">
+<link rel="stylesheet" href="/lib/local-map.css">
+<script defer src="/lib/leaflet.js"></script>
+<script defer src="/lib/leaflet.markercluster.js"></script>
+<script defer src="/lib/maplibre-gl.js"></script>
+<script defer src="/lib/leaflet-maplibre-gl.js"></script>
+<script defer src="/lib/local-map.js"></script>
 </head>
 <body>
 <div class="wrap">
@@ -82,17 +92,22 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <main>
 <h1>Boulebanor i Lidköping</h1>
 <p class="sub">Orten och kommunen Lidköping, Västra Götalands län.</p>
+<dialog open id="local-map" aria-label="Karta över banor i Lidköping">
+<div class="map-bar"><strong>2 banor</strong><button type="button" aria-expanded="false" aria-controls="map-view" hidden>Visa karta i helskärm</button></div>
+<div id="map-view" hidden></div>
+<p role="status">Se banor och koordinater i listan nedan.</p>
+</dialog>
 <p class="aeo">I Lidköping finns 2 gratis, allmänna boulebanor utomhus. Sidan gäller både orten och kommunen Lidköping. Alla har grusunderlag där underlaget är angivet.</p>
 <p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
 
 <h2>Banorna i Lidköping</h2>
 <ol class="courts">
-<li id="osm-498104467">
+<li id="osm-498104467" data-lat="58.440377" data-lng="13.158788">
 <h3>Boulebana i Lidköping</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>58.440377, 13.158788</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/498104467" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-498104467">Visa på kartan</a>
 </li>
-<li id="osm-1503983541">
+<li id="osm-1503983541" data-lat="58.494827" data-lng="13.140509">
 <h3>Lidköping Boulebanor</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>58.494827, 13.140509</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1503983541" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-1503983541">Visa på kartan</a>

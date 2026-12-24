@@ -71,6 +71,16 @@ a.map:hover{filter:brightness(.97)}
 .foot a{font-weight:700;text-underline-offset:2px}
 a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 </style>
+<link rel="stylesheet" href="/lib/leaflet.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.Default.css">
+<link rel="stylesheet" href="/lib/maplibre-gl.css">
+<link rel="stylesheet" href="/lib/local-map.css">
+<script defer src="/lib/leaflet.js"></script>
+<script defer src="/lib/leaflet.markercluster.js"></script>
+<script defer src="/lib/maplibre-gl.js"></script>
+<script defer src="/lib/leaflet-maplibre-gl.js"></script>
+<script defer src="/lib/local-map.js"></script>
 </head>
 <body>
 <div class="wrap">
@@ -82,28 +92,33 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <main>
 <h1>Boulebanor i Robertsfors</h1>
 <p class="sub">Västerbottens län. Samlingssida för orterna i kommunen.</p>
+<dialog open id="local-map" aria-label="Karta över banor i Robertsfors">
+<div class="map-bar"><strong>4 banor</strong><button type="button" aria-expanded="false" aria-controls="map-view" hidden>Visa karta i helskärm</button></div>
+<div id="map-view" hidden></div>
+<p role="status">Se banor och koordinater i listan nedan.</p>
+</dialog>
 <p class="aeo">I kommunen Robertsfors finns 4 gratis, allmänna boulebanor utomhus. Banorna ligger bland annat i Bygdeå, Ånäset. Alla har grusunderlag där underlaget är angivet.</p>
 <p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
 <h2>Orter i kommunen Robertsfors</h2>
 <p class="near"><a href="/boulebanor/bygdea/">Bygdeå</a><a href="/boulebanor/anaset/">Ånäset</a></p>
 <h2>Banorna i Robertsfors</h2>
 <ol class="courts">
-<li id="osm-1061737546">
+<li id="osm-1061737546" data-lat="64.281748" data-lng="21.045791">
 <h3>Boulebana i Robertsfors</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>64.281748, 21.045791</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1061737546" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=robertsfors%2Fosm-1061737546">Visa på kartan</a>
 </li>
-<li id="osm-1064013216">
+<li id="osm-1064013216" data-lat="64.191647" data-lng="20.845598">
 <h3>Boulebana i Robertsfors</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>64.191647, 20.845598</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1064013216" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=robertsfors%2Fosm-1064013216">Visa på kartan</a>
 </li>
-<li id="osm-1112695285">
+<li id="osm-1112695285" data-lat="64.158234" data-lng="20.972145">
 <h3>Boulebana i Robertsfors</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>64.158234, 20.972145</dd><dt>Underlag</dt><dd>Grus</dd><dt>Antal banor</dt><dd>2</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1112695285" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=robertsfors%2Fosm-1112695285">Visa på kartan</a>
 </li>
-<li id="stenmyrparken-boulebana">
+<li id="stenmyrparken-boulebana" data-lat="64.061089" data-lng="20.853516">
 <h3>Stenmyrparken – boulebana</h3>
 <p class="addr">Stenmyrparken, Bygdeå · Bygdeå</p>
 <dl class="meta"><dt>Koordinater</dt><dd>64.061089, 20.853516</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.robertsfors.se/upplevaochgora/idrottmotionochfriluftsliv/idrottsanlaggningar/ovrigaanlaggningar/stenmyrparken.872.html" rel="noopener noreferrer">Kommun</a></dd></dl>

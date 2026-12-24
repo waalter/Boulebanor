@@ -71,6 +71,16 @@ a.map:hover{filter:brightness(.97)}
 .foot a{font-weight:700;text-underline-offset:2px}
 a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 </style>
+<link rel="stylesheet" href="/lib/leaflet.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.Default.css">
+<link rel="stylesheet" href="/lib/maplibre-gl.css">
+<link rel="stylesheet" href="/lib/local-map.css">
+<script defer src="/lib/leaflet.js"></script>
+<script defer src="/lib/leaflet.markercluster.js"></script>
+<script defer src="/lib/maplibre-gl.js"></script>
+<script defer src="/lib/leaflet-maplibre-gl.js"></script>
+<script defer src="/lib/local-map.js"></script>
 </head>
 <body>
 <div class="wrap">
@@ -82,39 +92,44 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <main>
 <h1>Boulebanor i Karlshamn</h1>
 <p class="sub">Blekinge län. Samlingssida för orterna i kommunen.</p>
+<dialog open id="local-map" aria-label="Karta över banor i Karlshamn">
+<div class="map-bar"><strong>6 banor</strong><button type="button" aria-expanded="false" aria-controls="map-view" hidden>Visa karta i helskärm</button></div>
+<div id="map-view" hidden></div>
+<p role="status">Se banor och koordinater i listan nedan.</p>
+</dialog>
 <p class="aeo">I kommunen Karlshamn finns 6 gratis, allmänna boulebanor utomhus. Banorna ligger bland annat i Mörrum. Alla har grusunderlag där underlaget är angivet.</p>
 <p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
 <h2>Orter i kommunen Karlshamn</h2>
 <p class="near"><a href="/boulebanor/morrum/">Mörrum</a></p>
 <h2>Banorna i Karlshamn</h2>
 <ol class="courts">
-<li id="osm-1189947285">
+<li id="osm-1189947285" data-lat="56.16752" data-lng="14.969851">
 <h3>Boulebana i Karlshamn</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>56.16752, 14.969851</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1189947285" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=karlshamn%2Fosm-1189947285">Visa på kartan</a>
 </li>
-<li id="osm-1308130882">
+<li id="osm-1308130882" data-lat="56.146601" data-lng="14.752315">
 <h3>Boulebana i Karlshamn</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>56.146601, 14.752315</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1308130882" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=karlshamn%2Fosm-1308130882">Visa på kartan</a>
 </li>
-<li id="osm-13094819870">
+<li id="osm-13094819870" data-lat="56.172693" data-lng="15.04722">
 <h3>Boulebana i Karlshamn</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>56.172693, 15.04722</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/13094819870" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=karlshamn%2Fosm-13094819870">Visa på kartan</a>
 </li>
-<li id="osm-992157977">
+<li id="osm-992157977" data-lat="56.190863" data-lng="14.761322">
 <h3>Boulebana i Karlshamn</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>56.190863, 14.761322</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/992157977" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=karlshamn%2Fosm-992157977">Visa på kartan</a>
 </li>
-<li id="morrums-idrottsplats-boulebanor">
+<li id="morrums-idrottsplats-boulebanor" data-lat="56.192857" data-lng="14.753255">
 <h3>Mörrums idrottsplats – boulebanor</h3>
 <p class="addr">Mörrums IP · Mörrum</p>
 <dl class="meta"><dt>Koordinater</dt><dd>56.192857, 14.753255</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.karlshamn.se/uppleva-och-gora/lokaler-och-anlaggningar/idrottsplatser/" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=karlshamn%2Fmorrums-idrottsplats-boulebanor">Visa på kartan</a>
 </li>
-<li id="osterslatts-spontanpark-boulebana">
+<li id="osterslatts-spontanpark-boulebana" data-lat="56.170172" data-lng="14.863128">
 <h3>Österslätts spontanpark – boulebana</h3>
 <p class="addr">Österslätt</p>
 <dl class="meta"><dt>Koordinater</dt><dd>56.170172, 14.863128</dd><dt>Underlag</dt><dd>Grus</dd><dt>Position</dt><dd>Ungefärlig</dd><dt>Källa</dt><dd><a href="https://www.karlshamn.se/uppleva-och-gora/lokaler-och-anlaggningar/spontanidrottsplatser/" rel="noopener noreferrer">Kommun</a></dd></dl>

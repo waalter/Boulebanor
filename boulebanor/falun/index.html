@@ -71,6 +71,16 @@ a.map:hover{filter:brightness(.97)}
 .foot a{font-weight:700;text-underline-offset:2px}
 a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 </style>
+<link rel="stylesheet" href="/lib/leaflet.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.Default.css">
+<link rel="stylesheet" href="/lib/maplibre-gl.css">
+<link rel="stylesheet" href="/lib/local-map.css">
+<script defer src="/lib/leaflet.js"></script>
+<script defer src="/lib/leaflet.markercluster.js"></script>
+<script defer src="/lib/maplibre-gl.js"></script>
+<script defer src="/lib/leaflet-maplibre-gl.js"></script>
+<script defer src="/lib/local-map.js"></script>
 </head>
 <body>
 <div class="wrap">
@@ -82,67 +92,72 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <main>
 <h1>Boulebanor i Falun</h1>
 <p class="sub">Dalarnas län. Samlingssida för orterna i kommunen.</p>
+<dialog open id="local-map" aria-label="Karta över banor i Falun">
+<div class="map-bar"><strong>10 banor</strong><button type="button" aria-expanded="false" aria-controls="map-view" hidden>Visa karta i helskärm</button></div>
+<div id="map-view" hidden></div>
+<p role="status">Se banor och koordinater i listan nedan.</p>
+</dialog>
 <p class="aeo">I kommunen Falun finns 10 gratis, allmänna boulebanor utomhus. Banorna ligger bland annat i Sågmyra, Vika. Alla har grusunderlag där underlaget är angivet.</p>
 <p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
 <h2>Orter i kommunen Falun</h2>
 <p class="near"><a href="/boulebanor/sagmyra/">Sågmyra</a><a href="/boulebanor/vika/">Vika</a></p>
 <h2>Banorna i Falun</h2>
 <ol class="courts">
-<li id="osm-897506649">
+<li id="osm-897506649" data-lat="60.625147" data-lng="15.597613">
 <h3>Boulebana nära Boule</h3>
 <p class="addr">Boule</p>
 <dl class="meta"><dt>Koordinater</dt><dd>60.625147, 15.597613</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/897506649" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=falun%2Fosm-897506649">Visa på kartan</a>
 </li>
-<li id="osm-1304160245">
+<li id="osm-1304160245" data-lat="60.623085" data-lng="15.604637">
 <h3>Boulebana nära Herrhagsvägen</h3>
 <p class="addr">Herrhagsvägen</p>
 <dl class="meta"><dt>Koordinater</dt><dd>60.623085, 15.604637</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1304160245" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=falun%2Fosm-1304160245">Visa på kartan</a>
 </li>
-<li id="osm-914685248">
+<li id="osm-914685248" data-lat="60.596842" data-lng="15.654034">
 <h3>Boulebana nära Strandvägen</h3>
 <p class="addr">Strandvägen</p>
 <dl class="meta"><dt>Koordinater</dt><dd>60.596842, 15.654034</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/914685248" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=falun%2Fosm-914685248">Visa på kartan</a>
 </li>
-<li id="osm-945571569">
+<li id="osm-945571569" data-lat="60.597161" data-lng="15.63597">
 <h3>Boulebana nära Sturegatan</h3>
 <p class="addr">Sturegatan</p>
 <dl class="meta"><dt>Koordinater</dt><dd>60.597161, 15.63597</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/945571569" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=falun%2Fosm-945571569">Visa på kartan</a>
 </li>
-<li id="osm-2451271530">
+<li id="osm-2451271530" data-lat="60.619311" data-lng="15.619414">
 <h3>Boulebana nära Tegelvägen</h3>
 <p class="addr">Tegelvägen</p>
 <dl class="meta"><dt>Koordinater</dt><dd>60.619311, 15.619414</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/2451271530" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=falun%2Fosm-2451271530">Visa på kartan</a>
 </li>
-<li id="osm-7084861049">
+<li id="osm-7084861049" data-lat="60.519189" data-lng="15.716847">
 <h3>Boulebana nära Vikavägen</h3>
 <p class="addr">Vikavägen</p>
 <dl class="meta"><dt>Koordinater</dt><dd>60.519189, 15.716847</dd><dt>Underlag</dt><dd>Grus</dd><dt>Antal banor</dt><dd>2</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/7084861049" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=falun%2Fosm-7084861049">Visa på kartan</a>
 </li>
-<li id="kalgarden-boulebanor">
+<li id="kalgarden-boulebanor" data-lat="60.607007" data-lng="15.632306">
 <h3>Kålgården – boulebanor</h3>
 <p class="addr">Kålgården</p>
 <dl class="meta"><dt>Koordinater</dt><dd>60.607007, 15.632306</dd><dt>Underlag</dt><dd>Grus</dd><dt>Position</dt><dd>Ungefärlig</dd><dt>Källa</dt><dd><a href="https://service2.falun.se/forslag/file/4061/0" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=falun%2Fkalgarden-boulebanor">Visa på kartan</a>
 </li>
-<li id="nybroparken-bouleplan">
+<li id="nybroparken-bouleplan" data-lat="60.608003" data-lng="15.618837">
 <h3>Nybroparken – bouleplan</h3>
 <p class="addr">Gamla Herrgården</p>
 <dl class="meta"><dt>Koordinater</dt><dd>60.608003, 15.618837</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.falun.se/trafik-gata--park/torg-och-allmanna-platser/lekplatser/nybroparken.html" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=falun%2Fnybroparken-bouleplan">Visa på kartan</a>
 </li>
-<li id="osm-727814102">
+<li id="osm-727814102" data-lat="60.712823" data-lng="15.289803">
 <h3>Svinhusets bouleplan</h3>
 <p class="addr">Rättvik</p>
 <dl class="meta"><dt>Koordinater</dt><dd>60.712823, 15.289803</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/727814102" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=rattvik%2Fosm-727814102">Visa på kartan</a>
 </li>
-<li id="vasaparken-bouleplan">
+<li id="vasaparken-bouleplan" data-lat="60.60544" data-lng="15.641093">
 <h3>Vasaparken – bouleplan</h3>
 <p class="addr">Vasastaden</p>
 <dl class="meta"><dt>Koordinater</dt><dd>60.60544, 15.641093</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.falun.se/vasaparken" rel="noopener noreferrer">Kommun</a></dd></dl>

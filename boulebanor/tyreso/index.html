@@ -71,6 +71,16 @@ a.map:hover{filter:brightness(.97)}
 .foot a{font-weight:700;text-underline-offset:2px}
 a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 </style>
+<link rel="stylesheet" href="/lib/leaflet.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.Default.css">
+<link rel="stylesheet" href="/lib/maplibre-gl.css">
+<link rel="stylesheet" href="/lib/local-map.css">
+<script defer src="/lib/leaflet.js"></script>
+<script defer src="/lib/leaflet.markercluster.js"></script>
+<script defer src="/lib/maplibre-gl.js"></script>
+<script defer src="/lib/leaflet-maplibre-gl.js"></script>
+<script defer src="/lib/local-map.js"></script>
 </head>
 <body>
 <div class="wrap">
@@ -82,33 +92,38 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <main>
 <h1>Boulebanor i Tyresö</h1>
 <p class="sub">Orten och kommunen Tyresö, Stockholms län.</p>
+<dialog open id="local-map" aria-label="Karta över banor i Tyresö">
+<div class="map-bar"><strong>5 banor</strong><button type="button" aria-expanded="false" aria-controls="map-view" hidden>Visa karta i helskärm</button></div>
+<div id="map-view" hidden></div>
+<p role="status">Se banor och koordinater i listan nedan.</p>
+</dialog>
 <p class="aeo">I Tyresö finns 5 gratis, allmänna boulebanor utomhus. Sidan gäller både orten och kommunen Tyresö. Banor finns bland annat vid Amaryllisparken, Haninge, Gärdesvägen. Alla har grusunderlag där underlaget är angivet.</p>
 <p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
 
 <h2>Banorna i Tyresö</h2>
 <ol class="courts">
-<li id="amaryllisparken-bouleplaner">
+<li id="amaryllisparken-bouleplaner" data-lat="59.243772" data-lng="18.201364">
 <h3>Amaryllisparken – bouleplaner</h3>
 <p class="addr">Amaryllisparken</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.243772, 18.201364</dd><dt>Underlag</dt><dd>Grus</dd><dt>Antal banor</dt><dd>16</dd><dt>Källa</dt><dd><a href="https://www.tyreso.se/uppleva--gora/idrottshallar-lokaler-och-anlaggningar/platser-for-spontanidrott.html" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=tyreso%2Famaryllisparken-bouleplaner">Visa på kartan</a>
 </li>
-<li id="osm-1315974922">
+<li id="osm-1315974922" data-lat="59.241927" data-lng="18.233808">
 <h3>Boulebana i Tyresö</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>59.241927, 18.233808</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1315974922" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=tyreso%2Fosm-1315974922">Visa på kartan</a>
 </li>
-<li id="osm-151488229">
+<li id="osm-151488229" data-lat="59.240078" data-lng="18.217458">
 <h3>Boulebana i Tyresö</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>59.240078, 18.217458</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/151488229" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=tyreso%2Fosm-151488229">Visa på kartan</a>
 </li>
-<li id="osm-803834016">
+<li id="osm-803834016" data-lat="59.218011" data-lng="18.301501">
 <h3>Boulebana i Tyresö</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>59.218011, 18.301501</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/803834016" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=tyreso%2Fosm-803834016">Visa på kartan</a>
 </li>
-<li id="osm-129003219">
+<li id="osm-129003219" data-lat="59.221335" data-lng="18.194699">
 <h3>Boulebana vid Gärdesvägen</h3>
 <p class="addr">Gärdesvägen · Haninge</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.221335, 18.194699</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/129003219" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>

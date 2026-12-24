@@ -71,6 +71,16 @@ a.map:hover{filter:brightness(.97)}
 .foot a{font-weight:700;text-underline-offset:2px}
 a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 </style>
+<link rel="stylesheet" href="/lib/leaflet.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.Default.css">
+<link rel="stylesheet" href="/lib/maplibre-gl.css">
+<link rel="stylesheet" href="/lib/local-map.css">
+<script defer src="/lib/leaflet.js"></script>
+<script defer src="/lib/leaflet.markercluster.js"></script>
+<script defer src="/lib/maplibre-gl.js"></script>
+<script defer src="/lib/leaflet-maplibre-gl.js"></script>
+<script defer src="/lib/local-map.js"></script>
 </head>
 <body>
 <div class="wrap">
@@ -82,13 +92,18 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <main>
 <h1>Boulebanor i Hörnefors</h1>
 <p class="sub">kommunen Umeå, Västerbottens län.</p>
+<dialog open id="local-map" aria-label="Karta över banor i Hörnefors">
+<div class="map-bar"><strong>1 bana</strong><button type="button" aria-expanded="false" aria-controls="map-view" hidden>Visa karta i helskärm</button></div>
+<div id="map-view" hidden></div>
+<p role="status">Se banor och koordinater i listan nedan.</p>
+</dialog>
 <p class="aeo">I Hörnefors finns 1 gratis, allmän boulebana utomhus. Banor finns bland annat vid Nordahlsvallen, Hörnefors. Alla har grusunderlag där underlaget är angivet.</p>
 <p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
 <h2>Kommunen</h2>
 <p>Fler banor finns på sidan för <a href="/boulebanor/umea/">kommunen Umeå</a>.</p>
 <h2>Banorna i Hörnefors</h2>
 <ol class="courts">
-<li id="nordahlsvallen">
+<li id="nordahlsvallen" data-lat="63.621151" data-lng="19.906671">
 <h3>Nordahlsvallen (Hörnefors) – boulebana</h3>
 <p class="addr">Nordahlsvallen, Hörnefors · Hörnefors</p>
 <dl class="meta"><dt>Koordinater</dt><dd>63.621151, 19.906671</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="http://anlaggningsregister.umea.se/VisaAnlaggningPublikt.aspx?iAnlaggningsID=469" rel="noopener noreferrer">Kommun</a></dd></dl>

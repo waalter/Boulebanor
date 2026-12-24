@@ -71,6 +71,16 @@ a.map:hover{filter:brightness(.97)}
 .foot a{font-weight:700;text-underline-offset:2px}
 a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 </style>
+<link rel="stylesheet" href="/lib/leaflet.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.Default.css">
+<link rel="stylesheet" href="/lib/maplibre-gl.css">
+<link rel="stylesheet" href="/lib/local-map.css">
+<script defer src="/lib/leaflet.js"></script>
+<script defer src="/lib/leaflet.markercluster.js"></script>
+<script defer src="/lib/maplibre-gl.js"></script>
+<script defer src="/lib/leaflet-maplibre-gl.js"></script>
+<script defer src="/lib/local-map.js"></script>
 </head>
 <body>
 <div class="wrap">
@@ -82,43 +92,48 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <main>
 <h1>Boulebanor i Skellefteå</h1>
 <p class="sub">Orten och kommunen Skellefteå, Västerbottens län.</p>
+<dialog open id="local-map" aria-label="Karta över banor i Skellefteå">
+<div class="map-bar"><strong>7 banor</strong><button type="button" aria-expanded="false" aria-controls="map-view" hidden>Visa karta i helskärm</button></div>
+<div id="map-view" hidden></div>
+<p role="status">Se banor och koordinater i listan nedan.</p>
+</dialog>
 <p class="aeo">I Skellefteå finns 7 gratis, allmänna boulebanor utomhus. Sidan gäller både orten och kommunen Skellefteå. Banor finns bland annat vid Sjungande dalen, Ålund. Alla har grusunderlag där underlaget är angivet.</p>
 <p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
 
 <h2>Banorna i Skellefteå</h2>
 <ol class="courts">
-<li id="osm-1537800366">
+<li id="osm-1537800366" data-lat="65.035812" data-lng="21.55527">
 <h3>Boulebana i Skellefteå</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>65.035812, 21.55527</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1537800366" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-1537800366">Visa på kartan</a>
 </li>
-<li id="osm-202956084">
+<li id="osm-202956084" data-lat="64.753972" data-lng="20.946806">
 <h3>Boulebana i Skellefteå</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>64.753972, 20.946806</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/202956084" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=skelleftea%2Fosm-202956084">Visa på kartan</a>
 </li>
-<li id="osm-365175383">
+<li id="osm-365175383" data-lat="64.933479" data-lng="20.954673">
 <h3>Boulebana i Skellefteå</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>64.933479, 20.954673</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/365175383" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=skelleftea%2Fosm-365175383">Visa på kartan</a>
 </li>
-<li id="osm-436724052">
+<li id="osm-436724052" data-lat="64.7903" data-lng="21.109193">
 <h3>Boulebana i Skellefteå</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>64.7903, 21.109193</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/436724052" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=skelleftea%2Fosm-436724052">Visa på kartan</a>
 </li>
-<li id="osm-551973076">
+<li id="osm-551973076" data-lat="64.742405" data-lng="20.992055">
 <h3>Boulebana i Skellefteå</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>64.742405, 20.992055</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/551973076" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=skelleftea%2Fosm-551973076">Visa på kartan</a>
 </li>
-<li id="skogslekparken-sjungande-dalen-boule">
+<li id="skogslekparken-sjungande-dalen-boule" data-lat="64.763067" data-lng="20.928409">
 <h3>Skogslekparken Sjungande dalen – boule</h3>
 <p class="addr">Sjungande dalen</p>
 <dl class="meta"><dt>Koordinater</dt><dd>64.763067, 20.928409</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://skelleftea.se/skelleftea-vaxer/skelleftea-vaxer/arkiv/genomforda-projekt/2022-07-01-skogslekparken-pa-sjungande-dalen" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=skelleftea%2Fskogslekparken-sjungande-dalen-boule">Visa på kartan</a>
 </li>
-<li id="alund-byagard-boule">
+<li id="alund-byagard-boule" data-lat="65.135049" data-lng="21.009648">
 <h3>Ålund byagård – boule</h3>
 <p class="addr">Ålund</p>
 <dl class="meta"><dt>Koordinater</dt><dd>65.135049, 21.009648</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://skelleftea.se/invanare/startsida/uppleva-och-gora/motesplatser/samlingslokaler-byagardar/samlingslokaler/2021-03-05-alund-byagard" rel="noopener noreferrer">Kommun</a></dd></dl>

@@ -71,6 +71,16 @@ a.map:hover{filter:brightness(.97)}
 .foot a{font-weight:700;text-underline-offset:2px}
 a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 </style>
+<link rel="stylesheet" href="/lib/leaflet.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.Default.css">
+<link rel="stylesheet" href="/lib/maplibre-gl.css">
+<link rel="stylesheet" href="/lib/local-map.css">
+<script defer src="/lib/leaflet.js"></script>
+<script defer src="/lib/leaflet.markercluster.js"></script>
+<script defer src="/lib/maplibre-gl.js"></script>
+<script defer src="/lib/leaflet-maplibre-gl.js"></script>
+<script defer src="/lib/local-map.js"></script>
 </head>
 <body>
 <div class="wrap">
@@ -82,60 +92,65 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <main>
 <h1>Boulebanor i Järfälla</h1>
 <p class="sub">Orten och kommunen Järfälla, Stockholms län.</p>
+<dialog open id="local-map" aria-label="Karta över banor i Järfälla">
+<div class="map-bar"><strong>9 banor</strong><button type="button" aria-expanded="false" aria-controls="map-view" hidden>Visa karta i helskärm</button></div>
+<div id="map-view" hidden></div>
+<p role="status">Se banor och koordinater i listan nedan.</p>
+</dialog>
 <p class="aeo">I Järfälla finns 9 gratis, allmänna boulebanor utomhus. Sidan gäller både orten och kommunen Järfälla. Banor finns bland annat vid Salem, Upplands-Bro, Sollentuna. Alla har grusunderlag där underlaget är angivet.</p>
 <p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
 
 <h2>Banorna i Järfälla</h2>
 <ol class="courts">
-<li id="osm-1535773974">
+<li id="osm-1535773974" data-lat="59.286707" data-lng="17.769537">
 <h3>Boulebana i Järfälla</h3>
 <p class="addr">Salem</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.286707, 17.769537</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1535773974" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=salem%2Fosm-1535773974">Visa på kartan</a>
 </li>
-<li id="osm-1533848420">
+<li id="osm-1533848420" data-lat="59.477209" data-lng="17.805298">
 <h3>Boulebana i Järfälla</h3>
 <p class="addr">Upplands-Bro</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.477209, 17.805298</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1533848420" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=upplands-bro%2Fosm-1533848420">Visa på kartan</a>
 </li>
-<li id="osm-1060576187">
+<li id="osm-1060576187" data-lat="59.417911" data-lng="17.800696">
 <h3>Boulebana vid Avstyckningsvägen</h3>
 <p class="addr">Avstyckningsvägen · Sollentuna</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.417911, 17.800696</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1060576187" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=sollentuna%2Fosm-1060576187">Visa på kartan</a>
 </li>
-<li id="osm-344339015">
+<li id="osm-344339015" data-lat="59.457977" data-lng="17.815024">
 <h3>Boulebana vid Kopparvägen</h3>
 <p class="addr">Kopparvägen · Sollentuna</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.457977, 17.815024</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/344339015" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=sollentuna%2Fosm-344339015">Visa på kartan</a>
 </li>
-<li id="osm-752936600">
+<li id="osm-752936600" data-lat="59.420796" data-lng="17.828064">
 <h3>Boulebana vid Mjölnarvägen</h3>
 <p class="addr">Mjölnarvägen · Sollentuna</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.420796, 17.828064</dd><dt>Underlag</dt><dd>Grus</dd><dt>Antal banor</dt><dd>2</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/752936600" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=sollentuna%2Fosm-752936600">Visa på kartan</a>
 </li>
-<li id="osm-718416092">
+<li id="osm-718416092" data-lat="59.421659" data-lng="17.821625">
 <h3>Boulebana vid Månadsvägen</h3>
 <p class="addr">Månadsvägen · Sollentuna</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.421659, 17.821625</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/718416092" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=sollentuna%2Fosm-718416092">Visa på kartan</a>
 </li>
-<li id="osm-1536252721">
+<li id="osm-1536252721" data-lat="59.43473" data-lng="17.788084">
 <h3>Boulebana vid Snutenvägen</h3>
 <p class="addr">Snutenvägen · Sollentuna</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.43473, 17.788084</dd><dt>Underlag</dt><dd>Grus</dd><dt>Antal banor</dt><dd>2</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1536252721" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=sollentuna%2Fosm-1536252721">Visa på kartan</a>
 </li>
-<li id="osm-748787166">
+<li id="osm-748787166" data-lat="59.422351" data-lng="17.823881">
 <h3>Boulebana vid Veckovägen</h3>
 <p class="addr">Veckovägen · Sollentuna</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.422351, 17.823881</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/748787166" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=sollentuna%2Fosm-748787166">Visa på kartan</a>
 </li>
-<li id="osm-136866939">
+<li id="osm-136866939" data-lat="59.406636" data-lng="17.853024">
 <h3>Boulebana vid Äggelundavägen</h3>
 <p class="addr">Äggelundavägen · Sollentuna</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.406636, 17.853024</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/136866939" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>

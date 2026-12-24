@@ -71,6 +71,16 @@ a.map:hover{filter:brightness(.97)}
 .foot a{font-weight:700;text-underline-offset:2px}
 a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 </style>
+<link rel="stylesheet" href="/lib/leaflet.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.Default.css">
+<link rel="stylesheet" href="/lib/maplibre-gl.css">
+<link rel="stylesheet" href="/lib/local-map.css">
+<script defer src="/lib/leaflet.js"></script>
+<script defer src="/lib/leaflet.markercluster.js"></script>
+<script defer src="/lib/maplibre-gl.js"></script>
+<script defer src="/lib/leaflet-maplibre-gl.js"></script>
+<script defer src="/lib/local-map.js"></script>
 </head>
 <body>
 <div class="wrap">
@@ -82,25 +92,30 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <main>
 <h1>Boulebanor i Eslöv</h1>
 <p class="sub">Skåne län. Samlingssida för orterna i kommunen.</p>
+<dialog open id="local-map" aria-label="Karta över banor i Eslöv">
+<div class="map-bar"><strong>3 banor</strong><button type="button" aria-expanded="false" aria-controls="map-view" hidden>Visa karta i helskärm</button></div>
+<div id="map-view" hidden></div>
+<p role="status">Se banor och koordinater i listan nedan.</p>
+</dialog>
 <p class="aeo">I kommunen Eslöv finns 3 gratis, allmänna boulebanor utomhus. Banorna ligger bland annat i Flyinge, Löberöd, Stockamöllan. Alla har grusunderlag där underlaget är angivet.</p>
 <p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
 <h2>Orter i kommunen Eslöv</h2>
 <p class="near"><a href="/boulebanor/flyinge/">Flyinge</a><a href="/boulebanor/loberod/">Löberöd</a><a href="/boulebanor/stockamollan/">Stockamöllan</a></p>
 <h2>Banorna i Eslöv</h2>
 <ol class="courts">
-<li id="osm-343486260">
+<li id="osm-343486260" data-lat="55.756096" data-lng="13.370684">
 <h3>Boulebana i Eslöv</h3>
 <p class="addr">Hörby</p>
 <dl class="meta"><dt>Koordinater</dt><dd>55.756096, 13.370684</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/343486260" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=horby%2Fosm-343486260">Visa på kartan</a>
 </li>
-<li id="osm-372358987">
+<li id="osm-372358987" data-lat="55.772622" data-lng="13.515086">
 <h3>Boulebana i Eslöv</h3>
 <p class="addr">Hörby</p>
 <dl class="meta"><dt>Koordinater</dt><dd>55.772622, 13.515086</dd><dt>Underlag</dt><dd>Grus</dd><dt>Antal banor</dt><dd>2</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/372358987" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=horby%2Fosm-372358987">Visa på kartan</a>
 </li>
-<li id="osm-25590666">
+<li id="osm-25590666" data-lat="55.946132" data-lng="13.371962">
 <h3>Boulebana i Eslöv</h3>
 <p class="addr">Svalöv</p>
 <dl class="meta"><dt>Koordinater</dt><dd>55.946132, 13.371962</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/25590666" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>

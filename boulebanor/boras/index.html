@@ -71,6 +71,16 @@ a.map:hover{filter:brightness(.97)}
 .foot a{font-weight:700;text-underline-offset:2px}
 a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 </style>
+<link rel="stylesheet" href="/lib/leaflet.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.Default.css">
+<link rel="stylesheet" href="/lib/maplibre-gl.css">
+<link rel="stylesheet" href="/lib/local-map.css">
+<script defer src="/lib/leaflet.js"></script>
+<script defer src="/lib/leaflet.markercluster.js"></script>
+<script defer src="/lib/maplibre-gl.js"></script>
+<script defer src="/lib/leaflet-maplibre-gl.js"></script>
+<script defer src="/lib/local-map.js"></script>
 </head>
 <body>
 <div class="wrap">
@@ -82,40 +92,45 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <main>
 <h1>Boulebanor i Borås</h1>
 <p class="sub">Västra Götalands län. Samlingssida för orterna i kommunen.</p>
+<dialog open id="local-map" aria-label="Karta över banor i Borås">
+<div class="map-bar"><strong>6 banor</strong><button type="button" aria-expanded="false" aria-controls="map-view" hidden>Visa karta i helskärm</button></div>
+<div id="map-view" hidden></div>
+<p role="status">Se banor och koordinater i listan nedan.</p>
+</dialog>
 <p class="aeo">I kommunen Borås finns 6 gratis, allmänna boulebanor utomhus. Banorna ligger bland annat i Rydboholm. Alla har grusunderlag där underlaget är angivet.</p>
 <p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
 <h2>Orter i kommunen Borås</h2>
 <p class="near"><a href="/boulebanor/rydboholm/">Rydboholm</a></p>
 <h2>Banorna i Borås</h2>
 <ol class="courts">
-<li id="osm-1557270451">
+<li id="osm-1557270451" data-lat="57.653668" data-lng="12.885202">
 <h3>Boulebana i Borås</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>57.653668, 12.885202</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1557270451" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=boras%2Fosm-1557270451">Visa på kartan</a>
 </li>
-<li id="osm-167718009">
+<li id="osm-167718009" data-lat="57.706015" data-lng="12.977041">
 <h3>Boulebana i Borås</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>57.706015, 12.977041</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.boras.se/upplevaochgora/lekplatserochaktivitetsplatser/aktivitetsplatser/aktivitetsplatskransmossen.4.3b29b67316969b79ae31284d.html" rel="noopener noreferrer">OpenStreetMap och kommun</a></dd></dl>
 <a class="map" href="/?bana=boras%2Fosm-167718009">Visa på kartan</a>
 </li>
-<li id="osm-488088853">
+<li id="osm-488088853" data-lat="57.60388" data-lng="12.795737">
 <h3>Boulebana i Borås</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>57.60388, 12.795737</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/488088853" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=boras%2Fosm-488088853">Visa på kartan</a>
 </li>
-<li id="kransmossen-boulebana">
+<li id="kransmossen-boulebana" data-lat="57.706581" data-lng="12.978447">
 <h3>Kransmossen – boulebana</h3>
 <p class="addr">Kransmossen</p>
 <dl class="meta"><dt>Koordinater</dt><dd>57.706581, 12.978447</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.boras.se/upplevaochgora/lekplatserochaktivitetsplatser/aktivitetsplatser/aktivitetsplatskransmossen.4.3b29b67316969b79ae31284d.html" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=boras%2Fkransmossen-boulebana">Visa på kartan</a>
 </li>
-<li id="kypegarden-boulebana">
+<li id="kypegarden-boulebana" data-lat="57.741761" data-lng="12.957807">
 <h3>Kypegården – boulebana</h3>
 <p class="addr">Kypegården</p>
 <dl class="meta"><dt>Koordinater</dt><dd>57.741761, 12.957807</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.boras.se/upplevaochgora/lekplatserochaktivitetsplatser/aktivitetsplatser/aktivitetsplatskypegarden.4.3b29b67316969b79ae32aa21.html" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=boras%2Fkypegarden-boulebana">Visa på kartan</a>
 </li>
-<li id="ymergarden-boulebana">
+<li id="ymergarden-boulebana" data-lat="57.740827" data-lng="13.003391">
 <h3>Ymergården – boulebana</h3>
 <p class="addr">Ymergården</p>
 <dl class="meta"><dt>Koordinater</dt><dd>57.740827, 13.003391</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.boras.se/upplevaochgora/lekplatserochaktivitetsplatser/aktivitetsplatser/utegymochhinderbanor/utegymymergarden.4.475fb4b71757ad6c4f6245b5.html" rel="noopener noreferrer">Kommun</a></dd></dl>

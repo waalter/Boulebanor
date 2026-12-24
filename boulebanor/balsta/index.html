@@ -71,6 +71,16 @@ a.map:hover{filter:brightness(.97)}
 .foot a{font-weight:700;text-underline-offset:2px}
 a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 </style>
+<link rel="stylesheet" href="/lib/leaflet.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.Default.css">
+<link rel="stylesheet" href="/lib/maplibre-gl.css">
+<link rel="stylesheet" href="/lib/local-map.css">
+<script defer src="/lib/leaflet.js"></script>
+<script defer src="/lib/leaflet.markercluster.js"></script>
+<script defer src="/lib/maplibre-gl.js"></script>
+<script defer src="/lib/leaflet-maplibre-gl.js"></script>
+<script defer src="/lib/local-map.js"></script>
 </head>
 <body>
 <div class="wrap">
@@ -82,13 +92,18 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <main>
 <h1>Boulebanor i Bålsta</h1>
 <p class="sub">kommunen Håbo, Uppsala län.</p>
+<dialog open id="local-map" aria-label="Karta över banor i Bålsta">
+<div class="map-bar"><strong>1 bana</strong><button type="button" aria-expanded="false" aria-controls="map-view" hidden>Visa karta i helskärm</button></div>
+<div id="map-view" hidden></div>
+<p role="status">Se banor och koordinater i listan nedan.</p>
+</dialog>
 <p class="aeo">I Bålsta finns 1 gratis, allmän boulebana utomhus. Banor finns bland annat vid Upplands-Bro. Alla har grusunderlag där underlaget är angivet.</p>
 <p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
 <h2>Kommunen</h2>
 <p>Fler banor finns på sidan för <a href="/boulebanor/habo/">kommunen Håbo</a>.</p>
 <h2>Banorna i Bålsta</h2>
 <ol class="courts">
-<li id="osm-960096519">
+<li id="osm-960096519" data-lat="59.570447" data-lng="17.52129">
 <h3>Boulebana i Håbo</h3>
 <p class="addr">Upplands-Bro</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.570447, 17.52129</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/960096519" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>

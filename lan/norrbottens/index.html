@@ -71,6 +71,16 @@ a.map:hover{filter:brightness(.97)}
 .foot a{font-weight:700;text-underline-offset:2px}
 a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 </style>
+<link rel="stylesheet" href="/lib/leaflet.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.Default.css">
+<link rel="stylesheet" href="/lib/maplibre-gl.css">
+<link rel="stylesheet" href="/lib/local-map.css">
+<script defer src="/lib/leaflet.js"></script>
+<script defer src="/lib/leaflet.markercluster.js"></script>
+<script defer src="/lib/maplibre-gl.js"></script>
+<script defer src="/lib/leaflet-maplibre-gl.js"></script>
+<script defer src="/lib/local-map.js"></script>
 </head>
 <body>
 <div class="wrap">
@@ -82,118 +92,123 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <main>
 <h1>Boulebanor i Norrbottens län</h1>
 
+<dialog open id="local-map" aria-label="Karta över banor i Norrbottens län">
+<div class="map-bar"><strong>20 banor</strong><button type="button" aria-expanded="false" aria-controls="map-view" hidden>Visa karta i helskärm</button></div>
+<div id="map-view" hidden></div>
+<p role="status">Se banor och koordinater i listan nedan.</p>
+</dialog>
 <p class="aeo">I Norrbottens län finns 20 gratis, allmänna boulebanor utomhus i 6 kommuner. Flest banor finns i Kalix, Piteå, Gällivare. Alla har grusunderlag där underlaget är angivet.</p>
 <p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
 <h2>Kommuner i Norrbottens län</h2>
 <p class="near"><a href="/boulebanor/boden/">Boden</a><a href="/boulebanor/gallivare/">Gällivare</a><a href="/boulebanor/jokkmokk/">Jokkmokk</a><a href="/boulebanor/kalix/">Kalix</a><a href="/boulebanor/lulea/">Luleå</a><a href="/boulebanor/pitea/">Piteå</a></p>
 <h2>Banorna i Norrbottens län</h2>
 <ol class="courts">
-<li id="aktivitetsplats-bensbyn-boulebana">
+<li id="aktivitetsplats-bensbyn-boulebana" data-lat="65.639826" data-lng="22.239666">
 <h3>Aktivitetsplats Bensbyn – boulebana</h3>
 <p class="addr">Bensbyn</p>
 <dl class="meta"><dt>Koordinater</dt><dd>65.639826, 22.239666</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.lulea.se/uppleva--gora/parker-och-lekplatser/lekplatser/bensbyn-rutvik/aktivitetsplats-bensbyn.html" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=lulea%2Faktivitetsplats-bensbyn-boulebana">Visa på kartan</a>
 </li>
-<li id="billerud-boulebanor">
+<li id="billerud-boulebanor" data-lat="65.858917" data-lng="23.14033">
 <h3>Billerud – boulebanor</h3>
 <p class="addr">Billerud</p>
 <dl class="meta"><dt>Koordinater</dt><dd>65.858917, 23.14033</dd><dt>Underlag</dt><dd>Grus</dd><dt>Position</dt><dd>Ungefärlig</dd><dt>Källa</dt><dd><a href="https://www.kalix.se/uppleva/friluftsliv-motion-och-idrott/idrottsanlaggningar-och-bad/" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=kalix%2Fbillerud-boulebanor">Visa på kartan</a>
 </li>
-<li id="osm-1415687609">
+<li id="osm-1415687609" data-lat="66.087449" data-lng="21.804657">
 <h3>Boulebana i Boden</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>66.087449, 21.804657</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1415687609" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-1415687609">Visa på kartan</a>
 </li>
-<li id="osm-1099987860">
+<li id="osm-1099987860" data-lat="67.137653" data-lng="20.667953">
 <h3>Boulebana i Gällivare</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>67.137653, 20.667953</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1099987860" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=gallivare%2Fosm-1099987860">Visa på kartan</a>
 </li>
-<li id="osm-1178477493">
+<li id="osm-1178477493" data-lat="67.132975" data-lng="20.661508">
 <h3>Boulebana i Gällivare</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>67.132975, 20.661508</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1178477493" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=gallivare%2Fosm-1178477493">Visa på kartan</a>
 </li>
-<li id="osm-14011028968">
+<li id="osm-14011028968" data-lat="66.483807" data-lng="20.880301">
 <h3>Boulebana i Jokkmokk</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>66.483807, 20.880301</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/14011028968" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-14011028968">Visa på kartan</a>
 </li>
-<li id="osm-1340664869">
+<li id="osm-1340664869" data-lat="65.852696" data-lng="23.140359">
 <h3>Boulebana i Kalix</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>65.852696, 23.140359</dd><dt>Underlag</dt><dd>Grus</dd><dt>Antal banor</dt><dd>6</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1340664869" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=kalix%2Fosm-1340664869">Visa på kartan</a>
 </li>
-<li id="osm-1285767981">
+<li id="osm-1285767981" data-lat="65.576347" data-lng="22.204573">
 <h3>Boulebana i Luleå</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>65.576347, 22.204573</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1285767981" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=lulea%2Fosm-1285767981">Visa på kartan</a>
 </li>
-<li id="osm-553340608">
+<li id="osm-553340608" data-lat="65.31387" data-lng="21.487199">
 <h3>Boulebana i Piteå</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>65.31387, 21.487199</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/553340608" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=pitea%2Fosm-553340608">Visa på kartan</a>
 </li>
-<li id="osm-700686035">
+<li id="osm-700686035" data-lat="65.314423" data-lng="21.503966">
 <h3>Boulebana i Piteå</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>65.314423, 21.503966</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/700686035" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=pitea%2Fosm-700686035">Visa på kartan</a>
 </li>
-<li id="osm-700978318">
+<li id="osm-700978318" data-lat="65.305073" data-lng="21.521">
 <h3>Boulebana i Piteå</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>65.305073, 21.521</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/700978318" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=pitea%2Fosm-700978318">Visa på kartan</a>
 </li>
-<li id="korsnas-boulebanor">
+<li id="korsnas-boulebanor" data-lat="65.858917" data-lng="23.14033">
 <h3>Korsnäs – boulebanor</h3>
 <p class="addr">Korsnäs</p>
 <dl class="meta"><dt>Koordinater</dt><dd>65.858917, 23.14033</dd><dt>Underlag</dt><dd>Grus</dd><dt>Position</dt><dd>Ungefärlig</dd><dt>Källa</dt><dd><a href="https://www.kalix.se/uppleva/friluftsliv-motion-och-idrott/idrottsanlaggningar-och-bad/" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=kalix%2Fkorsnas-boulebanor">Visa på kartan</a>
 </li>
-<li id="koskullskulle-boulebanor">
+<li id="koskullskulle-boulebanor" data-lat="67.185964" data-lng="20.738666">
 <h3>Koskullskulle – boulebanor</h3>
 <p class="addr">Koskullskulle</p>
 <dl class="meta"><dt>Koordinater</dt><dd>67.185964, 20.738666</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://gallivare.se/samhallsomvandlingen/samhallsomvandlingen/arkiv/nyheter/2022/2022-06-23-utemiljo-koskullskulle" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=gallivare%2Fkoskullskulle-boulebanor">Visa på kartan</a>
 </li>
-<li id="morobadet-boulebana">
+<li id="morobadet-boulebana" data-lat="65.485466" data-lng="21.951689">
 <h3>Möröbadet – boulebana</h3>
 <p class="addr">Möröbadet</p>
 <dl class="meta"><dt>Koordinater</dt><dd>65.485466, 21.951689</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.lulea.se/uppleva--gora/idrott-och-motion/bad/utomhusbad.html" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=lulea%2Fmorobadet-boulebana">Visa på kartan</a>
 </li>
-<li id="norrstrand-boulebanor">
+<li id="norrstrand-boulebanor" data-lat="65.32293" data-lng="21.492731">
 <h3>Norrstrand – boulebanor</h3>
 <p class="addr">Norrstrandsvägen · Norrstrand</p>
 <dl class="meta"><dt>Koordinater</dt><dd>65.32293, 21.492731</dd><dt>Underlag</dt><dd>Grus</dd><dt>Antal banor</dt><dd>20</dd><dt>Källa</dt><dd><a href="https://www.pitea.se/Upplev/se/natur/?TLcat=36_690&amp;c=7" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=pitea%2Fnorrstrand-boulebanor">Visa på kartan</a>
 </li>
-<li id="piteenergi-arena-boulebanor">
+<li id="piteenergi-arena-boulebanor" data-lat="65.324425" data-lng="21.476092">
 <h3>PiteEnergi Arena – boulebanor</h3>
 <p class="addr">PiteEnergi Arena / Skogs Arena</p>
 <dl class="meta"><dt>Koordinater</dt><dd>65.324425, 21.476092</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://friweb.pitea.se/FRI_bokning/objektinformation.aspx?objekt=621" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=pitea%2Fpiteenergi-arena-boulebanor">Visa på kartan</a>
 </li>
-<li id="risogrund-boulebanor">
+<li id="risogrund-boulebanor" data-lat="65.813714" data-lng="23.241376">
 <h3>Risögrund – boulebanor</h3>
 <p class="addr">Risögrund</p>
 <dl class="meta"><dt>Koordinater</dt><dd>65.813714, 23.241376</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.kalix.se/uppleva/friluftsliv-motion-och-idrott/idrottsanlaggningar-och-bad/" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=kalix%2Frisogrund-boulebanor">Visa på kartan</a>
 </li>
-<li id="sangis-boulebanor">
+<li id="sangis-boulebanor" data-lat="65.855789" data-lng="23.49575">
 <h3>Sangis – boulebanor</h3>
 <p class="addr">Sangis</p>
 <dl class="meta"><dt>Koordinater</dt><dd>65.855789, 23.49575</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.kalix.se/uppleva/friluftsliv-motion-och-idrott/idrottsanlaggningar-och-bad/" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=kalix%2Fsangis-boulebanor">Visa på kartan</a>
 </li>
-<li id="sjoparken-boulebanor">
+<li id="sjoparken-boulebanor" data-lat="67.136493" data-lng="20.67259">
 <h3>Sjöparken – boulebanor</h3>
 <p class="addr">Sjöparken</p>
 <dl class="meta"><dt>Koordinater</dt><dd>67.136493, 20.67259</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://gallivare.se/samhallsomvandlingen/samhallsomvandlingen/arkiv/nyheter/2022/2022-12-27-sjoparkens-parkomrade" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=gallivare%2Fsjoparken-boulebanor">Visa på kartan</a>
 </li>
-<li id="tore-boulebanor">
+<li id="tore-boulebanor" data-lat="65.913129" data-lng="22.647828">
 <h3>Töre – boulebanor</h3>
 <p class="addr">Töre</p>
 <dl class="meta"><dt>Koordinater</dt><dd>65.913129, 22.647828</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.kalix.se/uppleva/friluftsliv-motion-och-idrott/idrottsanlaggningar-och-bad/" rel="noopener noreferrer">Kommun</a></dd></dl>

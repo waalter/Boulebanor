@@ -71,6 +71,16 @@ a.map:hover{filter:brightness(.97)}
 .foot a{font-weight:700;text-underline-offset:2px}
 a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 </style>
+<link rel="stylesheet" href="/lib/leaflet.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.Default.css">
+<link rel="stylesheet" href="/lib/maplibre-gl.css">
+<link rel="stylesheet" href="/lib/local-map.css">
+<script defer src="/lib/leaflet.js"></script>
+<script defer src="/lib/leaflet.markercluster.js"></script>
+<script defer src="/lib/maplibre-gl.js"></script>
+<script defer src="/lib/leaflet-maplibre-gl.js"></script>
+<script defer src="/lib/local-map.js"></script>
 </head>
 <body>
 <div class="wrap">
@@ -82,43 +92,48 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <main>
 <h1>Boulebanor i Gustavsberg</h1>
 <p class="sub">kommunen Värmdö, Stockholms län.</p>
+<dialog open id="local-map" aria-label="Karta över banor i Gustavsberg">
+<div class="map-bar"><strong>6 banor</strong><button type="button" aria-expanded="false" aria-controls="map-view" hidden>Visa karta i helskärm</button></div>
+<div id="map-view" hidden></div>
+<p role="status">Se banor och koordinater i listan nedan.</p>
+</dialog>
 <p class="aeo">I Gustavsberg finns 6 gratis, allmänna boulebanor utomhus. Banor finns bland annat vid Tyresö. Alla har grusunderlag där underlaget är angivet.</p>
 <p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
 <h2>Kommunen</h2>
 <p>Fler banor finns på sidan för <a href="/boulebanor/varmdo/">kommunen Värmdö</a>.</p>
 <h2>Banorna i Gustavsberg</h2>
 <ol class="courts">
-<li id="osm-191040700">
+<li id="osm-191040700" data-lat="59.337906" data-lng="18.395592">
 <h3>Boulebana i Värmdö</h3>
 <p class="addr">Tyresö</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.337906, 18.395592</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/191040700" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=tyreso%2Fosm-191040700">Visa på kartan</a>
 </li>
-<li id="osm-229439316">
+<li id="osm-229439316" data-lat="59.326851" data-lng="18.388733">
 <h3>Boulebana i Värmdö</h3>
 <p class="addr">Tyresö</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.326851, 18.388733</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/229439316" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=tyreso%2Fosm-229439316">Visa på kartan</a>
 </li>
-<li id="osm-315245375">
+<li id="osm-315245375" data-lat="59.31846" data-lng="18.484397">
 <h3>Boulebana i Värmdö</h3>
 <p class="addr">Tyresö</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.31846, 18.484397</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/315245375" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=tyreso%2Fosm-315245375">Visa på kartan</a>
 </li>
-<li id="osm-353873656">
+<li id="osm-353873656" data-lat="59.321976" data-lng="18.485923">
 <h3>Boulebana i Värmdö</h3>
 <p class="addr">Tyresö</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.321976, 18.485923</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/353873656" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=tyreso%2Fosm-353873656">Visa på kartan</a>
 </li>
-<li id="osm-684411235">
+<li id="osm-684411235" data-lat="59.319285" data-lng="18.395314">
 <h3>Boulebana i Värmdö</h3>
 <p class="addr">Tyresö</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.319285, 18.395314</dd><dt>Underlag</dt><dd>Grus</dd><dt>Antal banor</dt><dd>5</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/684411235" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=tyreso%2Fosm-684411235">Visa på kartan</a>
 </li>
-<li id="osm-768163264">
+<li id="osm-768163264" data-lat="59.322121" data-lng="18.370071">
 <h3>Boulebana i Värmdö</h3>
 <p class="addr">Tyresö</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.322121, 18.370071</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/768163264" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>

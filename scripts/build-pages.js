@@ -361,7 +361,7 @@ function renderCourt(place, anchor) {
   const address = line.length ? '<p class="addr">' + escapeHtml(line.join(' · ')) + '</p>' : '';
   const href = '/?bana=' + encodeURIComponent(place[14]);
   return [
-    '<li id="' + escapeHtml(anchor) + '">',
+    '<li id="' + escapeHtml(anchor) + '" data-lat="' + place[1] + '" data-lng="' + place[2] + '">',
     '<h3>' + escapeHtml(displayName(place)) + '</h3>',
     address,
     '<dl class="meta">' + dl + '</dl>',
@@ -455,6 +455,16 @@ ${jsonLdScript(jsonLdFor(page, faq, anchors))}
 <style>
 ${PAGE_CSS}
 </style>
+<link rel="stylesheet" href="/lib/leaflet.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.Default.css">
+<link rel="stylesheet" href="/lib/maplibre-gl.css">
+<link rel="stylesheet" href="/lib/local-map.css">
+<script defer src="/lib/leaflet.js"></script>
+<script defer src="/lib/leaflet.markercluster.js"></script>
+<script defer src="/lib/maplibre-gl.js"></script>
+<script defer src="/lib/leaflet-maplibre-gl.js"></script>
+<script defer src="/lib/local-map.js"></script>
 </head>
 <body>
 <div class="wrap">
@@ -466,6 +476,11 @@ ${PAGE_CSS}
 <main>
 <h1>${escapeHtml(h1)}</h1>
 ${sub ? '<p class="sub">' + escapeHtml(sub) + '</p>' : ''}
+<dialog open id="local-map" aria-label="Karta över banor i ${escapeHtml(page.name)}">
+<div class="map-bar"><strong>${banorWord(page.places.length)}</strong><button type="button" aria-expanded="false" aria-controls="map-view" hidden>Visa karta i helskärm</button></div>
+<div id="map-view" hidden></div>
+<p role="status">Se banor och koordinater i listan nedan.</p>
+</dialog>
 <p class="aeo">${escapeHtml(summary)}</p>
 <p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
 ${extra}

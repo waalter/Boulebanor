@@ -71,6 +71,16 @@ a.map:hover{filter:brightness(.97)}
 .foot a{font-weight:700;text-underline-offset:2px}
 a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 </style>
+<link rel="stylesheet" href="/lib/leaflet.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.Default.css">
+<link rel="stylesheet" href="/lib/maplibre-gl.css">
+<link rel="stylesheet" href="/lib/local-map.css">
+<script defer src="/lib/leaflet.js"></script>
+<script defer src="/lib/leaflet.markercluster.js"></script>
+<script defer src="/lib/maplibre-gl.js"></script>
+<script defer src="/lib/leaflet-maplibre-gl.js"></script>
+<script defer src="/lib/local-map.js"></script>
 </head>
 <body>
 <div class="wrap">
@@ -82,28 +92,33 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <main>
 <h1>Boulebanor i Borlänge</h1>
 <p class="sub">Orten och kommunen Borlänge, Dalarnas län.</p>
+<dialog open id="local-map" aria-label="Karta över banor i Borlänge">
+<div class="map-bar"><strong>4 banor</strong><button type="button" aria-expanded="false" aria-controls="map-view" hidden>Visa karta i helskärm</button></div>
+<div id="map-view" hidden></div>
+<p role="status">Se banor och koordinater i listan nedan.</p>
+</dialog>
 <p class="aeo">I Borlänge finns 4 gratis, allmänna boulebanor utomhus. Sidan gäller både orten och kommunen Borlänge. Banor finns bland annat vid Hushagen, Föreningsparken, Hushagen, Tjärna ängar / Paradiset. Alla har grusunderlag där underlaget är angivet.</p>
 <p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
 
 <h2>Banorna i Borlänge</h2>
 <ol class="courts">
-<li id="osm-10905245455">
+<li id="osm-10905245455" data-lat="60.490145" data-lng="15.400407">
 <h3>Boulebana i Borlänge</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>60.490145, 15.400407</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.borlange.se/uppleva-och-gora/idrott-motion-och-friluftsliv/friluftsliv-och-rekreationsomraden/lekplatser/paradisparken" rel="noopener noreferrer">OpenStreetMap och kommun</a></dd></dl>
 <a class="map" href="/?bana=borlange%2Fosm-10905245455">Visa på kartan</a>
 </li>
-<li id="osm-206226018">
+<li id="osm-206226018" data-lat="60.484546" data-lng="15.429211">
 <h3>Boulebana i Borlänge</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>60.484546, 15.429211</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/206226018" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=borlange%2Fosm-206226018">Visa på kartan</a>
 </li>
-<li id="foreningsparken">
+<li id="foreningsparken" data-lat="60.491471" data-lng="15.437989">
 <h3>Föreningsparken – boulebana</h3>
 <p class="addr">Föreningsparken, Hushagen · Hushagen</p>
 <dl class="meta"><dt>Koordinater</dt><dd>60.491471, 15.437989</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.borlange.se/uppleva-och-gora/idrott-motion-och-friluftsliv/friluftsliv-och-rekreationsomraden/parker-och-gronomraden" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=borlange%2Fforeningsparken">Visa på kartan</a>
 </li>
-<li id="paradisparken">
+<li id="paradisparken" data-lat="60.489732" data-lng="15.402774">
 <h3>Paradisparken – boulebana</h3>
 <p class="addr">Nära Skogsvägen intill odlingslotterna · Tjärna ängar / Paradiset</p>
 <dl class="meta"><dt>Koordinater</dt><dd>60.489732, 15.402774</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.borlange.se/uppleva-och-gora/idrott-motion-och-friluftsliv/friluftsliv-och-rekreationsomraden/lekplatser/paradisparken" rel="noopener noreferrer">Kommun</a></dd></dl>

@@ -71,6 +71,16 @@ a.map:hover{filter:brightness(.97)}
 .foot a{font-weight:700;text-underline-offset:2px}
 a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 </style>
+<link rel="stylesheet" href="/lib/leaflet.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.Default.css">
+<link rel="stylesheet" href="/lib/maplibre-gl.css">
+<link rel="stylesheet" href="/lib/local-map.css">
+<script defer src="/lib/leaflet.js"></script>
+<script defer src="/lib/leaflet.markercluster.js"></script>
+<script defer src="/lib/maplibre-gl.js"></script>
+<script defer src="/lib/leaflet-maplibre-gl.js"></script>
+<script defer src="/lib/local-map.js"></script>
 </head>
 <body>
 <div class="wrap">
@@ -82,34 +92,39 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <main>
 <h1>Boulebanor i Nyköping</h1>
 <p class="sub">Södermanlands län. Samlingssida för orterna i kommunen.</p>
+<dialog open id="local-map" aria-label="Karta över banor i Nyköping">
+<div class="map-bar"><strong>5 banor</strong><button type="button" aria-expanded="false" aria-controls="map-view" hidden>Visa karta i helskärm</button></div>
+<div id="map-view" hidden></div>
+<p role="status">Se banor och koordinater i listan nedan.</p>
+</dialog>
 <p class="aeo">I kommunen Nyköping finns 5 gratis, allmänna boulebanor utomhus. Banorna ligger bland annat i Enstaberga. Alla har grusunderlag där underlaget är angivet.</p>
 <p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
 <h2>Orter i kommunen Nyköping</h2>
 <p class="near"><a href="/boulebanor/enstaberga/">Enstaberga</a></p>
 <h2>Banorna i Nyköping</h2>
 <ol class="courts">
-<li id="osm-1510551963">
+<li id="osm-1510551963" data-lat="58.724295" data-lng="16.428106">
 <h3>Boulebana i Nyköping</h3>
 <p class="addr">Norrköping</p>
 <dl class="meta"><dt>Koordinater</dt><dd>58.724295, 16.428106</dd><dt>Underlag</dt><dd>Grus</dd><dt>Antal banor</dt><dd>4</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1510551963" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=norrkoping%2Fosm-1510551963">Visa på kartan</a>
 </li>
-<li id="osm-1258390783">
+<li id="osm-1258390783" data-lat="58.758892" data-lng="16.984807">
 <h3>Boulebana i Nyköping</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>58.758892, 16.984807</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1258390783" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-1258390783">Visa på kartan</a>
 </li>
-<li id="osm-14066150271">
+<li id="osm-14066150271" data-lat="58.727167" data-lng="17.24799">
 <h3>Boulebana i Nyköping</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>58.727167, 17.24799</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/14066150271" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-14066150271">Visa på kartan</a>
 </li>
-<li id="osm-1426037349">
+<li id="osm-1426037349" data-lat="58.754907" data-lng="16.857565">
 <h3>Boulebana i Nyköping</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>58.754907, 16.857565</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1426037349" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-1426037349">Visa på kartan</a>
 </li>
-<li id="osm-437665118">
+<li id="osm-437665118" data-lat="58.771482" data-lng="16.992968">
 <h3>Boulebana i Nyköping</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>58.771482, 16.992968</dd><dt>Underlag</dt><dd>Grus</dd><dt>Antal banor</dt><dd>4</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/437665118" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-437665118">Visa på kartan</a>

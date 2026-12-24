@@ -71,6 +71,16 @@ a.map:hover{filter:brightness(.97)}
 .foot a{font-weight:700;text-underline-offset:2px}
 a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 </style>
+<link rel="stylesheet" href="/lib/leaflet.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.Default.css">
+<link rel="stylesheet" href="/lib/maplibre-gl.css">
+<link rel="stylesheet" href="/lib/local-map.css">
+<script defer src="/lib/leaflet.js"></script>
+<script defer src="/lib/leaflet.markercluster.js"></script>
+<script defer src="/lib/maplibre-gl.js"></script>
+<script defer src="/lib/leaflet-maplibre-gl.js"></script>
+<script defer src="/lib/local-map.js"></script>
 </head>
 <body>
 <div class="wrap">
@@ -82,19 +92,24 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <main>
 <h1>Boulebanor i Botkyrka</h1>
 <p class="sub">Stockholms län. Samlingssida för orterna i kommunen.</p>
+<dialog open id="local-map" aria-label="Karta över banor i Botkyrka">
+<div class="map-bar"><strong>2 banor</strong><button type="button" aria-expanded="false" aria-controls="map-view" hidden>Visa karta i helskärm</button></div>
+<div id="map-view" hidden></div>
+<p role="status">Se banor och koordinater i listan nedan.</p>
+</dialog>
 <p class="aeo">I kommunen Botkyrka finns 2 gratis, allmänna boulebanor utomhus. Banorna ligger bland annat i Tumba. Alla har grusunderlag där underlaget är angivet.</p>
 <p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
 <h2>Orter i kommunen Botkyrka</h2>
 <p class="near"><a href="/boulebanor/tumba/">Tumba</a></p>
 <h2>Banorna i Botkyrka</h2>
 <ol class="courts">
-<li id="osm-777560916">
+<li id="osm-777560916" data-lat="59.246834" data-lng="17.827869">
 <h3>Boulebana i Botkyrka</h3>
 <p class="addr">Salem</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.246834, 17.827869</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/777560916" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=salem%2Fosm-777560916">Visa på kartan</a>
 </li>
-<li id="osm-777563780">
+<li id="osm-777563780" data-lat="59.203005" data-lng="17.83377">
 <h3>Boulebana i Botkyrka</h3>
 <p class="addr">Salem</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.203005, 17.83377</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/777563780" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>

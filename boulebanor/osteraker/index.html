@@ -71,6 +71,16 @@ a.map:hover{filter:brightness(.97)}
 .foot a{font-weight:700;text-underline-offset:2px}
 a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 </style>
+<link rel="stylesheet" href="/lib/leaflet.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.Default.css">
+<link rel="stylesheet" href="/lib/maplibre-gl.css">
+<link rel="stylesheet" href="/lib/local-map.css">
+<script defer src="/lib/leaflet.js"></script>
+<script defer src="/lib/leaflet.markercluster.js"></script>
+<script defer src="/lib/maplibre-gl.js"></script>
+<script defer src="/lib/leaflet-maplibre-gl.js"></script>
+<script defer src="/lib/local-map.js"></script>
 </head>
 <body>
 <div class="wrap">
@@ -82,31 +92,36 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <main>
 <h1>Boulebanor i Österåker</h1>
 <p class="sub">Stockholms län. Samlingssida för orterna i kommunen.</p>
+<dialog open id="local-map" aria-label="Karta över banor i Österåker">
+<div class="map-bar"><strong>4 banor</strong><button type="button" aria-expanded="false" aria-controls="map-view" hidden>Visa karta i helskärm</button></div>
+<div id="map-view" hidden></div>
+<p role="status">Se banor och koordinater i listan nedan.</p>
+</dialog>
 <p class="aeo">I kommunen Österåker finns 4 gratis, allmänna boulebanor utomhus. Banorna ligger bland annat i Åkersberga. Alla har grusunderlag där underlaget är angivet.</p>
 <p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
 <h2>Orter i kommunen Österåker</h2>
 <p class="near"><a href="/boulebanor/akersberga/">Åkersberga</a></p>
 <h2>Banorna i Österåker</h2>
 <ol class="courts">
-<li id="osm-227758946">
+<li id="osm-227758946" data-lat="59.481483" data-lng="18.292487">
 <h3>Boulebana i Österåker</h3>
 <p class="addr">Danderyd</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.481483, 18.292487</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/227758946" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=danderyd%2Fosm-227758946">Visa på kartan</a>
 </li>
-<li id="osm-321343066">
+<li id="osm-321343066" data-lat="59.464705" data-lng="18.319033">
 <h3>Boulebana i Österåker</h3>
 <p class="addr">Danderyd</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.464705, 18.319033</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/321343066" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=danderyd%2Fosm-321343066">Visa på kartan</a>
 </li>
-<li id="osm-376036677">
+<li id="osm-376036677" data-lat="59.503671" data-lng="18.304946">
 <h3>Boulebana i Österåker</h3>
 <p class="addr">Danderyd</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.503671, 18.304946</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/376036677" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=danderyd%2Fosm-376036677">Visa på kartan</a>
 </li>
-<li id="osm-6621898864">
+<li id="osm-6621898864" data-lat="59.556252" data-lng="18.623018">
 <h3>Boulebana i Österåker</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>59.556252, 18.623018</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/6621898864" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-6621898864">Visa på kartan</a>

@@ -71,6 +71,16 @@ a.map:hover{filter:brightness(.97)}
 .foot a{font-weight:700;text-underline-offset:2px}
 a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 </style>
+<link rel="stylesheet" href="/lib/leaflet.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.Default.css">
+<link rel="stylesheet" href="/lib/maplibre-gl.css">
+<link rel="stylesheet" href="/lib/local-map.css">
+<script defer src="/lib/leaflet.js"></script>
+<script defer src="/lib/leaflet.markercluster.js"></script>
+<script defer src="/lib/maplibre-gl.js"></script>
+<script defer src="/lib/leaflet-maplibre-gl.js"></script>
+<script defer src="/lib/local-map.js"></script>
 </head>
 <body>
 <div class="wrap">
@@ -82,43 +92,48 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <main>
 <h1>Boulebanor i Ludvika</h1>
 <p class="sub">Dalarnas län. Samlingssida för orterna i kommunen.</p>
+<dialog open id="local-map" aria-label="Karta över banor i Ludvika">
+<div class="map-bar"><strong>6 banor</strong><button type="button" aria-expanded="false" aria-controls="map-view" hidden>Visa karta i helskärm</button></div>
+<div id="map-view" hidden></div>
+<p role="status">Se banor och koordinater i listan nedan.</p>
+</dialog>
 <p class="aeo">I kommunen Ludvika finns 6 gratis, allmänna boulebanor utomhus. Banorna ligger bland annat i Grängesberg, Saxdalen. Alla har grusunderlag där underlaget är angivet.</p>
 <p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
 <h2>Orter i kommunen Ludvika</h2>
 <p class="near"><a href="/boulebanor/grangesberg/">Grängesberg</a><a href="/boulebanor/saxdalen/">Saxdalen</a></p>
 <h2>Banorna i Ludvika</h2>
 <ol class="courts">
-<li id="blotberget-ip">
+<li id="blotberget-ip" data-lat="60.126775" data-lng="15.05879">
 <h3>Blötberget vid idrottsplatsen</h3>
 <p class="addr">Blötbergets IP · Blötberget</p>
 <dl class="meta"><dt>Koordinater</dt><dd>60.126775, 15.05879</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.ludvika.se/uppleva-och-gora/ung-i-kommunen/sommarlov-2026" rel="noopener noreferrer">ludvika.se</a></dd></dl>
 <a class="map" href="/?bana=ludvika%2Fblotberget-ip">Visa på kartan</a>
 </li>
-<li id="grangesberg-gokart">
+<li id="grangesberg-gokart" data-lat="60.075165" data-lng="15.006748">
 <h3>Grängesberg vid gokartbanan</h3>
 <p class="addr">Vid gokartbanan, Grängesberg · Grängesberg</p>
 <dl class="meta"><dt>Koordinater</dt><dd>60.075165, 15.006748</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.ludvika.se/uppleva-och-gora/ung-i-kommunen/sommarlov-2026" rel="noopener noreferrer">ludvika.se</a></dd></dl>
 <a class="map" href="/?bana=ludvika%2Fgrangesberg-gokart">Visa på kartan</a>
 </li>
-<li id="hitachi-energy-arena">
+<li id="hitachi-energy-arena" data-lat="60.150608" data-lng="15.20974">
 <h3>Hitachi Energy Arena / Hillängen – boulebanor</h3>
 <p class="addr">Domherrevägen (Hillängen / ABB Arena-området)</p>
 <dl class="meta"><dt>Koordinater</dt><dd>60.150608, 15.20974</dd><dt>Underlag</dt><dd>Grus</dd><dt>Antal banor</dt><dd>6</dd><dt>Källa</dt><dd><a href="https://www.ludvika.se/uppleva-och-gora/idrott-motion-och-friluftsliv/lokaler-hallar-och-idrottsanlaggningar/hitachi-energy-arena" rel="noopener noreferrer">ludvika.se</a></dd></dl>
 <a class="map" href="/?bana=ludvika%2Fhitachi-energy-arena">Visa på kartan</a>
 </li>
-<li id="avallen-nyhammar">
+<li id="avallen-nyhammar" data-lat="60.283217" data-lng="14.957183">
 <h3>Nyhammar vid Åvallens idrottsplats</h3>
 <p class="addr">Åvallen, Norrbovägen · Nyhammar</p>
 <dl class="meta"><dt>Koordinater</dt><dd>60.283217, 14.957183</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.ludvika.se/uppleva-och-gora/hitta-aktiviteter-i-ludvika-kommun/fotboll-med-nyhammars-if" rel="noopener noreferrer">ludvika.se</a></dd></dl>
 <a class="map" href="/?bana=ludvika%2Favallen-nyhammar">Visa på kartan</a>
 </li>
-<li id="saxdalen-ip">
+<li id="saxdalen-ip" data-lat="60.150877" data-lng="14.976221">
 <h3>Saxdalen vid idrottsplatsen</h3>
 <p class="addr">Saxdalens IP · Saxdalen</p>
 <dl class="meta"><dt>Koordinater</dt><dd>60.150877, 14.976221</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.ludvika.se/uppleva-och-gora/ung-i-kommunen/sommarlov-2026" rel="noopener noreferrer">ludvika.se</a></dd></dl>
 <a class="map" href="/?bana=ludvika%2Fsaxdalen-ip">Visa på kartan</a>
 </li>
-<li id="stadsparken">
+<li id="stadsparken" data-lat="60.150388" data-lng="15.190172">
 <h3>Stadsparken – boulebana</h3>
 <p class="addr">Ludvika Stadspark · Ludvika centrum</p>
 <dl class="meta"><dt>Koordinater</dt><dd>60.150388, 15.190172</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.ludvika.se/uppleva-och-gora/ung-i-kommunen/sommarlov-2026" rel="noopener noreferrer">ludvika.se</a></dd></dl>

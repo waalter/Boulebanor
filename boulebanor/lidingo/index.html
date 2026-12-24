@@ -71,6 +71,16 @@ a.map:hover{filter:brightness(.97)}
 .foot a{font-weight:700;text-underline-offset:2px}
 a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 </style>
+<link rel="stylesheet" href="/lib/leaflet.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.Default.css">
+<link rel="stylesheet" href="/lib/maplibre-gl.css">
+<link rel="stylesheet" href="/lib/local-map.css">
+<script defer src="/lib/leaflet.js"></script>
+<script defer src="/lib/leaflet.markercluster.js"></script>
+<script defer src="/lib/maplibre-gl.js"></script>
+<script defer src="/lib/leaflet-maplibre-gl.js"></script>
+<script defer src="/lib/local-map.js"></script>
 </head>
 <body>
 <div class="wrap">
@@ -82,42 +92,47 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <main>
 <h1>Boulebanor i Lidingö</h1>
 <p class="sub">Orten och kommunen Lidingö, Stockholms län.</p>
+<dialog open id="local-map" aria-label="Karta över banor i Lidingö">
+<div class="map-bar"><strong>6 banor</strong><button type="button" aria-expanded="false" aria-controls="map-view" hidden>Visa karta i helskärm</button></div>
+<div id="map-view" hidden></div>
+<p role="status">Se banor och koordinater i listan nedan.</p>
+</dialog>
 <p class="aeo">I Lidingö finns 6 gratis, allmänna boulebanor utomhus. Sidan gäller både orten och kommunen Lidingö. Banor finns bland annat vid Danderyd, Nacka, Boulebana. Alla har grusunderlag där underlaget är angivet.</p>
 <p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
 
 <h2>Banorna i Lidingö</h2>
 <ol class="courts">
-<li id="osm-474122850">
+<li id="osm-474122850" data-lat="59.388343" data-lng="18.140644">
 <h3>Boulebana i Lidingö</h3>
 <p class="addr">Danderyd</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.388343, 18.140644</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/474122850" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=danderyd%2Fosm-474122850">Visa på kartan</a>
 </li>
-<li id="osm-1491132417">
+<li id="osm-1491132417" data-lat="59.367707" data-lng="18.160886">
 <h3>Boulebana vid Boulebana</h3>
 <p class="addr">Boulebana · Nacka</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.367707, 18.160886</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1491132417" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=nacka%2Fosm-1491132417">Visa på kartan</a>
 </li>
-<li id="osm-11047951313">
+<li id="osm-11047951313" data-lat="59.328141" data-lng="18.174748">
 <h3>Boulebana vid Fjäderholmen</h3>
 <p class="addr">Fjäderholmen · Nacka</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.328141, 18.174748</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/11047951313" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=nacka%2Fosm-11047951313">Visa på kartan</a>
 </li>
-<li id="osm-1285837610">
+<li id="osm-1285837610" data-lat="59.364269" data-lng="18.188767">
 <h3>Boulebana vid Hjalmar Arwins väg</h3>
 <p class="addr">Hjalmar Arwins väg · Nacka</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.364269, 18.188767</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1285837610" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=nacka%2Fosm-1285837610">Visa på kartan</a>
 </li>
-<li id="osm-27482072">
+<li id="osm-27482072" data-lat="59.375735" data-lng="18.185308">
 <h3>Boulebana vid Lojovägen</h3>
 <p class="addr">Lojovägen · Nacka</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.375735, 18.185308</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/27482072" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=nacka%2Fosm-27482072">Visa på kartan</a>
 </li>
-<li id="osm-1174869140">
+<li id="osm-1174869140" data-lat="59.347072" data-lng="18.168115">
 <h3>Boulebana vid Pyrolavägen</h3>
 <p class="addr">Pyrolavägen · Nacka</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.347072, 18.168115</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1174869140" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>

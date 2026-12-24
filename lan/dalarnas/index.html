@@ -71,6 +71,16 @@ a.map:hover{filter:brightness(.97)}
 .foot a{font-weight:700;text-underline-offset:2px}
 a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 </style>
+<link rel="stylesheet" href="/lib/leaflet.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.Default.css">
+<link rel="stylesheet" href="/lib/maplibre-gl.css">
+<link rel="stylesheet" href="/lib/local-map.css">
+<script defer src="/lib/leaflet.js"></script>
+<script defer src="/lib/leaflet.markercluster.js"></script>
+<script defer src="/lib/maplibre-gl.js"></script>
+<script defer src="/lib/leaflet-maplibre-gl.js"></script>
+<script defer src="/lib/local-map.js"></script>
 </head>
 <body>
 <div class="wrap">
@@ -82,230 +92,235 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <main>
 <h1>Boulebanor i Dalarnas län</h1>
 
+<dialog open id="local-map" aria-label="Karta över banor i Dalarnas län">
+<div class="map-bar"><strong>39 banor</strong><button type="button" aria-expanded="false" aria-controls="map-view" hidden>Visa karta i helskärm</button></div>
+<div id="map-view" hidden></div>
+<p role="status">Se banor och koordinater i listan nedan.</p>
+</dialog>
 <p class="aeo">I Dalarnas län finns 39 gratis, allmänna boulebanor utomhus i 11 kommuner. Flest banor finns i Falun, Ludvika, Borlänge. Alla har grusunderlag där underlaget är angivet.</p>
 <p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
 <h2>Kommuner i Dalarnas län</h2>
 <p class="near"><a href="/boulebanor/avesta/">Avesta</a><a href="/boulebanor/borlange/">Borlänge</a><a href="/boulebanor/falun/">Falun</a><a href="/boulebanor/hedemora/">Hedemora</a><a href="/boulebanor/leksand/">Leksand</a><a href="/boulebanor/ludvika/">Ludvika</a><a href="/boulebanor/malung-salen/">Malung-Sälen</a><a href="/boulebanor/rattvik/">Rättvik</a><a href="/boulebanor/smedjebacken/">Smedjebacken</a><a href="/boulebanor/sater/">Säter</a><a href="/boulebanor/vansbro/">Vansbro</a></p>
 <h2>Banorna i Dalarnas län</h2>
 <ol class="courts">
-<li id="aktivitetsparken-jarnvagsgatan-boulebana">
+<li id="aktivitetsparken-jarnvagsgatan-boulebana" data-lat="60.512483" data-lng="14.224859">
 <h3>Aktivitetsparken Järnvägsgatan – boulebana</h3>
 <p class="addr">Järnvägsgatan</p>
 <dl class="meta"><dt>Koordinater</dt><dd>60.512483, 14.224859</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.vansbro.se/uppleva-och-gora/friluftsliv/aktivitetspark-och-utegym.html" rel="noopener noreferrer">vansbro.se</a></dd></dl>
 <a class="map" href="/?bana=vansbro%2Faktivitetsparken-jarnvagsgatan-boulebana">Visa på kartan</a>
 </li>
-<li id="blotberget-ip">
+<li id="blotberget-ip" data-lat="60.126775" data-lng="15.05879">
 <h3>Blötberget vid idrottsplatsen</h3>
 <p class="addr">Blötbergets IP · Blötberget</p>
 <dl class="meta"><dt>Koordinater</dt><dd>60.126775, 15.05879</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.ludvika.se/uppleva-och-gora/ung-i-kommunen/sommarlov-2026" rel="noopener noreferrer">ludvika.se</a></dd></dl>
 <a class="map" href="/?bana=ludvika%2Fblotberget-ip">Visa på kartan</a>
 </li>
-<li id="osm-1537157377">
+<li id="osm-1537157377" data-lat="60.165658" data-lng="16.217078">
 <h3>Boulebana i Avesta</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>60.165658, 16.217078</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1537157377" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-1537157377">Visa på kartan</a>
 </li>
-<li id="osm-10905245455">
+<li id="osm-10905245455" data-lat="60.490145" data-lng="15.400407">
 <h3>Boulebana i Borlänge</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>60.490145, 15.400407</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.borlange.se/uppleva-och-gora/idrott-motion-och-friluftsliv/friluftsliv-och-rekreationsomraden/lekplatser/paradisparken" rel="noopener noreferrer">OpenStreetMap och kommun</a></dd></dl>
 <a class="map" href="/?bana=borlange%2Fosm-10905245455">Visa på kartan</a>
 </li>
-<li id="osm-206226018">
+<li id="osm-206226018" data-lat="60.484546" data-lng="15.429211">
 <h3>Boulebana i Borlänge</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>60.484546, 15.429211</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/206226018" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=borlange%2Fosm-206226018">Visa på kartan</a>
 </li>
-<li id="osm-120494356">
+<li id="osm-120494356" data-lat="60.433507" data-lng="16.208633">
 <h3>Boulebana i Hedemora</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>60.433507, 16.208633</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/120494356" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-120494356">Visa på kartan</a>
 </li>
-<li id="osm-229289391">
+<li id="osm-229289391" data-lat="60.455854" data-lng="16.037452">
 <h3>Boulebana i Hedemora</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>60.455854, 16.037452</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/229289391" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-229289391">Visa på kartan</a>
 </li>
-<li id="osm-400107524">
+<li id="osm-400107524" data-lat="60.292514" data-lng="15.823751">
 <h3>Boulebana i Hedemora</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>60.292514, 15.823751</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/400107524" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-400107524">Visa på kartan</a>
 </li>
-<li id="osm-1191128662">
+<li id="osm-1191128662" data-lat="60.674679" data-lng="15.124743">
 <h3>Boulebana i Leksand</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>60.674679, 15.124743</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1191128662" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-1191128662">Visa på kartan</a>
 </li>
-<li id="osm-965039745">
+<li id="osm-965039745" data-lat="60.679302" data-lng="15.093311">
 <h3>Boulebana i Leksand</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>60.679302, 15.093311</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/965039745" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-965039745">Visa på kartan</a>
 </li>
-<li id="osm-1167564601">
+<li id="osm-1167564601" data-lat="60.818285" data-lng="14.990366">
 <h3>Boulebana i Leksand</h3>
 <p class="addr">Rättvik</p>
 <dl class="meta"><dt>Koordinater</dt><dd>60.818285, 14.990366</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1167564601" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=rattvik%2Fosm-1167564601">Visa på kartan</a>
 </li>
-<li id="osm-989077482">
+<li id="osm-989077482" data-lat="60.774766" data-lng="14.851182">
 <h3>Boulebana i Leksand</h3>
 <p class="addr">Rättvik</p>
 <dl class="meta"><dt>Koordinater</dt><dd>60.774766, 14.851182</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/989077482" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=rattvik%2Fosm-989077482">Visa på kartan</a>
 </li>
-<li id="osm-746233251">
+<li id="osm-746233251" data-lat="60.809627" data-lng="13.86174">
 <h3>Boulebana i Malung-Sälen</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>60.809627, 13.86174</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/746233251" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-746233251">Visa på kartan</a>
 </li>
-<li id="osm-678115514">
+<li id="osm-678115514" data-lat="60.141525" data-lng="15.431051">
 <h3>Boulebana i Smedjebacken</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>60.141525, 15.431051</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.smedjebacken.se/uppleva-och-gora/herosvisionen/tidslinje.html" rel="noopener noreferrer">OpenStreetMap och kommun</a></dd></dl>
 <a class="map" href="/?bana=smedjebacken%2Fosm-678115514">Visa på kartan</a>
 </li>
-<li id="osm-1315160346">
+<li id="osm-1315160346" data-lat="60.3405" data-lng="15.39894">
 <h3>Boulebana i Säter</h3>
 <p class="addr">Borlänge</p>
 <dl class="meta"><dt>Koordinater</dt><dd>60.3405, 15.39894</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1315160346" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=borlange%2Fosm-1315160346">Visa på kartan</a>
 </li>
-<li id="osm-303904539">
+<li id="osm-303904539" data-lat="60.39667" data-lng="15.590598">
 <h3>Boulebana i Säter</h3>
 <p class="addr">Borlänge</p>
 <dl class="meta"><dt>Koordinater</dt><dd>60.39667, 15.590598</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/303904539" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=borlange%2Fosm-303904539">Visa på kartan</a>
 </li>
-<li id="osm-591911988">
+<li id="osm-591911988" data-lat="60.413865" data-lng="15.591564">
 <h3>Boulebana i Säter</h3>
 <p class="addr">Borlänge</p>
 <dl class="meta"><dt>Koordinater</dt><dd>60.413865, 15.591564</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/591911988" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=borlange%2Fosm-591911988">Visa på kartan</a>
 </li>
-<li id="osm-897506649">
+<li id="osm-897506649" data-lat="60.625147" data-lng="15.597613">
 <h3>Boulebana nära Boule</h3>
 <p class="addr">Boule</p>
 <dl class="meta"><dt>Koordinater</dt><dd>60.625147, 15.597613</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/897506649" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=falun%2Fosm-897506649">Visa på kartan</a>
 </li>
-<li id="osm-1304160245">
+<li id="osm-1304160245" data-lat="60.623085" data-lng="15.604637">
 <h3>Boulebana nära Herrhagsvägen</h3>
 <p class="addr">Herrhagsvägen</p>
 <dl class="meta"><dt>Koordinater</dt><dd>60.623085, 15.604637</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1304160245" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=falun%2Fosm-1304160245">Visa på kartan</a>
 </li>
-<li id="osm-914685248">
+<li id="osm-914685248" data-lat="60.596842" data-lng="15.654034">
 <h3>Boulebana nära Strandvägen</h3>
 <p class="addr">Strandvägen</p>
 <dl class="meta"><dt>Koordinater</dt><dd>60.596842, 15.654034</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/914685248" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=falun%2Fosm-914685248">Visa på kartan</a>
 </li>
-<li id="osm-945571569">
+<li id="osm-945571569" data-lat="60.597161" data-lng="15.63597">
 <h3>Boulebana nära Sturegatan</h3>
 <p class="addr">Sturegatan</p>
 <dl class="meta"><dt>Koordinater</dt><dd>60.597161, 15.63597</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/945571569" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=falun%2Fosm-945571569">Visa på kartan</a>
 </li>
-<li id="osm-2451271530">
+<li id="osm-2451271530" data-lat="60.619311" data-lng="15.619414">
 <h3>Boulebana nära Tegelvägen</h3>
 <p class="addr">Tegelvägen</p>
 <dl class="meta"><dt>Koordinater</dt><dd>60.619311, 15.619414</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/2451271530" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=falun%2Fosm-2451271530">Visa på kartan</a>
 </li>
-<li id="osm-7084861049">
+<li id="osm-7084861049" data-lat="60.519189" data-lng="15.716847">
 <h3>Boulebana nära Vikavägen</h3>
 <p class="addr">Vikavägen</p>
 <dl class="meta"><dt>Koordinater</dt><dd>60.519189, 15.716847</dd><dt>Underlag</dt><dd>Grus</dd><dt>Antal banor</dt><dd>2</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/7084861049" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=falun%2Fosm-7084861049">Visa på kartan</a>
 </li>
-<li id="barkevallen">
+<li id="barkevallen" data-lat="60.06541" data-lng="15.56678">
 <h3>Bärkevallen – boulebanor</h3>
 <p class="addr">Skeppargatan 36 · Söderbärke</p>
 <dl class="meta"><dt>Koordinater</dt><dd>60.06541, 15.56678</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.smedjebacken.se/uppleva-och-gora/motion-och-friluftsliv/lokaler-och-idrottsanlaggningar/barkevallen.html" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=smedjebacken%2Fbarkevallen">Visa på kartan</a>
 </li>
-<li id="foreningsparken">
+<li id="foreningsparken" data-lat="60.491471" data-lng="15.437989">
 <h3>Föreningsparken – boulebana</h3>
 <p class="addr">Föreningsparken, Hushagen · Hushagen</p>
 <dl class="meta"><dt>Koordinater</dt><dd>60.491471, 15.437989</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.borlange.se/uppleva-och-gora/idrott-motion-och-friluftsliv/friluftsliv-och-rekreationsomraden/parker-och-gronomraden" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=borlange%2Fforeningsparken">Visa på kartan</a>
 </li>
-<li id="grangesberg-gokart">
+<li id="grangesberg-gokart" data-lat="60.075165" data-lng="15.006748">
 <h3>Grängesberg vid gokartbanan</h3>
 <p class="addr">Vid gokartbanan, Grängesberg · Grängesberg</p>
 <dl class="meta"><dt>Koordinater</dt><dd>60.075165, 15.006748</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.ludvika.se/uppleva-och-gora/ung-i-kommunen/sommarlov-2026" rel="noopener noreferrer">ludvika.se</a></dd></dl>
 <a class="map" href="/?bana=ludvika%2Fgrangesberg-gokart">Visa på kartan</a>
 </li>
-<li id="harnas-ip">
+<li id="harnas-ip" data-lat="60.151479" data-lng="15.233867">
 <h3>Harnäs IP – boule</h3>
 <p class="addr">Harnäs IP · Harnäs</p>
 <dl class="meta"><dt>Koordinater</dt><dd>60.151479, 15.233867</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.smedjebacken.se/uppleva-och-gora/motion-och-friluftsliv/lokaler-och-idrottsanlaggningar/harnas-ip.html" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=smedjebacken%2Fharnas-ip">Visa på kartan</a>
 </li>
-<li id="hedslund">
+<li id="hedslund" data-lat="60.898158" data-lng="15.121162">
 <h3>Hedslunds IP – utomhusboule</h3>
 <p class="addr">Backavägen / Hedslunds Idrottsplats</p>
 <dl class="meta"><dt>Koordinater</dt><dd>60.898158, 15.121162</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.rattvik.se/uppleva-och-gora/idrott-motion-och-friluftsliv/hallar-och-anlaggningar/boule.html" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=rattvik%2Fhedslund">Visa på kartan</a>
 </li>
-<li id="heros">
+<li id="heros" data-lat="60.140586" data-lng="15.433144">
 <h3>Herosvallen / Herosfältet – boulebanor</h3>
 <p class="addr">Frejgatan / Herosfältet</p>
 <dl class="meta"><dt>Koordinater</dt><dd>60.140586, 15.433144</dd><dt>Underlag</dt><dd>Grus</dd><dt>Antal banor</dt><dd>4</dd><dt>Källa</dt><dd><a href="https://www.smedjebacken.se/uppleva-och-gora/herosvisionen/tidslinje.html" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=smedjebacken%2Fheros">Visa på kartan</a>
 </li>
-<li id="hitachi-energy-arena">
+<li id="hitachi-energy-arena" data-lat="60.150608" data-lng="15.20974">
 <h3>Hitachi Energy Arena / Hillängen – boulebanor</h3>
 <p class="addr">Domherrevägen (Hillängen / ABB Arena-området)</p>
 <dl class="meta"><dt>Koordinater</dt><dd>60.150608, 15.20974</dd><dt>Underlag</dt><dd>Grus</dd><dt>Antal banor</dt><dd>6</dd><dt>Källa</dt><dd><a href="https://www.ludvika.se/uppleva-och-gora/idrott-motion-och-friluftsliv/lokaler-hallar-och-idrottsanlaggningar/hitachi-energy-arena" rel="noopener noreferrer">ludvika.se</a></dd></dl>
 <a class="map" href="/?bana=ludvika%2Fhitachi-energy-arena">Visa på kartan</a>
 </li>
-<li id="kalgarden-boulebanor">
+<li id="kalgarden-boulebanor" data-lat="60.607007" data-lng="15.632306">
 <h3>Kålgården – boulebanor</h3>
 <p class="addr">Kålgården</p>
 <dl class="meta"><dt>Koordinater</dt><dd>60.607007, 15.632306</dd><dt>Underlag</dt><dd>Grus</dd><dt>Position</dt><dd>Ungefärlig</dd><dt>Källa</dt><dd><a href="https://service2.falun.se/forslag/file/4061/0" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=falun%2Fkalgarden-boulebanor">Visa på kartan</a>
 </li>
-<li id="nybroparken-bouleplan">
+<li id="nybroparken-bouleplan" data-lat="60.608003" data-lng="15.618837">
 <h3>Nybroparken – bouleplan</h3>
 <p class="addr">Gamla Herrgården</p>
 <dl class="meta"><dt>Koordinater</dt><dd>60.608003, 15.618837</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.falun.se/trafik-gata--park/torg-och-allmanna-platser/lekplatser/nybroparken.html" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=falun%2Fnybroparken-bouleplan">Visa på kartan</a>
 </li>
-<li id="avallen-nyhammar">
+<li id="avallen-nyhammar" data-lat="60.283217" data-lng="14.957183">
 <h3>Nyhammar vid Åvallens idrottsplats</h3>
 <p class="addr">Åvallen, Norrbovägen · Nyhammar</p>
 <dl class="meta"><dt>Koordinater</dt><dd>60.283217, 14.957183</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.ludvika.se/uppleva-och-gora/hitta-aktiviteter-i-ludvika-kommun/fotboll-med-nyhammars-if" rel="noopener noreferrer">ludvika.se</a></dd></dl>
 <a class="map" href="/?bana=ludvika%2Favallen-nyhammar">Visa på kartan</a>
 </li>
-<li id="paradisparken">
+<li id="paradisparken" data-lat="60.489732" data-lng="15.402774">
 <h3>Paradisparken – boulebana</h3>
 <p class="addr">Nära Skogsvägen intill odlingslotterna · Tjärna ängar / Paradiset</p>
 <dl class="meta"><dt>Koordinater</dt><dd>60.489732, 15.402774</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.borlange.se/uppleva-och-gora/idrott-motion-och-friluftsliv/friluftsliv-och-rekreationsomraden/lekplatser/paradisparken" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=borlange%2Fparadisparken">Visa på kartan</a>
 </li>
-<li id="saxdalen-ip">
+<li id="saxdalen-ip" data-lat="60.150877" data-lng="14.976221">
 <h3>Saxdalen vid idrottsplatsen</h3>
 <p class="addr">Saxdalens IP · Saxdalen</p>
 <dl class="meta"><dt>Koordinater</dt><dd>60.150877, 14.976221</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.ludvika.se/uppleva-och-gora/ung-i-kommunen/sommarlov-2026" rel="noopener noreferrer">ludvika.se</a></dd></dl>
 <a class="map" href="/?bana=ludvika%2Fsaxdalen-ip">Visa på kartan</a>
 </li>
-<li id="osm-410659090">
+<li id="osm-410659090" data-lat="60.344318" data-lng="15.716017">
 <h3>Skönviksbanan</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>60.344318, 15.716017</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/410659090" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-410659090">Visa på kartan</a>
 </li>
-<li id="stadsparken">
+<li id="stadsparken" data-lat="60.150388" data-lng="15.190172">
 <h3>Stadsparken – boulebana</h3>
 <p class="addr">Ludvika Stadspark · Ludvika centrum</p>
 <dl class="meta"><dt>Koordinater</dt><dd>60.150388, 15.190172</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.ludvika.se/uppleva-och-gora/ung-i-kommunen/sommarlov-2026" rel="noopener noreferrer">ludvika.se</a></dd></dl>
 <a class="map" href="/?bana=ludvika%2Fstadsparken">Visa på kartan</a>
 </li>
-<li id="osm-727814102">
+<li id="osm-727814102" data-lat="60.712823" data-lng="15.289803">
 <h3>Svinhusets bouleplan</h3>
 <p class="addr">Rättvik</p>
 <dl class="meta"><dt>Koordinater</dt><dd>60.712823, 15.289803</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/727814102" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=rattvik%2Fosm-727814102">Visa på kartan</a>
 </li>
-<li id="vasaparken-bouleplan">
+<li id="vasaparken-bouleplan" data-lat="60.60544" data-lng="15.641093">
 <h3>Vasaparken – bouleplan</h3>
 <p class="addr">Vasastaden</p>
 <dl class="meta"><dt>Koordinater</dt><dd>60.60544, 15.641093</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.falun.se/vasaparken" rel="noopener noreferrer">Kommun</a></dd></dl>

@@ -71,6 +71,16 @@ a.map:hover{filter:brightness(.97)}
 .foot a{font-weight:700;text-underline-offset:2px}
 a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 </style>
+<link rel="stylesheet" href="/lib/leaflet.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.Default.css">
+<link rel="stylesheet" href="/lib/maplibre-gl.css">
+<link rel="stylesheet" href="/lib/local-map.css">
+<script defer src="/lib/leaflet.js"></script>
+<script defer src="/lib/leaflet.markercluster.js"></script>
+<script defer src="/lib/maplibre-gl.js"></script>
+<script defer src="/lib/leaflet-maplibre-gl.js"></script>
+<script defer src="/lib/local-map.js"></script>
 </head>
 <body>
 <div class="wrap">
@@ -82,28 +92,33 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <main>
 <h1>Boulebanor i Salem</h1>
 <p class="sub">Orten och kommunen Salem, Stockholms län.</p>
+<dialog open id="local-map" aria-label="Karta över banor i Salem">
+<div class="map-bar"><strong>4 banor</strong><button type="button" aria-expanded="false" aria-controls="map-view" hidden>Visa karta i helskärm</button></div>
+<div id="map-view" hidden></div>
+<p role="status">Se banor och koordinater i listan nedan.</p>
+</dialog>
 <p class="aeo">I Salem finns 4 gratis, allmänna boulebanor utomhus. Sidan gäller både orten och kommunen Salem. Banor finns bland annat vid Rönninge. Alla har grusunderlag där underlaget är angivet.</p>
 <p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
 
 <h2>Banorna i Salem</h2>
 <ol class="courts">
-<li id="osm-1064946096">
+<li id="osm-1064946096" data-lat="59.201997" data-lng="17.785983">
 <h3>Boulebana i Salem</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>59.201997, 17.785983</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1064946096" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=salem%2Fosm-1064946096">Visa på kartan</a>
 </li>
-<li id="osm-53331941">
+<li id="osm-53331941" data-lat="59.198636" data-lng="17.759662">
 <h3>Boulebana i Salem</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>59.198636, 17.759662</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/53331941" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=salem%2Fosm-53331941">Visa på kartan</a>
 </li>
-<li id="ronningevagen-boulebana">
+<li id="ronningevagen-boulebana" data-lat="59.199389" data-lng="17.737379">
 <h3>Rönningevägen – boulebana</h3>
 <p class="addr">Rönningevägen 1 B · Rönninge</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.199389, 17.737379</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://salem.se/fritidochkultur/idrott/ovrigaidrottsanlaggningar.4.40db0dec1936a329c813dc96.html" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=salem%2Fronningevagen-boulebana">Visa på kartan</a>
 </li>
-<li id="sabytorgsvagen-boulebana">
+<li id="sabytorgsvagen-boulebana" data-lat="59.199346" data-lng="17.76489">
 <h3>Säbytorgsvägen – boulebana</h3>
 <p class="addr">Säbytorgsvägen 14 B</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.199346, 17.76489</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://salem.se/fritidochkultur/idrott/ovrigaidrottsanlaggningar.4.40db0dec1936a329c813dc96.html" rel="noopener noreferrer">Kommun</a></dd></dl>

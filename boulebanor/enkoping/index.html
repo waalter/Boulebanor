@@ -71,6 +71,16 @@ a.map:hover{filter:brightness(.97)}
 .foot a{font-weight:700;text-underline-offset:2px}
 a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 </style>
+<link rel="stylesheet" href="/lib/leaflet.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.Default.css">
+<link rel="stylesheet" href="/lib/maplibre-gl.css">
+<link rel="stylesheet" href="/lib/local-map.css">
+<script defer src="/lib/leaflet.js"></script>
+<script defer src="/lib/leaflet.markercluster.js"></script>
+<script defer src="/lib/maplibre-gl.js"></script>
+<script defer src="/lib/leaflet-maplibre-gl.js"></script>
+<script defer src="/lib/local-map.js"></script>
 </head>
 <body>
 <div class="wrap">
@@ -82,44 +92,49 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <main>
 <h1>Boulebanor i Enköping</h1>
 <p class="sub">Uppsala län. Samlingssida för orterna i kommunen.</p>
+<dialog open id="local-map" aria-label="Karta över banor i Enköping">
+<div class="map-bar"><strong>7 banor</strong><button type="button" aria-expanded="false" aria-controls="map-view" hidden>Visa karta i helskärm</button></div>
+<div id="map-view" hidden></div>
+<p role="status">Se banor och koordinater i listan nedan.</p>
+</dialog>
 <p class="aeo">I kommunen Enköping finns 7 gratis, allmänna boulebanor utomhus. Banorna ligger bland annat i Fjärdhundra. Alla har grusunderlag där underlaget är angivet.</p>
 <p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
 <h2>Orter i kommunen Enköping</h2>
 <p class="near"><a href="/boulebanor/fjardhundra/">Fjärdhundra</a></p>
 <h2>Banorna i Enköping</h2>
 <ol class="courts">
-<li id="osm-1223722579">
+<li id="osm-1223722579" data-lat="59.739969" data-lng="16.950442">
 <h3>Boulebana i Enköping</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>59.739969, 16.950442</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1223722579" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=enkoping%2Fosm-1223722579">Visa på kartan</a>
 </li>
-<li id="osm-1373677469">
+<li id="osm-1373677469" data-lat="59.724617" data-lng="17.068266">
 <h3>Boulebana i Enköping</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>59.724617, 17.068266</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1373677469" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=enkoping%2Fosm-1373677469">Visa på kartan</a>
 </li>
-<li id="osm-9126339878">
+<li id="osm-9126339878" data-lat="59.632055" data-lng="17.075498">
 <h3>Boulebana i Enköping</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>59.632055, 17.075498</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/9126339878" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=enkoping%2Fosm-9126339878">Visa på kartan</a>
 </li>
-<li id="osm-925875177">
+<li id="osm-925875177" data-lat="59.77381" data-lng="16.92889">
 <h3>Boulebana i Enköping</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>59.77381, 16.92889</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/925875177" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=enkoping%2Fosm-925875177">Visa på kartan</a>
 </li>
-<li id="osm-633817519">
+<li id="osm-633817519" data-lat="59.647792" data-lng="17.062742">
 <h3>Hökens IP</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>59.647792, 17.062742</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/633817519" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=enkoping%2Fosm-633817519">Visa på kartan</a>
 </li>
-<li id="lillsidans-naridrottsplats-boule">
+<li id="lillsidans-naridrottsplats-boule" data-lat="59.635235" data-lng="17.060652">
 <h3>Lillsidans näridrottsplats – boule</h3>
 <p class="addr">Lillsidan</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.635235, 17.060652</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://enkoping.se/fritid-och-kultur/idrottsplatser-och-utomhusanlaggningar.html" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=enkoping%2Flillsidans-naridrottsplats-boule">Visa på kartan</a>
 </li>
-<li id="romberga-bouleplan">
+<li id="romberga-bouleplan" data-lat="59.644619" data-lng="17.088268">
 <h3>Romberga bouleplan</h3>
 <p class="addr">Romberga</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.644619, 17.088268</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://enkoping.se/fritid-och-kultur/idrottsplatser-och-utomhusanlaggningar.html" rel="noopener noreferrer">Kommun</a></dd></dl>

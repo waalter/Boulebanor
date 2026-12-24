@@ -71,6 +71,16 @@ a.map:hover{filter:brightness(.97)}
 .foot a{font-weight:700;text-underline-offset:2px}
 a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 </style>
+<link rel="stylesheet" href="/lib/leaflet.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.Default.css">
+<link rel="stylesheet" href="/lib/maplibre-gl.css">
+<link rel="stylesheet" href="/lib/local-map.css">
+<script defer src="/lib/leaflet.js"></script>
+<script defer src="/lib/leaflet.markercluster.js"></script>
+<script defer src="/lib/maplibre-gl.js"></script>
+<script defer src="/lib/leaflet-maplibre-gl.js"></script>
+<script defer src="/lib/local-map.js"></script>
 </head>
 <body>
 <div class="wrap">
@@ -82,114 +92,119 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <main>
 <h1>Boulebanor i Norrtälje</h1>
 <p class="sub">Stockholms län. Samlingssida för orterna i kommunen.</p>
+<dialog open id="local-map" aria-label="Karta över banor i Norrtälje">
+<div class="map-bar"><strong>21 banor</strong><button type="button" aria-expanded="false" aria-controls="map-view" hidden>Visa karta i helskärm</button></div>
+<div id="map-view" hidden></div>
+<p role="status">Se banor och koordinater i listan nedan.</p>
+</dialog>
 <p class="aeo">I kommunen Norrtälje finns 21 gratis, allmänna boulebanor utomhus. Banorna ligger bland annat i Grisslehamn, Sättra. Alla har grusunderlag där underlaget är angivet.</p>
 <p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
 <h2>Orter i kommunen Norrtälje</h2>
 <p class="near"><a href="/boulebanor/grisslehamn/">Grisslehamn</a><a href="/boulebanor/sattra/">Sättra</a></p>
 <h2>Banorna i Norrtälje</h2>
 <ol class="courts">
-<li id="osm-1053624259">
+<li id="osm-1053624259" data-lat="59.826269" data-lng="19.039719">
 <h3>Boulebana i Norrtälje</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>59.826269, 19.039719</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1053624259" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=norrtalje%2Fosm-1053624259">Visa på kartan</a>
 </li>
-<li id="osm-1053881098">
+<li id="osm-1053881098" data-lat="59.828952" data-lng="19.035022">
 <h3>Boulebana i Norrtälje</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>59.828952, 19.035022</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1053881098" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=norrtalje%2Fosm-1053881098">Visa på kartan</a>
 </li>
-<li id="osm-1178586010">
+<li id="osm-1178586010" data-lat="59.788412" data-lng="18.986033">
 <h3>Boulebana i Norrtälje</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>59.788412, 18.986033</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1178586010" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=norrtalje%2Fosm-1178586010">Visa på kartan</a>
 </li>
-<li id="osm-12070437052">
+<li id="osm-12070437052" data-lat="59.66017" data-lng="18.91629">
 <h3>Boulebana i Norrtälje</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>59.66017, 18.91629</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/12070437052" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=norrtalje%2Fosm-12070437052">Visa på kartan</a>
 </li>
-<li id="osm-163733827">
+<li id="osm-163733827" data-lat="59.727477" data-lng="19.062127">
 <h3>Boulebana i Norrtälje</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>59.727477, 19.062127</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/163733827" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=norrtalje%2Fosm-163733827">Visa på kartan</a>
 </li>
-<li id="osm-223173798">
+<li id="osm-223173798" data-lat="59.637257" data-lng="18.737607">
 <h3>Boulebana i Norrtälje</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>59.637257, 18.737607</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/223173798" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=norrtalje%2Fosm-223173798">Visa på kartan</a>
 </li>
-<li id="osm-235147879">
+<li id="osm-235147879" data-lat="59.621511" data-lng="18.439878">
 <h3>Boulebana i Norrtälje</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>59.621511, 18.439878</dd><dt>Underlag</dt><dd>Grus</dd><dt>Antal banor</dt><dd>4</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/235147879" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=norrtalje%2Fosm-235147879">Visa på kartan</a>
 </li>
-<li id="osm-273912931">
+<li id="osm-273912931" data-lat="59.659481" data-lng="18.596664">
 <h3>Boulebana i Norrtälje</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>59.659481, 18.596664</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/273912931" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=norrtalje%2Fosm-273912931">Visa på kartan</a>
 </li>
-<li id="osm-297325071">
+<li id="osm-297325071" data-lat="59.58869" data-lng="18.600191">
 <h3>Boulebana i Norrtälje</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>59.58869, 18.600191</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/297325071" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=norrtalje%2Fosm-297325071">Visa på kartan</a>
 </li>
-<li id="osm-303221803">
+<li id="osm-303221803" data-lat="59.605949" data-lng="18.552269">
 <h3>Boulebana i Norrtälje</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>59.605949, 18.552269</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/303221803" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=norrtalje%2Fosm-303221803">Visa på kartan</a>
 </li>
-<li id="osm-418301081">
+<li id="osm-418301081" data-lat="59.761618" data-lng="18.669953">
 <h3>Boulebana i Norrtälje</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>59.761618, 18.669953</dd><dt>Underlag</dt><dd>Grus</dd><dt>Antal banor</dt><dd>5</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/418301081" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=norrtalje%2Fosm-418301081">Visa på kartan</a>
 </li>
-<li id="osm-617121249">
+<li id="osm-617121249" data-lat="59.726189" data-lng="19.06542">
 <h3>Boulebana i Norrtälje</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>59.726189, 19.06542</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/617121249" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=norrtalje%2Fosm-617121249">Visa på kartan</a>
 </li>
-<li id="osm-618764612">
+<li id="osm-618764612" data-lat="59.755904" data-lng="18.703163">
 <h3>Boulebana i Norrtälje</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>59.755904, 18.703163</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/618764612" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=norrtalje%2Fosm-618764612">Visa på kartan</a>
 </li>
-<li id="osm-630248023">
+<li id="osm-630248023" data-lat="59.753762" data-lng="19.013004">
 <h3>Boulebana i Norrtälje</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>59.753762, 19.013004</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/630248023" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=norrtalje%2Fosm-630248023">Visa på kartan</a>
 </li>
-<li id="osm-1056645143">
+<li id="osm-1056645143" data-lat="60.190757" data-lng="18.762101">
 <h3>Boulebana i Norrtälje</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>60.190757, 18.762101</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1056645143" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-1056645143">Visa på kartan</a>
 </li>
-<li id="osm-118162464">
+<li id="osm-118162464" data-lat="60.097798" data-lng="18.769668">
 <h3>Boulebana i Norrtälje</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>60.097798, 18.769668</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/118162464" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-118162464">Visa på kartan</a>
 </li>
-<li id="osm-357258551">
+<li id="osm-357258551" data-lat="59.979332" data-lng="18.876454">
 <h3>Boulebana i Norrtälje</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>59.979332, 18.876454</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/357258551" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-357258551">Visa på kartan</a>
 </li>
-<li id="osm-38721904">
+<li id="osm-38721904" data-lat="60.121226" data-lng="18.803833">
 <h3>Boulebana i Norrtälje</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>60.121226, 18.803833</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/38721904" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-38721904">Visa på kartan</a>
 </li>
-<li id="osm-229419743">
+<li id="osm-229419743" data-lat="59.684579" data-lng="18.780092">
 <h3>Multi Court Boule</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>59.684579, 18.780092</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/229419743" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=norrtalje%2Fosm-229419743">Visa på kartan</a>
 </li>
-<li id="spontanidrottsplats-grind-boulebanor">
+<li id="spontanidrottsplats-grind-boulebanor" data-lat="59.767366" data-lng="18.720815">
 <h3>Spontanidrottsplats Grind – boulebanor</h3>
 <p class="addr">Grind</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.767366, 18.720815</dd><dt>Underlag</dt><dd>Grus</dd><dt>Antal banor</dt><dd>4</dd><dt>Källa</dt><dd><a href="https://www.norrtalje.se/info/kultur-och-fritid/idrott-motion-friluftsliv/utetraning/utegym-norrtalje-stad/spontanidrottsplats-grind/" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=norrtalje%2Fspontanidrottsplats-grind-boulebanor">Visa på kartan</a>
 </li>
-<li id="vigelsjo-boulebanor">
+<li id="vigelsjo-boulebanor" data-lat="59.765554" data-lng="18.673697">
 <h3>Vigelsjö – boulebanor</h3>
 <p class="addr">Vigelsjöområdet</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.765554, 18.673697</dd><dt>Underlag</dt><dd>Grus</dd><dt>Antal banor</dt><dd>5</dd><dt>Källa</dt><dd><a href="https://www.norrtalje.se/info/kultur-och-fritid/idrott-motion-friluftsliv/friluftsomraden/vigelsjoomradet/" rel="noopener noreferrer">Kommun</a></dd></dl>

@@ -71,6 +71,16 @@ a.map:hover{filter:brightness(.97)}
 .foot a{font-weight:700;text-underline-offset:2px}
 a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 </style>
+<link rel="stylesheet" href="/lib/leaflet.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.Default.css">
+<link rel="stylesheet" href="/lib/maplibre-gl.css">
+<link rel="stylesheet" href="/lib/local-map.css">
+<script defer src="/lib/leaflet.js"></script>
+<script defer src="/lib/leaflet.markercluster.js"></script>
+<script defer src="/lib/maplibre-gl.js"></script>
+<script defer src="/lib/leaflet-maplibre-gl.js"></script>
+<script defer src="/lib/local-map.js"></script>
 </head>
 <body>
 <div class="wrap">
@@ -82,18 +92,23 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <main>
 <h1>Boulebanor i Kävlinge</h1>
 <p class="sub">Orten och kommunen Kävlinge, Skåne län.</p>
+<dialog open id="local-map" aria-label="Karta över banor i Kävlinge">
+<div class="map-bar"><strong>2 banor</strong><button type="button" aria-expanded="false" aria-controls="map-view" hidden>Visa karta i helskärm</button></div>
+<div id="map-view" hidden></div>
+<p role="status">Se banor och koordinater i listan nedan.</p>
+</dialog>
 <p class="aeo">I Kävlinge finns 2 gratis, allmänna boulebanor utomhus. Sidan gäller både orten och kommunen Kävlinge. Banor finns bland annat vid Lomma, Svalöv. Alla har grusunderlag där underlaget är angivet.</p>
 <p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
 
 <h2>Banorna i Kävlinge</h2>
 <ol class="courts">
-<li id="osm-975564922">
+<li id="osm-975564922" data-lat="55.787105" data-lng="13.115998">
 <h3>Boulebana i Kävlinge</h3>
 <p class="addr">Lomma</p>
 <dl class="meta"><dt>Koordinater</dt><dd>55.787105, 13.115998</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/975564922" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=lomma%2Fosm-975564922">Visa på kartan</a>
 </li>
-<li id="osm-977944215">
+<li id="osm-977944215" data-lat="55.800471" data-lng="13.107281">
 <h3>Boulebana i Kävlinge</h3>
 <p class="addr">Svalöv</p>
 <dl class="meta"><dt>Koordinater</dt><dd>55.800471, 13.107281</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/977944215" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>

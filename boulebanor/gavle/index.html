@@ -71,6 +71,16 @@ a.map:hover{filter:brightness(.97)}
 .foot a{font-weight:700;text-underline-offset:2px}
 a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 </style>
+<link rel="stylesheet" href="/lib/leaflet.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.Default.css">
+<link rel="stylesheet" href="/lib/maplibre-gl.css">
+<link rel="stylesheet" href="/lib/local-map.css">
+<script defer src="/lib/leaflet.js"></script>
+<script defer src="/lib/leaflet.markercluster.js"></script>
+<script defer src="/lib/maplibre-gl.js"></script>
+<script defer src="/lib/leaflet-maplibre-gl.js"></script>
+<script defer src="/lib/local-map.js"></script>
 </head>
 <body>
 <div class="wrap">
@@ -82,85 +92,90 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <main>
 <h1>Boulebanor i Gävle</h1>
 <p class="sub">Orten och kommunen Gävle, Gävleborgs län.</p>
+<dialog open id="local-map" aria-label="Karta över banor i Gävle">
+<div class="map-bar"><strong>15 banor</strong><button type="button" aria-expanded="false" aria-controls="map-view" hidden>Visa karta i helskärm</button></div>
+<div id="map-view" hidden></div>
+<p role="status">Se banor och koordinater i listan nedan.</p>
+</dialog>
 <p class="aeo">I Gävle finns 15 gratis, allmänna boulebanor utomhus. Sidan gäller både orten och kommunen Gävle. Banor finns bland annat vid Hille / Forsby, Arentvägen, Södertull. Alla har grusunderlag där underlaget är angivet.</p>
 <p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
 
 <h2>Banorna i Gävle</h2>
 <ol class="courts">
-<li id="arentvagen">
+<li id="arentvagen" data-lat="60.722182" data-lng="17.16713">
 <h3>Arentvägen – boulebana</h3>
 <p class="addr">Arentvägen · Hille / Forsby</p>
 <dl class="meta"><dt>Koordinater</dt><dd>60.722182, 17.16713</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.gavle.se/kultur-och-fritid/natur-och-friluftsliv/parker-och-natur/lekplatser/arentvagen/" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=gavle%2Farentvagen">Visa på kartan</a>
 </li>
-<li id="osm-11098086210">
+<li id="osm-11098086210" data-lat="60.671544" data-lng="17.257687">
 <h3>Boulebana i Gävle</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>60.671544, 17.257687</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/11098086210" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=gavle%2Fosm-11098086210">Visa på kartan</a>
 </li>
-<li id="osm-11098086212">
+<li id="osm-11098086212" data-lat="60.677906" data-lng="17.218504">
 <h3>Boulebana i Gävle</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>60.677906, 17.218504</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/11098086212" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=gavle%2Fosm-11098086212">Visa på kartan</a>
 </li>
-<li id="osm-11098086226">
+<li id="osm-11098086226" data-lat="60.709522" data-lng="17.160632">
 <h3>Boulebana i Gävle</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>60.709522, 17.160632</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/11098086226" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=gavle%2Fosm-11098086226">Visa på kartan</a>
 </li>
-<li id="osm-11098086242">
+<li id="osm-11098086242" data-lat="60.660843" data-lng="17.12551">
 <h3>Boulebana i Gävle</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>60.660843, 17.12551</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/11098086242" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=gavle%2Fosm-11098086242">Visa på kartan</a>
 </li>
-<li id="osm-175984994">
+<li id="osm-175984994" data-lat="60.649149" data-lng="17.170616">
 <h3>Boulebana i Gävle</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>60.649149, 17.170616</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/175984994" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=gavle%2Fosm-175984994">Visa på kartan</a>
 </li>
-<li id="osm-546681270">
+<li id="osm-546681270" data-lat="60.638908" data-lng="17.008033">
 <h3>Boulebana i Gävle</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>60.638908, 17.008033</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/546681270" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=gavle%2Fosm-546681270">Visa på kartan</a>
 </li>
-<li id="osm-546681273">
+<li id="osm-546681273" data-lat="60.643908" data-lng="17.009289">
 <h3>Boulebana i Gävle</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>60.643908, 17.009289</dd><dt>Underlag</dt><dd>Grus</dd><dt>Antal banor</dt><dd>2</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/546681273" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=gavle%2Fosm-546681273">Visa på kartan</a>
 </li>
-<li id="osm-71700373">
+<li id="osm-71700373" data-lat="60.674901" data-lng="17.17918">
 <h3>Boulebana i Gävle</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>60.674901, 17.17918</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/71700373" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=gavle%2Fosm-71700373">Visa på kartan</a>
 </li>
-<li id="osm-834682737">
+<li id="osm-834682737" data-lat="60.65203" data-lng="17.036789">
 <h3>Boulebana i Gävle</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>60.65203, 17.036789</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/834682737" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=gavle%2Fosm-834682737">Visa på kartan</a>
 </li>
-<li id="osm-836879315">
+<li id="osm-836879315" data-lat="60.703376" data-lng="17.165921">
 <h3>Boulebana i Gävle</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>60.703376, 17.165921</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/836879315" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=gavle%2Fosm-836879315">Visa på kartan</a>
 </li>
-<li id="osm-11293143870">
+<li id="osm-11293143870" data-lat="60.686364" data-lng="17.134721">
 <h3>Gefle Boulecenter</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>60.686364, 17.134721</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/11293143870" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=gavle%2Fosm-11293143870">Visa på kartan</a>
 </li>
-<li id="klockgjutareparken">
+<li id="klockgjutareparken" data-lat="60.671687" data-lng="17.143261">
 <h3>Klockgjutareparken – boulebana</h3>
 <p class="addr">Timmermansgatan 5 · Södertull</p>
 <dl class="meta"><dt>Koordinater</dt><dd>60.671687, 17.143261</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.gavle.se/kultur-och-fritid/natur-och-friluftsliv/parker-och-natur/parker/" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=gavle%2Fklockgjutareparken">Visa på kartan</a>
 </li>
-<li id="nobelparken">
+<li id="nobelparken" data-lat="60.668734" data-lng="17.146758">
 <h3>Nobelparken – boulebana</h3>
 <p class="addr">Övre Åkargatan / Kålhagsgatan · Södertull</p>
 <dl class="meta"><dt>Koordinater</dt><dd>60.668734, 17.146758</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.gavle.se/kultur-och-fritid/natur-och-friluftsliv/parker-och-natur/parker/nobelparken/" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=gavle%2Fnobelparken">Visa på kartan</a>
 </li>
-<li id="primaparken">
+<li id="primaparken" data-lat="60.675636" data-lng="17.145442">
 <h3>Primaparken – boulebana</h3>
 <p class="addr">Norra Köpmangatan 33 · Centrum / Södertull</p>
 <dl class="meta"><dt>Koordinater</dt><dd>60.675636, 17.145442</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.gavle.se/kultur-och-fritid/natur-och-friluftsliv/parker-och-natur/parker/primaparken/" rel="noopener noreferrer">Kommun</a></dd></dl>

@@ -71,6 +71,16 @@ a.map:hover{filter:brightness(.97)}
 .foot a{font-weight:700;text-underline-offset:2px}
 a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 </style>
+<link rel="stylesheet" href="/lib/leaflet.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.Default.css">
+<link rel="stylesheet" href="/lib/maplibre-gl.css">
+<link rel="stylesheet" href="/lib/local-map.css">
+<script defer src="/lib/leaflet.js"></script>
+<script defer src="/lib/leaflet.markercluster.js"></script>
+<script defer src="/lib/maplibre-gl.js"></script>
+<script defer src="/lib/leaflet-maplibre-gl.js"></script>
+<script defer src="/lib/local-map.js"></script>
 </head>
 <body>
 <div class="wrap">
@@ -82,97 +92,102 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <main>
 <h1>Boulebanor i Uppsala</h1>
 <p class="sub">Uppsala län. Samlingssida för orterna i kommunen.</p>
+<dialog open id="local-map" aria-label="Karta över banor i Uppsala">
+<div class="map-bar"><strong>17 banor</strong><button type="button" aria-expanded="false" aria-controls="map-view" hidden>Visa karta i helskärm</button></div>
+<div id="map-view" hidden></div>
+<p role="status">Se banor och koordinater i listan nedan.</p>
+</dialog>
 <p class="aeo">I kommunen Uppsala finns 17 gratis, allmänna boulebanor utomhus. Banorna ligger bland annat i Björklinge, Bälinge, Storvreta, Vänge. Alla har grusunderlag där underlaget är angivet. 1 bana är belyst.</p>
 <p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
 <h2>Orter i kommunen Uppsala</h2>
 <p class="near"><a href="/boulebanor/bjorklinge/">Björklinge</a><a href="/boulebanor/balinge/">Bälinge</a><a href="/boulebanor/storvreta/">Storvreta</a><a href="/boulebanor/vange/">Vänge</a></p>
 <h2>Banorna i Uppsala</h2>
 <ol class="courts">
-<li id="bjorkvallen">
+<li id="bjorkvallen" data-lat="60.029727" data-lng="17.545666">
 <h3>Björkvallens IP – boulebana</h3>
 <p class="addr">Björkvallsvägen · Björklinge</p>
 <dl class="meta"><dt>Koordinater</dt><dd>60.029727, 17.545666</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.uppsala.se/kultur-idrott-fritid/plats/boulebanor/" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=uppsala%2Fbjorkvallen">Visa på kartan</a>
 </li>
-<li id="osm-1199261279">
+<li id="osm-1199261279" data-lat="59.948334" data-lng="17.542096">
 <h3>Boulebana i Uppsala</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>59.948334, 17.542096</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.uppsala.se/kultur-idrott-fritid/plats/boulebanor/" rel="noopener noreferrer">OpenStreetMap och kommun</a></dd></dl>
 <a class="map" href="/?bana=uppsala%2Fosm-1199261279">Visa på kartan</a>
 </li>
-<li id="osm-1313089446">
+<li id="osm-1313089446" data-lat="59.834022" data-lng="17.629194">
 <h3>Boulebana i Uppsala</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>59.834022, 17.629194</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1313089446" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=uppsala%2Fosm-1313089446">Visa på kartan</a>
 </li>
-<li id="osm-1492098067">
+<li id="osm-1492098067" data-lat="59.857794" data-lng="17.663091">
 <h3>Boulebana i Uppsala</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>59.857794, 17.663091</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1492098067" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=uppsala%2Fosm-1492098067">Visa på kartan</a>
 </li>
-<li id="osm-547252149">
+<li id="osm-547252149" data-lat="59.855548" data-lng="17.441195">
 <h3>Boulebana i Uppsala</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>59.855548, 17.441195</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/547252149" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=uppsala%2Fosm-547252149">Visa på kartan</a>
 </li>
-<li id="osm-594767776">
+<li id="osm-594767776" data-lat="59.87227" data-lng="17.675891">
 <h3>Boulebana i Uppsala</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>59.87227, 17.675891</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/594767776" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=uppsala%2Fosm-594767776">Visa på kartan</a>
 </li>
-<li id="osm-719973854">
+<li id="osm-719973854" data-lat="59.853192" data-lng="17.557763">
 <h3>Boulebana i Uppsala</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>59.853192, 17.557763</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/719973854" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=uppsala%2Fosm-719973854">Visa på kartan</a>
 </li>
-<li id="osm-721302627">
+<li id="osm-721302627" data-lat="59.850532" data-lng="17.590041">
 <h3>Boulebana i Uppsala</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>59.850532, 17.590041</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/721302627" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=uppsala%2Fosm-721302627">Visa på kartan</a>
 </li>
-<li id="osm-721308034">
+<li id="osm-721308034" data-lat="59.871075" data-lng="17.619018">
 <h3>Boulebana i Uppsala</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>59.871075, 17.619018</dd><dt>Underlag</dt><dd>Grus</dd><dt>Antal banor</dt><dd>2</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/721308034" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=uppsala%2Fosm-721308034">Visa på kartan</a>
 </li>
-<li id="osm-83009759">
+<li id="osm-83009759" data-lat="59.838594" data-lng="17.649202">
 <h3>Boulebana i Uppsala</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>59.838594, 17.649202</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/83009759" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=uppsala%2Fosm-83009759">Visa på kartan</a>
 </li>
-<li id="osm-884502741">
+<li id="osm-884502741" data-lat="59.954662" data-lng="17.712613">
 <h3>Boulebana i Uppsala</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>59.954662, 17.712613</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/884502741" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=uppsala%2Fosm-884502741">Visa på kartan</a>
 </li>
-<li id="osm-97558526">
+<li id="osm-97558526" data-lat="59.840435" data-lng="17.649957">
 <h3>Boulebana i Uppsala</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>59.840435, 17.649957</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/97558526" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=uppsala%2Fosm-97558526">Visa på kartan</a>
 </li>
-<li id="osm-799232171">
+<li id="osm-799232171" data-lat="59.838446" data-lng="17.656276">
 <h3>Bouleråker</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>59.838446, 17.656276</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/799232171" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=uppsala%2Fosm-799232171">Visa på kartan</a>
 </li>
-<li id="balinge-ip">
+<li id="balinge-ip" data-lat="59.947531" data-lng="17.54381">
 <h3>Bälinge IP – boulebana</h3>
 <p class="addr">Bälinge IP · Bälinge</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.947531, 17.54381</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.uppsala.se/kultur-idrott-fritid/plats/boulebanor/" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=uppsala%2Fbalinge-ip">Visa på kartan</a>
 </li>
-<li id="falhagen">
+<li id="falhagen" data-lat="59.858281" data-lng="17.667714">
 <h3>Fålhagens IP – boulebanor</h3>
 <p class="addr">Fålhagsgatan 5 · Fålhagen</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.858281, 17.667714</dd><dt>Belysning</dt><dd>Belyst</dd><dt>Underlag</dt><dd>Grus</dd><dt>Antal banor</dt><dd>16</dd><dt>Källa</dt><dd><a href="https://www.uppsala.se/kultur-idrott-fritid/plats/idrottsplatser/falhagens-idrottsplats/" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=uppsala%2Ffalhagen">Visa på kartan</a>
 </li>
-<li id="hospitalstradgarden">
+<li id="hospitalstradgarden" data-lat="59.835399" data-lng="17.65596">
 <h3>Hospitalsträdgården – boulebana</h3>
 <p class="addr">Ulleråkersvägen / Hospitalsträdgården · Ulleråker</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.835399, 17.65596</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.uppsala.se/kultur-idrott-fritid/plats/boulebanor/" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=uppsala%2Fhospitalstradgarden">Visa på kartan</a>
 </li>
-<li id="valsatraparken">
+<li id="valsatraparken" data-lat="59.819092" data-lng="17.626488">
 <h3>Valsätraparken – boulebana</h3>
 <p class="addr">Valsätraparken (Bernadottevägen–Slädvägen) · Valsätra</p>
 <dl class="meta"><dt>Koordinater</dt><dd>59.819092, 17.626488</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.uppsala.se/kultur-idrott-fritid/plats/boulebanor/" rel="noopener noreferrer">Kommun</a></dd></dl>

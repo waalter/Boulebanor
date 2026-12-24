@@ -71,6 +71,16 @@ a.map:hover{filter:brightness(.97)}
 .foot a{font-weight:700;text-underline-offset:2px}
 a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 </style>
+<link rel="stylesheet" href="/lib/leaflet.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.Default.css">
+<link rel="stylesheet" href="/lib/maplibre-gl.css">
+<link rel="stylesheet" href="/lib/local-map.css">
+<script defer src="/lib/leaflet.js"></script>
+<script defer src="/lib/leaflet.markercluster.js"></script>
+<script defer src="/lib/maplibre-gl.js"></script>
+<script defer src="/lib/leaflet-maplibre-gl.js"></script>
+<script defer src="/lib/local-map.js"></script>
 </head>
 <body>
 <div class="wrap">
@@ -82,55 +92,60 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <main>
 <h1>Boulebanor i Sundsvall</h1>
 <p class="sub">Västernorrlands län. Samlingssida för orterna i kommunen.</p>
+<dialog open id="local-map" aria-label="Karta över banor i Sundsvall">
+<div class="map-bar"><strong>9 banor</strong><button type="button" aria-expanded="false" aria-controls="map-view" hidden>Visa karta i helskärm</button></div>
+<div id="map-view" hidden></div>
+<p role="status">Se banor och koordinater i listan nedan.</p>
+</dialog>
 <p class="aeo">I kommunen Sundsvall finns 9 gratis, allmänna boulebanor utomhus. Banorna ligger bland annat i Kvissleby, Njurundabommen. Alla har grusunderlag där underlaget är angivet.</p>
 <p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
 <h2>Orter i kommunen Sundsvall</h2>
 <p class="near"><a href="/boulebanor/kvissleby/">Kvissleby</a><a href="/boulebanor/njurundabommen/">Njurundabommen</a></p>
 <h2>Banorna i Sundsvall</h2>
 <ol class="courts">
-<li id="osm-1462429195">
+<li id="osm-1462429195" data-lat="62.303025" data-lng="16.687201">
 <h3>Boulebana i Sundsvall</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>62.303025, 16.687201</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/1462429195" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-1462429195">Visa på kartan</a>
 </li>
-<li id="osm-273707391">
+<li id="osm-273707391" data-lat="62.185409" data-lng="17.219043">
 <h3>Boulebana i Sundsvall</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>62.185409, 17.219043</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/273707391" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=osm-ovriga%2Fosm-273707391">Visa på kartan</a>
 </li>
-<li id="osm-44580152">
+<li id="osm-44580152" data-lat="62.405673" data-lng="17.250729">
 <h3>Boulebana i Sundsvall</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>62.405673, 17.250729</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/44580152" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=sundsvall%2Fosm-44580152">Visa på kartan</a>
 </li>
-<li id="osm-619980585">
+<li id="osm-619980585" data-lat="62.275069" data-lng="17.363221">
 <h3>Boulebana i Sundsvall</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>62.275069, 17.363221</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/619980585" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=sundsvall%2Fosm-619980585">Visa på kartan</a>
 </li>
-<li id="osm-974966648">
+<li id="osm-974966648" data-lat="62.558052" data-lng="17.126817">
 <h3>Boulebana i Sundsvall</h3>
 <p class="addr">Timrå</p>
 <dl class="meta"><dt>Koordinater</dt><dd>62.558052, 17.126817</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/974966648" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=timra%2Fosm-974966648">Visa på kartan</a>
 </li>
-<li id="osm-219934327">
+<li id="osm-219934327" data-lat="62.296506" data-lng="17.392178">
 <h3>Boulevarden</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>62.296506, 17.392178</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/219934327" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=sundsvall%2Fosm-219934327">Visa på kartan</a>
 </li>
-<li id="granloholm-boulebanor">
+<li id="granloholm-boulebanor" data-lat="62.413065" data-lng="17.265683">
 <h3>Granloholm – boulebanor</h3>
 <p class="addr">Granloholm</p>
 <dl class="meta"><dt>Koordinater</dt><dd>62.413065, 17.265683</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://sundsvall.se/" rel="noopener noreferrer">Kommun</a></dd></dl>
 <a class="map" href="/?bana=sundsvall%2Fgranloholm-boulebanor">Visa på kartan</a>
 </li>
-<li id="osm-215532451">
+<li id="osm-215532451" data-lat="62.396427" data-lng="17.35054">
 <h3>Skönsbergs bouleklubb</h3>
 <dl class="meta"><dt>Koordinater</dt><dd>62.396427, 17.35054</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/215532451" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=sundsvall%2Fosm-215532451">Visa på kartan</a>
 </li>
-<li id="skonviksberget-boule">
+<li id="skonviksberget-boule" data-lat="62.463555" data-lng="17.319838">
 <h3>Skönviksberget – boule</h3>
 <p class="addr">Skönviksberget · Timrå</p>
 <dl class="meta"><dt>Koordinater</dt><dd>62.463555, 17.319838</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.timra.se/upplevagora/idrottsochfriluftsliv/idrottsanlaggningar/idrottsplatser.4.714dad16d46439ef945af.html" rel="noopener noreferrer">Kommun</a></dd></dl>

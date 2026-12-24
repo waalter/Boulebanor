@@ -71,6 +71,16 @@ a.map:hover{filter:brightness(.97)}
 .foot a{font-weight:700;text-underline-offset:2px}
 a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 </style>
+<link rel="stylesheet" href="/lib/leaflet.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.css">
+<link rel="stylesheet" href="/lib/MarkerCluster.Default.css">
+<link rel="stylesheet" href="/lib/maplibre-gl.css">
+<link rel="stylesheet" href="/lib/local-map.css">
+<script defer src="/lib/leaflet.js"></script>
+<script defer src="/lib/leaflet.markercluster.js"></script>
+<script defer src="/lib/maplibre-gl.js"></script>
+<script defer src="/lib/leaflet-maplibre-gl.js"></script>
+<script defer src="/lib/local-map.js"></script>
 </head>
 <body>
 <div class="wrap">
@@ -82,37 +92,42 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 <main>
 <h1>Boulebanor i Staffanstorp</h1>
 <p class="sub">Skåne län. Samlingssida för orterna i kommunen.</p>
+<dialog open id="local-map" aria-label="Karta över banor i Staffanstorp">
+<div class="map-bar"><strong>5 banor</strong><button type="button" aria-expanded="false" aria-controls="map-view" hidden>Visa karta i helskärm</button></div>
+<div id="map-view" hidden></div>
+<p role="status">Se banor och koordinater i listan nedan.</p>
+</dialog>
 <p class="aeo">I kommunen Staffanstorp finns 5 gratis, allmänna boulebanor utomhus. Banorna ligger bland annat i Hjärup. Alla har grusunderlag där underlaget är angivet.</p>
 <p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
 <h2>Orter i kommunen Staffanstorp</h2>
 <p class="near"><a href="/boulebanor/hjarup/">Hjärup</a></p>
 <h2>Banorna i Staffanstorp</h2>
 <ol class="courts">
-<li id="osm-258452456">
+<li id="osm-258452456" data-lat="55.644603" data-lng="13.2023">
 <h3>Boulebana i Staffanstorp</h3>
 <p class="addr">Lomma</p>
 <dl class="meta"><dt>Koordinater</dt><dd>55.644603, 13.2023</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/258452456" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=lomma%2Fosm-258452456">Visa på kartan</a>
 </li>
-<li id="osm-336993652">
+<li id="osm-336993652" data-lat="55.647084" data-lng="13.214311">
 <h3>Boulebana i Staffanstorp</h3>
 <p class="addr">Lomma</p>
 <dl class="meta"><dt>Koordinater</dt><dd>55.647084, 13.214311</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/336993652" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=lomma%2Fosm-336993652">Visa på kartan</a>
 </li>
-<li id="osm-5853019016">
+<li id="osm-5853019016" data-lat="55.669253" data-lng="13.139844">
 <h3>Boulebana i Staffanstorp</h3>
 <p class="addr">Lomma</p>
 <dl class="meta"><dt>Koordinater</dt><dd>55.669253, 13.139844</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/5853019016" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=lomma%2Fosm-5853019016">Visa på kartan</a>
 </li>
-<li id="osm-668242873">
+<li id="osm-668242873" data-lat="55.674711" data-lng="13.135552">
 <h3>Boulebana i Staffanstorp</h3>
 <p class="addr">Lomma</p>
 <dl class="meta"><dt>Koordinater</dt><dd>55.674711, 13.135552</dd><dt>Underlag</dt><dd>Grus</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/668242873" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
 <a class="map" href="/?bana=lomma%2Fosm-668242873">Visa på kartan</a>
 </li>
-<li id="osm-689867171">
+<li id="osm-689867171" data-lat="55.670011" data-lng="13.151668">
 <h3>Boulebana i Staffanstorp</h3>
 <p class="addr">Lomma</p>
 <dl class="meta"><dt>Koordinater</dt><dd>55.670011, 13.151668</dd><dt>Underlag</dt><dd>Grus</dd><dt>Antal banor</dt><dd>2</dd><dt>Källa</dt><dd><a href="https://www.openstreetmap.org/node/689867171" rel="noopener noreferrer">OpenStreetMap</a></dd></dl>
