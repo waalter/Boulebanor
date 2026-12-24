@@ -459,12 +459,12 @@ ${PAGE_CSS}
 <link rel="stylesheet" href="/lib/MarkerCluster.css">
 <link rel="stylesheet" href="/lib/MarkerCluster.Default.css">
 <link rel="stylesheet" href="/lib/maplibre-gl.css">
-<link rel="stylesheet" href="/lib/local-map.css">
+<link rel="stylesheet" href="/lib/local-map.css?v=split2">
 <script defer src="/lib/leaflet.js"></script>
 <script defer src="/lib/leaflet.markercluster.js"></script>
 <script defer src="/lib/maplibre-gl.js"></script>
 <script defer src="/lib/leaflet-maplibre-gl.js"></script>
-<script defer src="/lib/local-map.js"></script>
+<script defer src="/lib/local-map.js?v=split2"></script>
 </head>
 <body>
 <div class="wrap">
