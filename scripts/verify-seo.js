@@ -10,16 +10,16 @@ const {
   loadPlaces,
   slugify,
   escapeHtml,
-  displayName,
   coord,
   surfaceLabel,
   sourceLabel,
   safeHttpUrl,
-  placeLine,
 } = require('./site-data');
+const { courtName, courtLine } = require('./local-facts');
 const { loadCatalog, pageAnchor } = require('./places-geo');
 
 const root = path.join(__dirname, '..');
+const geo = require('../data/platser-geo.json');
 const errors = [];
 
 function fail(message) {
@@ -176,13 +176,17 @@ function checkHome(catalog) {
   [catalog.total, catalog.kommunCount, catalog.lanCount].forEach((value) => {
     if (!html.includes(String(value))) fail('Startsidan saknar talet ' + value);
   });
-  if (!html.includes('<div id="count">' + catalog.total + ' banor</div>')) fail('Räknaren på startsidan stämmer inte');
+  if (!html.includes('<div id="count">' + catalog.total + ' platser</div>')) fail('Räknaren på startsidan stämmer inte');
   if (!html.includes('href="/guide/valja-bouleklot/"')) fail('Startsidan länkar inte till klotguiden');
   catalog.lan.forEach((lan) => {
     if (!html.includes('href="' + lan.path + '"')) fail('Startsidan länkar inte till ' + lan.path);
   });
   ['rel="canonical" href="https://boulebanor.se/"', 'action="/api/andring"', 'name="bot-field"'].forEach((needle) => {
     if (!html.includes(needle)) fail('Startsidan saknar ' + needle);
+  });
+  const towns = JSON.parse((html.match(/id="court-towns">([^<]+)</) || [])[1] || '{}');
+  Object.entries(geo).forEach(([id, loc]) => {
+    if (towns[id] !== (loc.ort || undefined)) fail('Fel sökort för ' + id);
   });
   const app = read('app.js');
   if (!app.includes("fetch('/api/andring'") && !app.includes('fetch("/api/andring"')) fail('Formuläret skickar inte till /api/andring');
@@ -227,7 +231,7 @@ function checkPage(page) {
     const anchor = anchors.get(place[14]);
     if (!stripped.includes('id="' + anchor + '"')) fail(label + ' saknar ' + place[14]);
     if (!stripped.includes(coord(place[1]) + ', ' + coord(place[2]))) fail(label + ' saknar koordinater för ' + place[0]);
-    placeLine(place).filter((part) => part !== 'Övriga Sverige').forEach((part) => {
+    courtLine(place).forEach((part) => {
       if (!stripped.includes(escapeHtml(part))) fail(label + ' saknar adressdel för ' + place[0] + ': ' + part);
     });
     if (place[11] && !stripped.includes('Belyst')) fail(label + ' saknar belysning för ' + place[0]);
@@ -237,8 +241,8 @@ function checkPage(page) {
     if (sourceLabel(place[7]) && !stripped.includes(escapeHtml(sourceLabel(place[7])))) fail(label + ' saknar källnamn för ' + place[0]);
     const href = '/?bana=' + encodeURIComponent(place[14]);
     if (!stripped.includes('href="' + escapeHtml(href) + '"')) fail(label + ' saknar kartlänk för ' + place[0]);
-    if (!stripped.includes('<h3>' + escapeHtml(displayName(place)) + '</h3>') && !stripped.includes(escapeHtml(displayName(place)))) {
-      fail(label + ' visar inte namnet ' + displayName(place));
+    if (!stripped.includes('<h3>' + escapeHtml(courtName(place)) + '</h3>') && !stripped.includes(escapeHtml(courtName(place)))) {
+      fail(label + ' visar inte namnet ' + courtName(place));
     }
   });
 
@@ -253,11 +257,34 @@ function checkPage(page) {
   const faq = typed.find((node) => typesOf(node).includes('FAQPage'));
   const questions = faq && faq.mainEntity || [];
   if (questions.length < 4) fail(label + ' FAQPage har för få frågor');
-  questions.forEach((question) => {
-    if (!stripped.includes(question.name)) fail(label + ' FAQ-frågan saknas i HTML: ' + question.name);
+  const pairs = [...stripped.matchAll(/<div><h3>([^<]+)<\/h3><p>([^<]+)<\/p><\/div>/g)];
+  if (pairs.length !== questions.length) fail(label + ' olika antal synliga frågor och FAQPage-frågor');
+  questions.forEach((question, i) => {
     const answer = question.acceptedAnswer && question.acceptedAnswer.text;
-    if (!answer || !stripped.includes(answer)) fail(label + ' FAQ-svaret matchar inte HTML: ' + question.name);
+    if (!answer || pairs[i]?.[1] !== escapeHtml(question.name) || pairs[i]?.[2] !== escapeHtml(answer)) {
+      fail(label + ' synlig fråga eller svar avviker från FAQPage: ' + question.name);
+    }
   });
+  if (!questions.some(q => q.name === 'Vilka boulebanor visas på kartan?' && q.acceptedAnswer.text.includes('utomhusbanor')) ||
+      /Finns det inomhusbanor|Nej\. Katalogen|\b1 banor\b/i.test(html)) fail(label + ' missvisande urval eller böjning');
+  const pins = [...stripped.matchAll(/<li id="[^"]+" data-lat="([^"]+)" data-lng="([^"]+)">[\s\S]*?href="\/\?bana=([^"]+)"/g)];
+  if (pins.length !== page.places.length) fail(label + ' fel antal kartnålar');
+  page.places.forEach((p, i) => {
+    const pin = pins[i];
+    const item = list?.itemListElement[i]?.item;
+    const loc = geo[p[14]];
+    if (!pin || +pin[1] !== p[1] || +pin[2] !== p[2] || pin[3] !== encodeURIComponent(p[14])) fail(label + ' fel kartnål ' + p[14]);
+    if (item?.geo?.latitude !== p[1] || item?.geo?.longitude !== p[2] || item.name !== courtName(p) ||
+        item.address.addressLocality !== (loc.ort || undefined) || item.address.addressRegion !== loc.lan ||
+        item.containedInPlace?.name !== loc.kommun) fail(label + ' fel plats i JSON-LD ' + p[14]);
+  });
+  if (label === '/boulebanor/borgholm/' && (!stripped.includes('13 inomhusbanor och nio utomhusbanor i Tjusby') ||
+      !stripped.includes('https://www.borgholm.se/tennishall-och-utebanor/') || /Tjusby/.test(JSON.stringify(list)))) {
+    fail('Borgholm ska skilja kommunens information om Tjusby från kartlistan');
+  }
+  if (label === '/boulebanor/farjestaden/' && page.places.length === 1 &&
+      (!title.includes('1 plats') || html.includes('vid Kalmar') || !stripped.includes('<h3>Boulebana i Färjestaden</h3>') ||
+       !stripped.includes('/?bana=kalmar%2Fosm-1290035229'))) fail('Fel singular, ort eller kartlänk i Färjestaden');
 }
 
 function checkGuide() {
@@ -352,7 +379,7 @@ function main() {
     process.exit(1);
   }
   const sitemapCount = 3 + catalog.lanCount + catalog.kommunCount + catalog.ortCount;
-  console.log('OK: ' + catalog.kommunCount + ' kommuner, ' + catalog.ortCount + ' orter, ' + catalog.lanCount + ' län, ' + sitemapCount + ' URL:er i sitemap, ' + catalog.total + ' banor.');
+  console.log('OK: ' + catalog.kommunCount + ' kommuner, ' + catalog.ortCount + ' orter, ' + catalog.lanCount + ' län, ' + sitemapCount + ' URL:er i sitemap, ' + catalog.total + ' platser.');
 }
 
 main();

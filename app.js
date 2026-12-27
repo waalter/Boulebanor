@@ -1,6 +1,13 @@
 (function(){
   // PLACES: [namn, lat, lng, adress, område, stad, verifierad, källa, källlänk, anteckning, ungefärligt, belyst, antal, underlag, slug]
   var P = window.PLACES || [];
+  var townData = document.getElementById('court-towns');
+  var towns = townData ? JSON.parse(townData.textContent) : {};
+  function locationParts(p){
+    var area = p[7]==='osm' || p[4]==='Övriga Sverige' ? '' : p[4];
+    var town = towns[p[14]];
+    return [p[3],area,town,p[5]].filter(function(x,i,a){return x && a.indexOf(x)===i;});
+  }
   var map = L.map('map', {zoomControl:true, minZoom:4, maxZoom:19, worldCopyJump:true, tap:true});
   map.zoomControl.setPosition('bottomleft');
   L.maplibreGL({
@@ -19,14 +26,14 @@
     if(t && t.toLowerCase()!=='boulebana') return t;
     var addr=String(p&&p[3]||'').trim(), area=String(p&&p[4]||'').trim(), city=String(p&&p[5]||'').trim();
     if(addr && addr!==city) return 'Boulebana vid '+addr;
-    if(city) return 'Boulebana i '+city;
+    if(city) return 'Boulebana i '+(towns[p[14]] || 'kommunen '+city);
     if(area && area!=='Övriga Sverige') return 'Boulebana i '+area;
     return 'Boulebana';
   }
   function anteckning(s){var t=String(s==null?'':s).trim(); if(/^OpenStreetMap sport=boules \(\d+ nod(?:er)?\)\.$/i.test(t) || /^OSM sport=boules utanför MVP-städer \(\d+ km\)\.$/i.test(t)) return ''; return t;}
   function popup(i){var p=P[i];
     var h='<div class="pop"><h3>'+esc(visningsnamn(p))+'</h3>';
-    var addr=[p[3], p[4], p[5]].filter(function(x,i,a){return x && a.indexOf(x)===i;}).join(', ');
+    var addr=locationParts(p).join(', ');
     if(addr) h+='<div class="ln">📍 '+esc(addr)+'</div>';
     var ex=[]; if(p[12]>1) ex.push(p[12]+' banor'); if(p[11]) ex.push('belyst'); if(p[13]) ex.push(p[13]);
     if(ex.length) h+='<div class="ln">'+esc(ex.join(' · '))+'</div>';
@@ -45,13 +52,13 @@
     return m;
   });
   cluster.addLayers(markers); map.addLayer(cluster);
-  document.getElementById('count').textContent=P.length+' banor';
+  document.getElementById('count').textContent=P.length+' platser';
   window.__PINS=markers.length;
 
   // Sök
   var q=document.getElementById('q'),res=document.getElementById('res'),clr=document.getElementById('clear');
   function norm(s){return String(s).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');}
-  var idx=P.map(function(p){return norm([visningsnamn(p),p[0],p[3],p[4],p[5],p[14]].join(' '));});
+  var idx=P.map(function(p){return norm([visningsnamn(p),p[0],p[14].split('/').pop()].concat(locationParts(p)).join(' '));});
   var timer,nomCtl;
   function hide(){res.style.display='none';res.innerHTML='';}
   function goTo(i){hide();q.blur();
@@ -60,7 +67,7 @@
     var h='';
     if(places.length){h+='<div class="h">Platser</div>';places.forEach(function(pl,k){h+='<div class="r place" data-p="'+k+'"><b>'+esc(pl.name)+'</b><span>'+esc(pl.desc)+'</span></div>';});}
     if(local.length){h+='<div class="h">Boulebanor</div>';local.forEach(function(i){var p=P[i];
-      h+='<div class="r" data-i="'+i+'"><b>'+esc(visningsnamn(p))+'</b><span>'+esc([p[3]||p[4],p[5]].filter(Boolean).join(' · '))+'</span></div>';});}
+      h+='<div class="r" data-i="'+i+'"><b>'+esc(visningsnamn(p))+'</b><span>'+esc(locationParts(p).join(' · '))+'</span></div>';});}
     if(!h) h='<div class="r"><span>Inga träffar än…</span></div>';
     res.innerHTML=h;res.style.display='block';
     Array.prototype.forEach.call(res.querySelectorAll('.r'),function(el){el.onclick=function(){
@@ -72,7 +79,7 @@
     var s=norm(q.value.trim()); clr.style.display=q.value?'block':'none';
     if(s.length<2){hide();return;}
     var words=s.split(/\s+/),local=[];
-    for(var i=0;i<idx.length&&local.length<30;i++){if(words.every(function(w){return idx[i].indexOf(w)>=0;})) local.push(i);}
+    for(var i=0;i<idx.length&&local.length<30;i++){if(words.every(function(w){return idx[i].indexOf(w)>=0 || (w.includes('/') && norm(P[i][14])===w);})) local.push(i);}
     render(local,[]);
     clearTimeout(timer);
     timer=setTimeout(function(){
