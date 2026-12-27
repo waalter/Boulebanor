@@ -11,17 +11,18 @@ const {
   SITE,
   loadPlaces,
   escapeHtml,
-  displayName,
   coord,
   surfaceLabel,
   sourceLabel,
   safeHttpUrl,
-  placeLine,
   jsonLdScript,
 } = require('./site-data');
 const { loadCatalog, nearest, pageAnchor } = require('./places-geo');
 const { GUIDE, renderGuide, GUIDE_JS } = require('./guide-klot');
 const { ABOUT, renderAbout } = require('./about-page');
+
+const { sites, municipalities, uncertain, courtName, courtLine, introFor, summaryFor, titleFor, descriptionFor, faqFor } = require('./local-facts');
+const geo = require('../data/platser-geo.json');
 
 const root = path.join(__dirname, '..');
 const PAGE_CSS = `
@@ -80,22 +81,6 @@ function replaceMeta(html, attr, value) {
   return html.replace(re, (_, open, close) => open + safe + close);
 }
 
-function banorWord(n) {
-  return n === 1 ? '1 bana' : n + ' banor';
-}
-
-function gratisBanor(n) {
-  return n === 1 ? '1 gratis, allmän boulebana utomhus' : n + ' gratis, allmänna boulebanor utomhus';
-}
-
-function iKommunen(name) {
-  return 'kommunen ' + name;
-}
-
-function hittaBanor(n) {
-  return n === 1 ? '1 gratis boulebana' : n + ' gratis boulebanor';
-}
-
 function sourceValue(place) {
   const label = sourceLabel(place[7]);
   if (label) return label;
@@ -110,9 +95,10 @@ function sourceValue(place) {
 
 function placeDescription(place, locality) {
   const bits = ['Boulebana i ' + locality + '.'];
-  const line = placeLine(place).filter((part) => part !== 'Övriga Sverige');
+  const line = courtLine(place);
   if (line.length) bits.push(line.join(', ') + '.');
   bits.push('Koordinater ' + coord(place[1]) + ', ' + coord(place[2]) + '.');
+  if (uncertain(place)) bits.push('Kontrollera uppgifterna hos källan före besök.');
   if (place[11]) bits.push('Belyst.');
   if (place[13]) bits.push('Underlag: ' + surfaceLabel(place[13]) + '.');
   if (place[12] > 1) bits.push(place[12] + ' banor.');
@@ -124,23 +110,21 @@ function placeDescription(place, locality) {
 
 function placeJson(place, page, anchor) {
   const pageUrl = SITE + page.path;
-  const locality = page.kind === 'ort' ? page.name : page.kommun || page.name;
+  const location = geo[place[14]];
   const item = {
     '@type': ['SportsActivityLocation', 'Place'],
-    name: displayName(place),
-    description: placeDescription(place, locality),
+    name: courtName(place),
+    description: placeDescription(place, location.ort || 'kommunen ' + location.kommun),
     url: pageUrl + '#' + anchor,
-    isAccessibleForFree: true,
-    publicAccess: true,
+    containedInPlace: { '@type': 'AdministrativeArea', name: location.kommun },
     geo: { '@type': 'GeoCoordinates', latitude: place[1], longitude: place[2] },
     address: {
       '@type': 'PostalAddress',
-      addressLocality: locality,
-      addressRegion: page.lan || undefined,
+      addressLocality: location.ort || undefined,
+      addressRegion: location.lan,
       addressCountry: 'SE',
     },
   };
-  if (String(place[3] || '').trim()) item.address.streetAddress = String(place[3]).trim();
   const props = [{ '@type': 'PropertyValue', name: 'Sport', value: 'Boule' }];
   if (place[11]) props.push({ '@type': 'PropertyValue', name: 'Belysning', value: 'Belyst' });
   if (place[13]) props.push({ '@type': 'PropertyValue', name: 'Underlag', value: surfaceLabel(place[13]) });
@@ -150,122 +134,6 @@ function placeJson(place, page, anchor) {
   if (sourceUrl) props.push({ '@type': 'PropertyValue', name: 'Källa', value: sourceValue(place), url: sourceUrl });
   item.additionalProperty = props;
   return item;
-}
-
-function areaNames(places, skip) {
-  const names = [];
-  const seen = new Set(skip || []);
-  places.forEach((place) => {
-    const area = String(place[4] || '').trim();
-    const address = String(place[3] || '').trim();
-    [area, address].forEach((value) => {
-      if (!value || seen.has(value) || value === 'Övriga Sverige') return;
-      if (/\d/.test(value)) return;
-      seen.add(value);
-      names.push(value);
-    });
-  });
-  return names;
-}
-
-function countLit(places) {
-  return places.filter((place) => place[11]).length;
-}
-
-function countSurface(places, surface) {
-  return places.filter((place) => place[13] === surface).length;
-}
-
-function summaryFor(page) {
-  const n = page.places.length;
-  const where = page.kind === 'lan' ? page.name : page.name;
-  const sentences = [];
-  if (page.kind === 'lan') {
-    sentences.push('I ' + page.name + ' finns ' + gratisBanor(n) + ' i ' + page.kommuner.length + ' kommuner.');
-  } else if (page.kind === 'kommun') {
-    sentences.push('I ' + iKommunen(page.name) + ' finns ' + gratisBanor(n) + '.');
-  } else if (page.combined) {
-    sentences.push('I ' + page.name + ' finns ' + gratisBanor(n) + '. Sidan gäller både orten och ' + iKommunen(page.name) + '.');
-  } else {
-    sentences.push('I ' + page.name + ' finns ' + gratisBanor(n) + '.');
-  }
-  if (page.kind === 'kommun' && page.ortPages.length) {
-    sentences.push((n === 1 ? 'Banan ligger i ' : 'Banorna ligger bland annat i ') + page.ortPages.slice(0, 4).map((ort) => ort.name).join(', ') + '.');
-  } else if (page.kind === 'lan') {
-    sentences.push('Flest banor finns i ' + page.kommuner.slice().sort((a, b) => b.places.length - a.places.length).slice(0, 3).map((kommun) => kommun.name).join(', ') + '.');
-  } else {
-    const areas = areaNames(page.places, [page.name, page.kommun]);
-    if (areas.length) sentences.push('Banor finns bland annat vid ' + areas.slice(0, 3).join(', ') + '.');
-  }
-  const gravel = countSurface(page.places, 'grus');
-  if (gravel) sentences.push(gravel === n ? 'Alla har grusunderlag där underlaget är angivet.' : gravel + ' av ' + n + ' har grusunderlag.');
-  const lit = countLit(page.places);
-  if (lit) sentences.push(lit === 1 ? '1 bana är belyst.' : lit + ' banor är belysta.');
-  return sentences.slice(0, 4).join(' ');
-}
-
-function titleFor(page) {
-  const n = page.places.length;
-  const base = page.kind === 'lan'
-    ? 'Boulebanor i ' + page.name.replace(/\s+län$/i, '') + ' län'
-    : 'Boulebanor i ' + page.name;
-  let title = base + ': ' + n + ' banor och karta';
-  if (title.length > 65) title = base + ': ' + banorWord(n);
-  if (page.combined) {
-    const withKommun = 'Boulebanor i ' + page.name + ' kommun: ' + n + ' banor';
-    if (withKommun.length <= 65) title = withKommun;
-  }
-  return title;
-}
-
-function descriptionFor(page) {
-  const n = page.places.length;
-  if (page.kind === 'lan') {
-    return 'Hitta ' + hittaBanor(n) + ' i ' + page.name + ', fördelade på ' + page.kommuner.length + ' kommuner. Öppna kartan och se orterna.';
-  }
-  if (page.kind === 'kommun') {
-    const orts = page.ortPages.slice(0, 2).map((ort) => ort.name);
-    if (orts.length) return 'Hitta ' + hittaBanor(n) + ' i ' + iKommunen(page.name) + ', bland annat i ' + orts.join(' och ') + '. Se karta och underlag.';
-    return 'Hitta ' + hittaBanor(n) + ' i ' + iKommunen(page.name) + '. Se adress, underlag och öppna kartan.';
-  }
-  if (page.combined) {
-    return 'Hitta ' + hittaBanor(n) + ' i ' + page.name + ' och ' + iKommunen(page.name) + '. Se adress, underlag och öppna kartan.';
-  }
-  return 'Hitta ' + hittaBanor(n) + ' i ' + page.name + ', ' + iKommunen(page.kommun) + '. Se adress, underlag och öppna kartan.';
-}
-
-function faqFor(page) {
-  const n = page.places.length;
-  const lit = countLit(page.places);
-  const gravel = countSurface(page.places, 'grus');
-  const placeWord = page.kind === 'lan' ? page.name : page.name;
-  const q1 = 'Var kan man spela boule i ' + placeWord + '?';
-  let a1;
-  if (page.kind === 'lan') {
-    a1 = 'I ' + page.name + ' finns ' + hittaBanor(n) + ' utomhus i ' + page.kommuner.length + ' kommuner. Listan och kartan visar varje bana.';
-  } else if (page.kind === 'kommun') {
-    a1 = 'I ' + iKommunen(page.name) + ' finns ' + hittaBanor(n) + ' utomhus. ' + (page.ortPages.length ? 'Orter med banor är bland annat ' + page.ortPages.slice(0, 4).map((ort) => ort.name).join(', ') + '.' : 'Alla banor på sidan ligger i kommunen.');
-  } else if (page.combined) {
-    a1 = 'I ' + page.name + ' och ' + iKommunen(page.name) + ' finns ' + hittaBanor(n) + ' utomhus. Varje bana har koordinater och länk till kartan.';
-  } else {
-    a1 = 'I ' + page.name + ' finns ' + hittaBanor(n) + ' utomhus. Orten ligger i ' + iKommunen(page.kommun) + '.';
-  }
-  const q2 = 'Är boulebanorna i ' + placeWord + ' gratis?';
-  const a2 = 'Ja. Banorna på den här sidan är allmänna och gratis att använda. Uppgifterna kommer från kommuner och OpenStreetMap.';
-  const q3 = 'Finns det inomhusbanor i ' + placeWord + '?';
-  const a3 = 'Nej. Katalogen tar bara med gratis boulebanor utomhus. Inomhushallar ingår inte.';
-  const q4 = lit
-    ? 'Finns det belysta boulebanor i ' + placeWord + '?'
-    : 'Vilket underlag har boulebanorna i ' + placeWord + '?';
-  const a4 = lit
-    ? (lit === 1 ? '1 av ' + n + ' banor är markerad som belyst.' : lit + ' av ' + n + ' banor är markerade som belysta.')
-    : (gravel ? gravel + ' av ' + n + ' banor har grusunderlag där underlaget är angivet.' : 'Underlag saknas för banorna på den här sidan.');
-  return [
-    { q: q1, a: a1 },
-    { q: q2, a: a2 },
-    { q: q3, a: a3 },
-    { q: q4, a: a4 },
-  ];
 }
 
 function crumbsFor(page) {
@@ -346,6 +214,7 @@ function jsonLdFor(page, faq, anchors) {
 
 function renderCourt(place, anchor) {
   const rows = [['Koordinater', coord(place[1]) + ', ' + coord(place[2]), false]];
+  if (uncertain(place)) rows.push(['Obs', 'Kontrollera uppgifterna hos källan före besök.', false]);
   if (place[11]) rows.push(['Belysning', 'Belyst', false]);
   if (place[13]) rows.push(['Underlag', surfaceLabel(place[13]), false]);
   if (place[12] > 1) rows.push(['Antal banor', String(place[12]), false]);
@@ -357,12 +226,12 @@ function renderCourt(place, anchor) {
     rows.push(['Källa', link, true]);
   }
   const dl = rows.map(([dt, dd, raw]) => '<dt>' + escapeHtml(dt) + '</dt><dd>' + (raw ? dd : escapeHtml(dd)) + '</dd>').join('');
-  const line = placeLine(place).filter((part) => part !== 'Övriga Sverige');
+  const line = courtLine(place);
   const address = line.length ? '<p class="addr">' + escapeHtml(line.join(' · ')) + '</p>' : '';
   const href = '/?bana=' + encodeURIComponent(place[14]);
   return [
     '<li id="' + escapeHtml(anchor) + '" data-lat="' + place[1] + '" data-lng="' + place[2] + '">',
-    '<h3>' + escapeHtml(displayName(place)) + '</h3>',
+    '<h3>' + escapeHtml(courtName(place)) + '</h3>',
     address,
     '<dl class="meta">' + dl + '</dl>',
     '<a class="map" href="' + escapeHtml(href) + '">Visa på kartan</a>',
@@ -398,28 +267,23 @@ function renderPage(page, catalog) {
     return '<a href="' + item.path + '">' + escapeHtml(item.name === 'Boulebanor Sverige' ? 'Start' : item.name) + '</a>';
   }).join(' / ');
 
-  let h1 = 'Boulebanor i ' + page.name;
-  let sub = '';
-  if (page.kind === 'combined') sub = 'Orten och ' + iKommunen(page.name) + ', ' + page.lan + '.';
-  else if (page.kind === 'kommun') sub = page.lan + '. Samlingssida för orterna i kommunen.';
-  else if (page.kind === 'ort') sub = iKommunen(page.kommun) + ', ' + page.lan + '.';
-  else h1 = 'Boulebanor i ' + page.name;
-
+  const h1 = 'Boulebanor i ' + page.name;
+  const sub = introFor(page);
   const courts = page.places.map((place) => renderCourt(place, anchors.get(place[14]))).join('\n');
   let extra = '';
   if (page.kind === 'lan') {
     extra = '<h2>Kommuner i ' + escapeHtml(page.name) + '</h2>\n<p class="near">' + linkPills(page.kommuner) + '</p>';
   } else if (page.kind === 'kommun' && page.ortPages.length) {
-    extra = '<h2>Orter i ' + escapeHtml(iKommunen(page.name)) + '</h2>\n<p class="near">' + linkPills(page.ortPages) + '</p>';
+    extra = '<h2>Orter i ' + escapeHtml('kommunen ' + page.name) + '</h2>\n<p class="near">' + linkPills(page.ortPages) + '</p>';
   } else if (page.kind === 'ort') {
-    extra = '<h2>Kommunen</h2>\n<p>Fler banor finns på sidan för <a href="' + page.kommunPath + '">' + escapeHtml(iKommunen(page.kommun)) + '</a>.</p>';
+    extra = '<h2>Kommunen</h2>\n<p>Se kartan för hela <a href="' + page.kommunPath + '">' + escapeHtml('kommunen ' + page.kommun) + '</a>.</p>';
   }
 
   let nearby = [];
-  if (page.kind === 'lan') nearby = nearest({ lat: page.places[0][1], lng: page.places[0][2] }, catalog.lan, 4, page.slug);
+  if (page.kind === 'lan') nearby = nearest(requireCentroid(page), catalog.lan, 4, page.slug);
   else if (page.kind === 'ort') nearby = nearest(requireCentroid(page), catalog.orter.concat(catalog.kommuner.filter((item) => item.combined)), 4, page.slug);
   else nearby = nearest(requireCentroid(page), catalog.kommuner, 4, page.slug);
-  const nearHtml = nearby.length ? '<h2>Närliggande sidor</h2>\n<p class="near">' + linkPills(nearby) + '</p>' : '';
+  const nearHtml = nearby.length ? '<h2>Fler kartor i närheten</h2>\n<p class="near">' + linkPills(nearby) + '</p>' : '';
 
   return `<!doctype html>
 <html lang="sv">
@@ -478,7 +342,7 @@ ${PAGE_CSS}
 ${sub ? '<p class="sub">' + escapeHtml(sub) + '</p>' : ''}
 <div class="explorer">
 <dialog open id="local-map" aria-label="Karta över banor i ${escapeHtml(page.name)}">
-<div class="map-bar"><strong>${banorWord(page.places.length)}</strong><button type="button" aria-expanded="false" aria-controls="map-view" hidden>Visa karta i helskärm</button></div>
+<div class="map-bar"><strong>${sites(page.places.length)}</strong><button type="button" aria-expanded="false" aria-controls="map-view" hidden>Visa karta i helskärm</button></div>
 <div id="map-view" hidden></div>
 <p role="status">Se banor och koordinater i listan nedan.</p>
 </dialog>
@@ -498,6 +362,7 @@ ${nearHtml}
 <div class="faq">
 ${renderFaq(faq)}
 </div>
+${page.path === '/boulebanor/borgholm/' ? '<p class="note">Enligt <a href="https://www.borgholm.se/tennishall-och-utebanor/">Borgholms kommun</a> har Ölands bouleklubb 13 inomhusbanor och nio utomhusbanor i Tjusby. Kontakta klubben för aktuella villkor.</p>' : ''}
 <h2>Välja bouleklot</h2>
 <p>Ska du köpa klot? Läs <a href="/guide/valja-bouleklot/">guiden om vilka bouleklot du ska välja</a>.</p>
 </div>
@@ -524,9 +389,24 @@ function allPages(catalog) {
   return catalog.lan.concat(catalog.kommuner, catalog.orter);
 }
 
+// Keep the previous lastmod for unchanged pages, including the buying guide.
+function trackChanges(catalog) {
+  const today = new Date().toISOString().slice(0, 10);
+  const file = path.join(root, 'sitemap.xml');
+  const xml = fs.existsSync(file) ? fs.readFileSync(file, 'utf8') : '';
+  const dates = new Map([...xml.matchAll(/<loc>([^<]+)<\/loc>\s*<lastmod>([\d-]+)<\/lastmod>/g)].map(m => [m[1], m[2]]));
+  const readPage = loc => {
+    const target = path.join(root, loc.slice(SITE.length), 'index.html');
+    return fs.existsSync(target) ? fs.readFileSync(target, 'utf8').replace(/\r\n/g, '\n') : null;
+  };
+  const paths = ['/', GUIDE.path, ABOUT.path, ...allPages(catalog).map(page => page.path)];
+  const before = new Map(paths.map(p => [SITE + p, readPage(SITE + p)]));
+  return loc => dates.has(loc) && before.get(loc) === readPage(loc) ? dates.get(loc) : today;
+}
+
 function renderSitemap(catalog, lastmod) {
   const urls = [SITE + '/', SITE + GUIDE.path, SITE + ABOUT.path].concat(allPages(catalog).map((page) => SITE + page.path));
-  const body = urls.map((loc) => '  <url>\n    <loc>' + loc + '</loc>\n    <lastmod>' + lastmod + '</lastmod>\n  </url>').join('\n');
+  const body = urls.map((loc) => '  <url>\n    <loc>' + loc + '</loc>\n    <lastmod>' + lastmod(loc) + '</lastmod>\n  </url>').join('\n');
   return '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + body + '\n</urlset>\n';
 }
 
@@ -534,32 +414,32 @@ function renderLlms(catalog) {
   const lines = [
     '# Boulebanor Sverige',
     '',
-    '> Karta och katalog över ' + catalog.total + ' gratis, allmänna boulebanor utomhus i Sverige. Banorna ligger i ' + catalog.kommunCount + ' kommuner och ' + catalog.lanCount + ' län.',
+    '> Karta och katalog över ' + catalog.total + ' platser för boule utomhus i Sverige. Platserna ligger i ' + catalog.kommunCount + ' kommuner och ' + catalog.lanCount + ' län.',
     '',
     'Startsidan är en interaktiv karta: ' + SITE + '/',
-    'Där går det att söka på bana, ort eller adress. Varje kommun och ort med minst en bana har en egen sida med namn, adress när den finns, koordinater (WGS84), belysning, underlag och källa. Uppgifterna kommer från kommuner och OpenStreetMap och kan vara ofullständiga.',
+    'Där går det att söka på bana, ort eller adress. En plats kan ha flera banor. Kartan visar koordinater och källor samt adress, belysning och underlag när uppgifter finns. Kontrollera lokala villkor före besök. Uppgifterna kommer från kommuner och OpenStreetMap och kan vara ofullständiga.',
     '',
     '## Län',
     '',
   ];
   catalog.lan.forEach((lan) => {
-    lines.push('- [Boulebanor i ' + lan.name + '](' + SITE + lan.path + '): ' + lan.places.length + ' gratis boulebanor i ' + lan.kommuner.length + ' kommuner');
+    lines.push('- [Boulebanor i ' + lan.name + '](' + SITE + lan.path + '): ' + sites(lan.places.length) + ' i ' + municipalities(lan.kommuner.length));
   });
   lines.push('', '## Kommuner', '');
   catalog.kommuner.forEach((kommun) => {
-    lines.push('- [Boulebanor i ' + kommun.name + '](' + SITE + kommun.path + '): ' + kommun.places.length + ' gratis boulebanor i kommunen ' + kommun.name);
+    lines.push('- [Boulebanor i ' + kommun.name + '](' + SITE + kommun.path + '): ' + sites(kommun.places.length) + ' i kommunen ' + kommun.name);
   });
   if (catalog.orter.length) {
     lines.push('', '## Orter', '');
     catalog.orter.forEach((ort) => {
-      lines.push('- [Boulebanor i ' + ort.name + '](' + SITE + ort.path + '): ' + ort.places.length + ' gratis boulebanor i ' + ort.name + ', kommunen ' + ort.kommun);
+      lines.push('- [Boulebanor i ' + ort.name + '](' + SITE + ort.path + '): ' + sites(ort.places.length) + ' i ' + ort.name + ', kommunen ' + ort.kommun);
     });
   }
   lines.push(
     '',
     '## Karta',
     '',
-    '- [Karta över alla boulebanor](' + SITE + '/): alla ' + catalog.total + ' banor, sökbara på namn, ort och adress',
+    '- [Karta över alla boulebanor](' + SITE + '/): alla ' + catalog.total + ' platser, sökbara på namn, ort och adress',
     '',
     '## Guider',
     '',
@@ -572,9 +452,9 @@ function renderLlms(catalog) {
 
 function homeCopy(catalog) {
   return {
-    summary: catalog.total + ' banor · ' + catalog.kommunCount + ' kommuner',
-    paragraph: 'Karta över ' + catalog.total + ' gratis, allmänna boulebanor utomhus i Sverige. Banorna finns i ' + catalog.kommunCount + ' kommuner och ' + catalog.lanCount + ' län. Välj ett län för att se kommunerna.',
-    description: 'Karta över ' + catalog.total + ' gratis, allmänna boulebanor utomhus i Sverige, i ' + catalog.kommunCount + ' kommuner. Sök på bana, ort eller adress.',
+    summary: catalog.total + ' platser · ' + catalog.kommunCount + ' kommuner',
+    paragraph: 'Karta över ' + catalog.total + ' platser för boule utomhus i Sverige. En plats kan ha flera banor. Kartan omfattar ' + catalog.kommunCount + ' kommuner och ' + catalog.lanCount + ' län. Välj ett län för att se kommunerna.',
+    description: 'Karta över ' + catalog.total + ' platser för boule utomhus i ' + catalog.kommunCount + ' kommuner. Sök på bana, ort eller adress.',
   };
 }
 
@@ -616,7 +496,7 @@ function homeJsonLd(catalog, description) {
         '@type': 'ItemList',
         '@id': SITE + '/#kommuner',
         name: 'Boulebanor per län',
-        description: 'Län med minst en allmän boulebana.',
+        description: 'Län med minst en plats i katalogen.',
         numberOfItems: catalog.lan.length,
         itemListOrder: 'https://schema.org/ItemListOrderAscending',
         itemListElement: catalog.lan.map((lan, index) => ({
@@ -634,14 +514,19 @@ function updateHome(catalog, copy) {
   const file = path.join(root, 'index.html');
   let html = fs.readFileSync(file, 'utf8');
   html = replaceBlock(html, 'LD', jsonLdScript(homeJsonLd(catalog, copy.description)));
+  const towns = Object.fromEntries(Object.entries(catalog.geo)
+    .filter(([, loc]) => loc.ort)
+    .map(([id, loc]) => [id, loc.ort]));
+  const safeTowns = JSON.stringify(towns).replaceAll('<', '\\u003c');
+  html = replaceBlock(html, 'TOWNS', '<script type="application/json" id="court-towns">' + safeTowns + '</script>');
   html = replaceBlock(html, 'KOMMUNER', lanBlock(catalog, copy));
   html = replaceMeta(html, 'name="description"', copy.description);
   html = replaceMeta(html, 'property="og:description"', copy.description);
   html = replaceMeta(html, 'name="twitter:description"', copy.description);
-  html = html.replace(/<title>[^<]*<\/title>/, '<title>Boulebanor i Sverige: karta över gratis banor</title>');
-  html = html.replace(/(<meta property="og:title" content=")[^"]*(")/, '$1Boulebanor i Sverige: karta över gratis banor$2');
-  html = html.replace(/(<meta name="twitter:title" content=")[^"]*(")/, '$1Boulebanor i Sverige: karta över gratis banor$2');
-  html = html.replace(/(<div id="count">)[\s\S]*?(<\/div>)/, (_, open, close) => open + catalog.total + ' banor' + close);
+  html = html.replace(/<title>[^<]*<\/title>/, '<title>Hitta gratis boulebanor i Sverige på kartan</title>');
+  html = html.replace(/(<meta property="og:title" content=")[^"]*(")/, '$1Hitta gratis boulebanor i Sverige på kartan$2');
+  html = html.replace(/(<meta name="twitter:title" content=")[^"]*(")/, '$1Hitta gratis boulebanor i Sverige på kartan$2');
+  html = html.replace(/(<div id="count">)[\s\S]*?(<\/div>)/, (_, open, close) => open + catalog.total + ' platser' + close);
   fs.writeFileSync(file, html);
 }
 
@@ -699,12 +584,12 @@ function main() {
   const catalog = loadCatalog(root, places);
   assertNoDash(catalog);
   const copy = homeCopy(catalog);
-  const lastmod = new Date().toISOString().slice(0, 10);
+  const lastmod = trackChanges(catalog);
   writePages(catalog);
   writeGuides();
-  fs.writeFileSync(path.join(root, 'sitemap.xml'), renderSitemap(catalog, lastmod));
   fs.writeFileSync(path.join(root, 'llms.txt'), renderLlms(catalog));
   updateHome(catalog, copy);
+  fs.writeFileSync(path.join(root, 'sitemap.xml'), renderSitemap(catalog, lastmod));
   console.log('Skrev ' + catalog.kommunCount + ' kommunsidor, ' + catalog.ortCount + ' ortssidor och ' + catalog.lanCount + ' länssidor.');
   console.log('Varav ' + catalog.combinedCount + ' sammanslagna ort- och kommunsidor och ' + catalog.hubCount + ' kommunhubbar.');
   console.log('Uppdaterade index.html, sitemap.xml och llms.txt.');

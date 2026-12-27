@@ -11,7 +11,7 @@ function escapeHtml(value) {
 const ABOUT = {
   path: '/om/',
   title: 'Om boulebanor.se – gratis banor, källor och kontakt',
-  description: 'Boulebanor.se samlar gratis, allmänna boulebanor i Sverige. Se var uppgifterna kommer från och hur du tipsar om fel.',
+  description: 'Se hur vi räknar spelplatser, var uppgifterna om boulebanor kommer från och hur du tipsar om fel.',
   h1: 'Om boulebanor.se',
 };
 
@@ -89,9 +89,10 @@ a.cta{display:inline-block;background:var(--pink);color:var(--ink);text-decorati
 <nav aria-label="Brödsmulor"><a href="/">Start</a> / <span aria-current="page">Om sajten</span></nav>
 <main>
 <h1>${escapeHtml(ABOUT.h1)}</h1>
-<p>Boulebanor.se visar gratis, allmänna boulebanor utomhus i Sverige. Kartan är till för den som vill hitta en plan att spela på, utan bokning.</p>
+<p>Målet med Boulebanor.se är att hjälpa dig hitta allmänna utomhusbanor där du kan spela boule gratis. Kontrollera villkor och bokade tider lokalt före besöket.</p>
 <h2>Var uppgifterna kommer från</h2>
 <p>Banorna kommer från kommunala listor och från OpenStreetMap. En del banor är kontrollerade mot kommunens uppgifter. Andra finns bara i OpenStreetMap och kan vara felplacerade eller borttagna.</p>
+<p>Varje markör räknas som en plats. En plats kan ha flera spelbanor. Kommun och län bestäms utifrån kartpositionen. Vi anger ort när positionen kan kopplas till ett enskilt ortnamn i SCB:s tätortsindelning 2025.</p>
 <h2>Tipsa om en bana</h2>
 <div class="card">
 <p>Saknas en bana, eller stämmer adressen inte? Öppna banan på kartan och välj Föreslå ändring. Skriv vad som är fel. Du kan också mejla <a href="mailto:hej@mitis.se">hej@mitis.se</a>.</p>
