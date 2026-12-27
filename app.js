@@ -8,18 +8,9 @@
     var town = towns[p[14]];
     return [p[3],area,town,p[5]].filter(function(x,i,a){return x && a.indexOf(x)===i;});
   }
-  var map = L.map('map', {zoomControl:true, minZoom:4, maxZoom:19, worldCopyJump:true, tap:true});
-  map.zoomControl.setPosition('bottomleft');
-  L.maplibreGL({
-    style: 'https://tiles.openfreemap.org/styles/bright',
-    attribution: '<a href="https://openfreemap.org" target="_blank" rel="noopener">OpenFreeMap</a> &copy; <a href="https://www.openmaptiles.org/" target="_blank" rel="noopener">OpenMapTiles</a> Data from <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>'
-  }).addTo(map);
   var initialBana=null, initialIndex=-1;
   try{ initialBana=new URLSearchParams(location.search).get('bana'); }catch(e){}
   if(initialBana){ for(var ii=0;ii<P.length;ii++){ if(P[ii][14]===initialBana){ initialIndex=ii; break; } } }
-  if(initialIndex>=0) map.setView([P[initialIndex][1], P[initialIndex][2]], 16, {animate:false});
-  else map.fitBounds(L.latLngBounds([55.2, 10.9], [69.1, 24.2]));
-
   function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
   function visningsnamn(p){
     var t=String(p&&p[0]!=null?p[0]:'').replace(/\s*\(OSM \d+\)\s*/g,' ').replace(/\s+/g,' ').trim();
@@ -41,28 +32,46 @@
     h+='<a class="dir" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination='+p[1]+','+p[2]+'">Vägbeskrivning</a><button class="fix" data-fix="'+i+'">Föreslå ändring</button></div>';
     return h;
   }
-  var icon=L.divIcon({className:'',html:'<div class="pin"></div>',iconSize:[21,21],iconAnchor:[10,10],popupAnchor:[0,-9]});
-  var cluster=L.markerClusterGroup({chunkedLoading:true,showCoverageOnHover:false,maxClusterRadius:48,spiderfyOnMaxZoom:true,
-    chunkProgress:function(processed,total){ if(initialIndex>=0 && processed===total) setTimeout(function(){ goTo(initialIndex); },0); },
-    iconCreateFunction:function(c){var n=c.getChildCount(),s=n<10?34:n<100?40:48;
-      return L.divIcon({html:'<div style="width:'+(s-8)+'px;height:'+(s-8)+'px;margin:4px;border-radius:50%;display:flex;align-items:center;justify-content:center"><span style="line-height:1">'+n+'</span></div>',className:'marker-cluster',iconSize:[s,s]});}});
-  var markers=P.map(function(p,i){
-    var m=L.marker([p[1],p[2]],{icon:icon,title:visningsnamn(p)});
-    m.bindPopup(function(){return popup(i);},{maxWidth:290,minWidth:230,autoPanPaddingTopLeft:[10,150]});
-    return m;
-  });
-  cluster.addLayers(markers); map.addLayer(cluster);
-  document.getElementById('count').textContent=P.length+' platser';
-  window.__PINS=markers.length;
+  const container = document.getElementById('map');
+  let courtMap, map;
+  try {
+    courtMap = createCourtMap({
+      container, points: P.map(p => [p[2], p[1]]), initial: initialIndex,
+      title: i => visningsnamn(P[i]),
+      content(i) {
+        const div = document.createElement('div');
+        div.innerHTML = popup(i);
+        return div;
+      }
+    });
+    map = courtMap.map;
+  } catch {
+    // Even without WebGL, search and deep links should still open details.
+    container.classList.add('no-webgl');
+    container.textContent = 'Kartan kunde inte laddas. Sök efter en bana ovan.';
+    if (initialIndex >= 0) showDetails(initialIndex);
+  }
+  function showDetails(i) {
+    container.innerHTML = popup(i);
+  }
+  document.getElementById('count').textContent = P.length + ' platser';
+  window.__PINS = courtMap?.count ?? 0;
 
   // Sök
   var q=document.getElementById('q'),res=document.getElementById('res'),clr=document.getElementById('clear');
   function norm(s){return String(s).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');}
   var idx=P.map(function(p){return norm([visningsnamn(p),p[0],p[14].split('/').pop()].concat(locationParts(p)).join(' '));});
   var timer,nomCtl;
-  function hide(){res.style.display='none';res.innerHTML='';}
+  function hide(){
+    clearTimeout(timer);
+    nomCtl?.abort();
+    res.style.display='none';
+    res.innerHTML='';
+  }
   function goTo(i){hide();q.blur();
-    cluster.zoomToShowLayer(markers[i],function(){markers[i].openPopup();});}
+    if (courtMap) courtMap.select(i);
+    else showDetails(i);
+  }
   function render(local,places){
     var h='';
     if(places.length){h+='<div class="h">Platser</div>';places.forEach(function(pl,k){h+='<div class="r place" data-p="'+k+'"><b>'+esc(pl.name)+'</b><span>'+esc(pl.desc)+'</span></div>';});}
@@ -72,7 +81,12 @@
     res.innerHTML=h;res.style.display='block';
     Array.prototype.forEach.call(res.querySelectorAll('.r'),function(el){el.onclick=function(){
       if(el.dataset.i!=null) goTo(+el.dataset.i);
-      else if(el.dataset.p!=null){var pl=places[+el.dataset.p];hide();q.blur();if(pl.bb) map.fitBounds(pl.bb,{maxZoom:14}); else map.setView(pl.ll,13);}
+      else if(el.dataset.p!=null){var pl=places[+el.dataset.p];hide();q.blur();
+        if (!map) return;
+        courtMap.close();
+        if (pl.bb) map.fitBounds(pl.bb.map(([lat,lng]) => [lng,lat]), {maxZoom:13, duration:450});
+        else map.easeTo({center:[pl.ll[1],pl.ll[0]], zoom:12, duration:450});
+      }
     };});
   }
   function search(){
@@ -87,7 +101,7 @@
       try{if(nomCtl) nomCtl.abort(); nomCtl=new AbortController();}catch(e){nomCtl=null;}
       fetch('https://nominatim.openstreetmap.org/search?format=json&limit=4&countrycodes=se&accept-language=sv&q='+encodeURIComponent(q.value.trim()),nomCtl?{signal:nomCtl.signal}:{})
         .then(function(r){return r.json();})
-        .then(function(d){ if(norm(q.value.trim())!==s) return;
+        .then(function(d){ if(res.style.display==='none' || norm(q.value.trim())!==s) return;
           var pls=(d||[]).map(function(x){var b=x.boundingbox;
             return {name:x.display_name.split(',')[0],desc:x.display_name.split(',').slice(1,3).join(',').trim(),ll:[+x.lat,+x.lon],bb:b?[[+b[0],+b[2]],[+b[1],+b[3]]]:null};});
           render(local,pls);
@@ -100,7 +114,7 @@
     if(e.key==='Escape') hide();
   });
   clr.onclick=function(){q.value='';hide();clr.style.display='none';q.focus();};
-  map.on('click',hide);
+  map?.on('click',hide);
 
   // Föreslå ändring
   var sheet=document.getElementById('sheet'),ff=document.getElementById('fform'),fwrap=document.getElementById('fwrap'),thanks=document.getElementById('thanks'),ferr=document.getElementById('ferr'),fsend=document.getElementById('fsend');
@@ -137,14 +151,35 @@
   function say(t){toast.textContent=t;toast.style.display='block';clearTimeout(tt);tt=setTimeout(function(){toast.style.display='none';},3500);}
   var me=null,meC=null;
   document.getElementById('loc').onclick=function(){
+    if(!map){say('Kartan kunde inte laddas.');return;}
     if(!navigator.geolocation){say('Din webbläsare stöder inte platstjänster');return;}
     say('Hämtar din plats…');
     navigator.geolocation.getCurrentPosition(function(pos){
-      var ll=[pos.coords.latitude,pos.coords.longitude];
-      if(!me){me=L.marker(ll,{icon:L.divIcon({className:'',html:'<div class="me"></div>',iconSize:[22,22],iconAnchor:[11,11]}),zIndexOffset:1000}).addTo(map);
-        meC=L.circle(ll,{radius:pos.coords.accuracy,weight:0,fillColor:'#3d7cf0',fillOpacity:.12}).addTo(map);}
-      else{me.setLatLng(ll);meC.setLatLng(ll).setRadius(pos.coords.accuracy);}
-      map.setView(ll,13); toast.style.display='none';
+      const ll = [pos.coords.longitude, pos.coords.latitude];
+      const accuracy = pos.coords.accuracy;
+      if (!me) {
+        const dot = document.createElement('div');
+        dot.className = 'me';
+        meC = document.createElement('div');
+        meC.className = 'accuracy';
+        dot.append(meC);
+        me = new maplibregl.Marker({element: dot}).setLngLat(ll).addTo(map);
+      } else {
+        me.setLngLat(ll);
+      }
+      // Convert the reported accuracy in metres to Web Mercator screen pixels.
+      function resizeAccuracy() {
+        const metresPerPixel = 40075016.686 * Math.cos(ll[1] * Math.PI / 180) /
+          (512 * Math.pow(2, map.getZoom()));
+        meC.style.width = meC.style.height = Math.min(2 * accuracy / metresPerPixel, 12000) + 'px';
+      }
+      if (meC.update) map.off('zoom', meC.update);
+      meC.update = resizeAccuracy;
+      map.on('zoom', resizeAccuracy);
+      courtMap.close();
+      map.easeTo({center: ll, zoom: 12, duration: 450});
+      resizeAccuracy();
+      toast.style.display = 'none';
     },function(err){say(err.code===1?'Platsåtkomst nekad – tillåt platstjänster i inställningarna':'Kunde inte hämta din plats');},
     {enableHighAccuracy:true,timeout:10000,maximumAge:60000});
   };

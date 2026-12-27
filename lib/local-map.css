@@ -6,10 +6,9 @@ html.map-open,html.map-open body{overflow:hidden}
 .map-bar button::before{content:"⛶";margin-right:7px}
 .full .map-bar button::before{content:"×"}
 #map-view{flex:1;background:#e6ebe3}
-#map-view .court-pin{background:var(--ink);border:2px solid white;box-shadow:0 2px 6px #0004;border-radius:50%;display:grid;place-items:center}
-.court-pin::after{content:"";width:10px;height:10px;border-radius:50%;background:var(--pink)}
-#map-view .marker-cluster,#map-view .marker-cluster div{background:var(--pink);font-weight:bold}
-#map-view .leaflet-popup-content a{display:block;margin-top:8px;color:inherit}
+#map-view .maplibregl-popup-content{font-size:14px;padding:12px 28px 12px 14px;max-height:155px}
+#map-view .maplibregl-popup-content a{display:block;margin-top:8px;color:inherit}
+#map-view .maplibregl-ctrl-attrib{font-size:9px!important}
 #local-map p{margin:auto;padding:16px}
 body{padding-top:20px}
 .wrap{max-width:1380px}
