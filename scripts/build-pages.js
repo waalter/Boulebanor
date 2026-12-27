@@ -24,6 +24,7 @@ const { ABOUT, renderAbout } = require('./about-page');
 const { sites, municipalities, uncertain, courtName, courtLine, introFor, summaryFor, titleFor, descriptionFor, faqFor } = require('./local-facts');
 const geo = require('../data/platser-geo.json');
 
+const { sitemap, pageReader } = require('./indexnow-dry-run');
 const root = path.join(__dirname, '..');
 const PAGE_CSS = `
 :root{--ink:#17120f;--muted:#6f6a66;--bg:#f7f5f2;--card:#fff;--pink:#ffa8cd;--sh:0 6px 24px rgba(23,18,15,.08)}
@@ -388,16 +389,16 @@ function allPages(catalog) {
 // Keep the previous lastmod for unchanged pages, including the buying guide.
 function trackChanges(catalog) {
   const today = new Date().toISOString().slice(0, 10);
-  const file = path.join(root, 'sitemap.xml');
-  const xml = fs.existsSync(file) ? fs.readFileSync(file, 'utf8') : '';
-  const dates = new Map([...xml.matchAll(/<loc>([^<]+)<\/loc>\s*<lastmod>([\d-]+)<\/lastmod>/g)].map(m => [m[1], m[2]]));
-  const readPage = loc => {
-    const target = path.join(root, loc.slice(SITE.length), 'index.html');
-    return fs.existsSync(target) ? fs.readFileSync(target, 'utf8').replace(/\r\n/g, '\n') : null;
-  };
+  const baseline = process.argv[2] === '--baseline' ? path.resolve(process.argv[3]) : root;
+  const dates = sitemap(baseline);
+  const readBefore = pageReader(baseline);
+  const readAfter = pageReader(root);
   const paths = ['/', GUIDE.path, ABOUT.path, ...allPages(catalog).map(page => page.path)];
-  const before = new Map(paths.map(p => [SITE + p, readPage(SITE + p)]));
-  return loc => dates.has(loc) && before.get(loc) === readPage(loc) ? dates.get(loc) : today;
+  const before = new Map();
+  for (const p of paths) {
+    if (dates.has(SITE + p)) before.set(SITE + p, readBefore(SITE + p));
+  }
+  return loc => before.get(loc) === readAfter(loc, true) ? dates.get(loc) : today;
 }
 
 function renderSitemap(catalog, lastmod) {
