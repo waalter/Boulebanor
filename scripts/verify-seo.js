@@ -219,6 +219,15 @@ function checkPage(page) {
   const title = (html.match(/<title>([^<]+)<\/title>/) || [])[1] || '';
   const description = (html.match(/<meta name="description" content="([^"]+)"/) || [])[1] || '';
   if (!title.includes(page.name.replace(/\s+län$/i, '')) && !title.includes(page.name)) fail(label + ' har fel titel');
+  if (page.kind !== 'lan') {
+    if (!title.startsWith('Boule ' + page.name + ' | ') || !/\bboulebanor\b/i.test(title)) {
+      fail(label + ' saknar Boule + ortnamn eller boulebanor i titeln');
+    }
+    const count = page.places.length + (page.places.length === 1 ? ' plats' : ' platser');
+    if (!title.includes(count) || !description.includes(count) || /\b1 platser\b/.test(title + ' ' + description)) {
+      fail(label + ' har fel platsantal eller böjning i metadata');
+    }
+  }
   const h1 = (html.match(/<h1>([^<]+)<\/h1>/) || [])[1] || '';
   const aeo = (html.match(/<p class="aeo">([^<]+)<\/p>/) || [])[1] || '';
   if (/[–—]/.test(title + h1 + description + aeo)) fail(label + ' innehåller tankstreck i titel, rubrik eller sammanfattning');
