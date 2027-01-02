@@ -76,7 +76,9 @@
     var h='';
     if(places.length){h+='<div class="h">Platser</div>';places.forEach(function(pl,k){h+='<div class="r place" data-p="'+k+'"><b>'+esc(pl.name)+'</b><span>'+esc(pl.desc)+'</span></div>';});}
     if(local.length){h+='<div class="h">Boulebanor</div>';local.forEach(function(i){var p=P[i];
-      h+='<div class="r" data-i="'+i+'"><b>'+esc(visningsnamn(p))+'</b><span>'+esc(locationParts(p).join(' · '))+'</span></div>';});}
+      var parts=locationParts(p);
+      if(p[10] && p[7]==='kommun' && ['kalmar/ango','kalmar/tvarskog'].includes(p[14])) parts.push('Ungefärligt läge');
+      h+='<div class="r" data-i="'+i+'"><b>'+esc(visningsnamn(p))+'</b><span>'+esc(parts.join(' · '))+'</span></div>';});}
     if(!h) h='<div class="r"><span>Inga träffar än…</span></div>';
     res.innerHTML=h;res.style.display='block';
     Array.prototype.forEach.call(res.querySelectorAll('.r'),function(el){el.onclick=function(){

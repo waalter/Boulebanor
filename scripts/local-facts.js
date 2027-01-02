@@ -4,7 +4,9 @@ const geo = require('../data/platser-geo.json');
 const join = new Intl.ListFormat('sv');
 const sites = n => n + (n === 1 ? ' plats' : ' platser');
 const municipalities = n => n + (n === 1 ? ' kommun' : ' kommuner');
-const uncertain = p => p[7] === 'unknown';
+// A municipal map can identify a point without verifying the other details.
+const kalmarMapPoint = p => p[10] && p[7] === 'kommun' && ['kalmar/ango', 'kalmar/tvarskog'].includes(p[14]);
+const uncertain = p => p[7] === 'unknown' || (kalmarMapPoint(p) && !p[6]);
 const area = page => page.kommun === page.name ? 'kommunen ' + page.name : page.name;
 
 // Count only explicit matches, not places with missing or compound locality names.
@@ -119,7 +121,7 @@ function faqFor(page) {
   const location = courtName(named).replace(/^Boulebana i /, 'en boulebana i ') + ' (' + coord(named[1]) + ', ' + coord(named[2]) + ')';
   const caution = uncertain(named) ? 'Uppgiften är osäker. Kontrollera källan före besök.' : 'Välj ”Visa på kartan” för att se platsen.';
   const whereAnswer = (places.length === 1 ? 'Kartan visar ' : 'Ett exempel är ') +
-    location + '. ' + (named[10] ? 'Positionen är ungefärlig. ' : '') + caution;
+    location + '. ' + (kalmarMapPoint(named) ? named[9] : (named[10] ? 'Positionen är ungefärlig. ' : '') + caution);
   const faq = [
     { q: 'Var kan man spela boule i ' + where + '?', a: whereAnswer },
     { q: 'Är det gratis att spela boule i ' + where + '?',
@@ -137,4 +139,4 @@ function faqFor(page) {
   return faq;
 }
 
-module.exports = { sites, municipalities, uncertain, courtName, courtLine, introFor, summaryFor, titleFor, descriptionFor, faqFor };
+module.exports = { sites, municipalities, uncertain, kalmarMapPoint, courtName, courtLine, introFor, summaryFor, titleFor, descriptionFor, faqFor };

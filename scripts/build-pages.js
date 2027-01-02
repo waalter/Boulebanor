@@ -21,7 +21,7 @@ const { loadCatalog, nearest, pageAnchor } = require('./places-geo');
 const { GUIDE, renderGuide, GUIDE_JS } = require('./guide-klot');
 const { ABOUT, renderAbout } = require('./about-page');
 
-const { sites, municipalities, uncertain, courtName, courtLine, introFor, summaryFor, titleFor, descriptionFor, faqFor } = require('./local-facts');
+const { sites, municipalities, uncertain, kalmarMapPoint, courtName, courtLine, introFor, summaryFor, titleFor, descriptionFor, faqFor } = require('./local-facts');
 const geo = require('../data/platser-geo.json');
 
 const { sitemap, pageReader } = require('./indexnow-dry-run');
@@ -83,6 +83,7 @@ function replaceMeta(html, attr, value) {
 }
 
 function sourceValue(place) {
+  if (kalmarMapPoint(place)) return 'Kalmar kommun';
   const label = sourceLabel(place[7]);
   if (label) return label;
   const url = safeHttpUrl(place[8]);
@@ -230,9 +231,11 @@ function renderCourt(place, anchor) {
   const line = courtLine(place);
   const address = line.length ? '<p class="addr">' + escapeHtml(line.join(' · ')) + '</p>' : '';
   const href = '/?bana=' + encodeURIComponent(place[14]);
+  // The local map uses the heading text for both the marker and its popup.
+  const note = kalmarMapPoint(place) ? '<small> · Ungefärligt läge enligt Kalmar kommun</small>' : '';
   return [
     '<li id="' + escapeHtml(anchor) + '" data-lat="' + place[1] + '" data-lng="' + place[2] + '">',
-    '<h3>' + escapeHtml(courtName(place)) + '</h3>',
+    '<h3>' + escapeHtml(courtName(place)) + note + '</h3>',
     address,
     '<dl class="meta">' + dl + '</dl>',
     '<a class="map" href="' + escapeHtml(href) + '">Visa på kartan</a>',
