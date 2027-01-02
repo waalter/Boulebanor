@@ -1,16 +1,26 @@
-// A catalogue row is one map location, possibly with several playing fields.
+// Only mapped entries are counted as locations. Others remain in the list.
 const { coord, displayName, surfaceLabel } = require('./site-data');
 const geo = require('../data/platser-geo.json');
 const join = new Intl.ListFormat('sv');
 const sites = n => n + (n === 1 ? ' plats' : ' platser');
 const municipalities = n => n + (n === 1 ? ' kommun' : ' kommuner');
 // A municipal map can identify a point without verifying the other details.
-const kalmarMapPoint = p => p[10] && p[7] === 'kommun' && ['kalmar/ango', 'kalmar/tvarskog'].includes(p[14]);
-const uncertain = p => p[7] === 'unknown' || (kalmarMapPoint(p) && !p[6]);
+function mapSource(p) {
+  if (!p[10] || p[7] !== 'kommun') return '';
+  return { Kalmar: 'Kalmar kommun', Malmö: 'Malmö stad', Umeå: 'Umeå kommun', Danderyd: 'Danderyds kommun', Stockholm: 'Stockholms stad', Göteborg: 'Göteborgs Stad' }[p[5]] || '';
+}
+function positionNote(p) {
+  if (!p[10]) return '';
+  const source = mapSource(p);
+  if (p[14] === 'stockholm/spanga-kronofogdevagen') return 'Ungefärligt läge vid Spånga utegym';
+  if (p[5] === 'Göteborg') return 'Ungefärligt läge vid näridrottsplatsen';
+  return 'Ungefärligt läge' + (source ? ' enligt ' + source : '');
+}
+const uncertain = p => p[7] === 'unknown' || (p[7] === 'kommun' && !p[6]);
 const area = page => page.kommun === page.name ? 'kommunen ' + page.name : page.name;
 
 // Count only explicit matches, not places with missing or compound locality names.
-const townCount = page => page.places.filter(p => geo[p[14]].ort === page.name).length;
+const townCount = page => page.mapped.filter(p => geo[p[14]].ort === page.name).length;
 
 function courtName(p) {
   const loc = geo[p[14]];
@@ -41,12 +51,12 @@ function surfaceAnswer(places) {
 }
 
 function localDetail(page) {
-  const places = page.places;
+  const places = page.mapped;
   if (page.kind === 'lan') {
-    const top = [...page.kommuner].sort((a, b) => b.places.length - a.places.length).slice(0, 3);
+    const top = [...page.kommuner].sort((a, b) => b.mapped.length - a.mapped.length).slice(0, 3);
     return 'Kartan täcker ' + municipalities(page.kommuner.length) + ', ' +
       (top.length === page.kommuner.length ? '' : 'bland annat ') +
-      join.format(top.map(a => a.name + ' (' + sites(a.places.length) + ')')) + '.';
+      join.format(top.map(a => a.name + ' (' + sites(a.mapped.length) + ')')) + '.';
   }
   if (places.length === 1) {
     const p = places[0];
@@ -58,7 +68,7 @@ function localDetail(page) {
     const seat = townCount(page);
     if (seat) return 'Av dessa ligger ' + seat + ' i tätorten ' + page.name + '.';
     if (page.ortPages.length) {
-      const examples = page.ortPages.slice(0, 3).map(t => t.name + ' (' + sites(t.places.length) + ')');
+      const examples = page.ortPages.slice(0, 3).map(t => t.name + ' (' + sites(t.mapped.length) + ')');
       return 'På kartan finns bland annat ' + join.format(examples) + '.';
     }
   }
@@ -68,25 +78,25 @@ function localDetail(page) {
 }
 
 function introFor(page) {
-  const n = sites(page.places.length);
+  const n = sites(page.mapped.length);
   if (page.kind === 'lan') return n + ' i ' + municipalities(page.kommuner.length) + ' i ' + page.name + '.';
   if (page.kind === 'ort') return n + ' i ' + page.name + ', kommunen ' + page.kommun + '.';
   return n + ' i kommunen ' + page.name + ', ' + page.lan + '.';
 }
 
 function titleFor(page) {
-  const n = sites(page.places.length);
+  const n = sites(page.mapped.length);
   if (page.kind === 'lan') return 'Boulebanor i ' + page.name + ': karta över ' + n;
   const prefix = 'Boule ' + page.name + ' | ';
   if (page.kind !== 'ort' && !townCount(page)) return prefix + 'Boulebanor i kommunen (' + n + ')';
-  if (page.places.length === 1) return prefix + 'Karta över boulebanor (' + n + ')';
+  if (page.mapped.length === 1) return prefix + 'Karta över boulebanor (' + n + ')';
   return prefix + n + ' med boulebanor på kartan';
 }
 
 function descriptionFor(page) {
-  const n = sites(page.places.length);
-  const lit = page.places.some(p => p[11]);
-  const surface = page.places.some(p => p[13]);
+  const n = sites(page.mapped.length);
+  const lit = page.mapped.some(p => p[11]);
+  const surface = page.mapped.some(p => p[13]);
   if (page.kind === 'lan') {
     const details = lit ? 'Se vilka som har belysning och öppna kartan.' :
       surface ? 'Se karta, koordinater och uppgifter om underlag.' :
@@ -97,36 +107,38 @@ function descriptionFor(page) {
   const town = page.kind === 'ort';
   const seat = townCount(page);
   const where = town ? page.name + ' (kommunen ' + page.kommun + ')' : seat ? page.name : area(page);
-  const scope = town || seat === page.places.length ? ' i tätorten' :
+  const scope = town || seat === page.mapped.length ? ' i tätorten' :
     seat ? ' i kommunen, varav ' + seat + ' i tätorten' : '';
-  const details = page.places.every(uncertain) ? 'Uppgifterna är osäkra. Kontrollera före besök.' :
+  const details = page.mapped.every(uncertain) ? 'Uppgifterna är osäkra. Kontrollera före besök.' :
     lit ? 'Se koordinater och uppgifter om belysning.' :
     surface ? 'Se koordinater och uppgifter om underlag.' : 'Se koordinater och källor.';
   return 'Vill du spela boule i ' + where + '? Kartan visar ' + n + scope + '. ' + details;
 }
 
 function summaryFor(page) {
-  const n = page.places.length;
-  const note = page.places.every(uncertain) ? ' Uppgifterna är osäkra.' : '';
+  const n = page.mapped.length;
+  const note = page.mapped.every(uncertain) ? ' Uppgifterna är osäkra.' : '';
   return 'Kartan visar ' + sites(n) + ' för boule utomhus i ' + area(page) + '.' + note + ' ' + localDetail(page);
 }
 
 function faqFor(page) {
   const where = area(page);
-  const places = page.places;
+  const places = page.mapped;
   const lit = places.filter(p => p[11]);
   const uncertainCount = places.filter(uncertain).length;
   const named = places.find(p => !uncertain(p) && !courtName(p).startsWith('Boulebana i ')) ||
     places.find(p => !uncertain(p)) || places[0];
   const location = courtName(named).replace(/^Boulebana i /, 'en boulebana i ') + ' (' + coord(named[1]) + ', ' + coord(named[2]) + ')';
   const caution = uncertain(named) ? 'Uppgiften är osäker. Kontrollera källan före besök.' : 'Välj ”Visa på kartan” för att se platsen.';
+  const note = named[10] && named[9]?.startsWith('Ungefärligt läge') ? named[9] :
+    (named[10] ? 'Positionen är ungefärlig. ' : '') + caution;
   const whereAnswer = (places.length === 1 ? 'Kartan visar ' : 'Ett exempel är ') +
-    location + '. ' + (kalmarMapPoint(named) ? named[9] : (named[10] ? 'Positionen är ungefärlig. ' : '') + caution);
+    location + '. ' + note;
   const faq = [
     { q: 'Var kan man spela boule i ' + where + '?', a: whereAnswer },
     { q: 'Är det gratis att spela boule i ' + where + '?',
       a: 'Vi saknar säkra uppgifter om aktuella avgifter. ' + (uncertainCount ?
-        'För ' + sites(uncertainCount) + ' är uppgifterna osäkra. Kontrollera källan innan du åker.' :
+        'För ' + sites(uncertainCount) + ' är uppgifterna osäkra. ' + (places.some(p => !p[8]) ? 'Kontrollera före besök.' : 'Kontrollera källan innan du åker.') :
         'Kontrollera villkoren hos den som sköter banan, särskilt vid bokade tider.') },
     { q: 'Vilket underlag finns för boule i ' + where + '?', a: surfaceAnswer(places) },
     { q: 'Vilka boulebanor visas på kartan?',
@@ -139,4 +151,4 @@ function faqFor(page) {
   return faq;
 }
 
-module.exports = { sites, municipalities, uncertain, kalmarMapPoint, courtName, courtLine, introFor, summaryFor, titleFor, descriptionFor, faqFor };
+module.exports = { sites, municipalities, uncertain, mapSource, positionNote, courtName, courtLine, introFor, summaryFor, titleFor, descriptionFor, faqFor };

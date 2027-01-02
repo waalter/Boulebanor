@@ -5,7 +5,7 @@
  */
 const fs = require('fs');
 const path = require('path');
-const { slugify, displayName, courtAnchor } = require('./site-data');
+const { mapped, slugify, displayName, courtAnchor } = require('./site-data');
 
 function readJson(file) {
   return JSON.parse(fs.readFileSync(file, 'utf8'));
@@ -50,6 +50,7 @@ function sortPlaces(list) {
 }
 
 function centroid(places) {
+  places = places.filter(mapped);
   const lat = places.reduce((sum, place) => sum + place[1], 0) / places.length;
   const lng = places.reduce((sum, place) => sum + place[2], 0) / places.length;
   return { lat, lng };
@@ -209,7 +210,12 @@ function loadCatalog(root, places) {
     page.ortPages = ortByKommun.get(page.kommun) || [];
   });
 
+  for (const page of [...kommunPages, ...ortPages, ...lanPages]) {
+    page.mapped = page.places.filter(mapped);
+    if (!page.mapped.length) throw Error('Ingen kartpunkt för ' + page.path);
+  }
   return {
+    mappedCount: places.filter(mapped).length,
     total: places.length,
     kommuner: kommunPages,
     orter: ortPages,

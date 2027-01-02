@@ -9,19 +9,20 @@ const fs = require('fs');
 const path = require('path');
 const {
   SITE,
+  mapped, courtAnchor,
   loadPlaces,
   escapeHtml,
-  coord,
+  slugify, coord,
   surfaceLabel,
   sourceLabel,
   safeHttpUrl,
   jsonLdScript,
 } = require('./site-data');
-const { loadCatalog, nearest, pageAnchor } = require('./places-geo');
+const { loadCatalog, nearest, pageAnchor, centroid } = require('./places-geo');
 const { GUIDE, renderGuide, GUIDE_JS } = require('./guide-klot');
 const { ABOUT, renderAbout } = require('./about-page');
 
-const { sites, municipalities, uncertain, kalmarMapPoint, courtName, courtLine, introFor, summaryFor, titleFor, descriptionFor, faqFor } = require('./local-facts');
+const { sites, municipalities, uncertain, mapSource, positionNote, courtName, courtLine, introFor, summaryFor, titleFor, descriptionFor, faqFor } = require('./local-facts');
 const geo = require('../data/platser-geo.json');
 
 const { sitemap, pageReader } = require('./indexnow-dry-run');
@@ -83,7 +84,7 @@ function replaceMeta(html, attr, value) {
 }
 
 function sourceValue(place) {
-  if (kalmarMapPoint(place)) return 'Kalmar kommun';
+  if (mapSource(place)) return mapSource(place);
   const label = sourceLabel(place[7]);
   if (label) return label;
   const url = safeHttpUrl(place[8]);
@@ -100,7 +101,7 @@ function placeDescription(place, locality) {
   const line = courtLine(place);
   if (line.length) bits.push(line.join(', ') + '.');
   bits.push('Koordinater ' + coord(place[1]) + ', ' + coord(place[2]) + '.');
-  if (uncertain(place)) bits.push('Kontrollera uppgifterna hos källan före besök.');
+  if (uncertain(place)) bits.push(place[8] ? 'Kontrollera uppgifterna hos källan före besök.' : 'Källsidan är borta. Kontrollera uppgifterna före besök.');
   if (place[11]) bits.push('Belyst.');
   if (place[13]) bits.push('Underlag: ' + surfaceLabel(place[13]) + '.');
   if (place[12] > 1) bits.push(place[12] + ' banor.');
@@ -113,6 +114,12 @@ function placeDescription(place, locality) {
 function placeJson(place, page, anchor) {
   const pageUrl = SITE + page.path;
   const location = geo[place[14]];
+  if (!mapped(place)) {
+    return {
+      '@type': 'Thing', name: courtName(place), description: place[9],
+      url: pageUrl + '#' + anchor, subjectOf: { '@type': 'WebPage', url: safeHttpUrl(place[8]) },
+    };
+  }
   const item = {
     '@type': ['SportsActivityLocation', 'Place'],
     name: courtName(place),
@@ -214,9 +221,46 @@ function jsonLdFor(page, faq, anchors) {
   return { '@context': 'https://schema.org', '@graph': graph };
 }
 
+function renderReference(place, anchor) {
+  const source = safeHttpUrl(place[8]);
+  const malmo = place[5] === 'Malmö';
+  const label = malmo ? 'Malmö stad' : place[5] === 'Kalix' ? 'Kalix kommun' : sourceValue(place);
+  const atlas = malmo ? ' · <a href="https://stadsatlas.malmo.se/kartor/boule">Malmö stads karta</a>' : '';
+  return [
+    '<li id="' + escapeHtml(anchor) + '">',
+    '<h3>' + escapeHtml(courtName(place)) + '<small> · Behöver kontrolleras</small></h3>',
+    '<p class="addr">' + escapeHtml(place[9]) + '</p>',
+    '<dl class="meta"><dt>Källa</dt><dd><a href="' + escapeHtml(source) + '">' + escapeHtml(label) + '</a>' + atlas + '</dd></dl>',
+    '<a href="/?bana=' + encodeURIComponent(place[14]) + '">Visa uppgifter</a>',
+    '</li>',
+  ].join('\n');
+}
+
+// Preserve bookmarks to the former municipality when a boundary assignment changes.
+const previousMunicipalities = {
+  'danderyd/osm-1208446155': 'Danderyd',
+  'sollentuna/osm-174581234': 'Danderyd',
+  'sollentuna/osm-9609128794': 'Danderyd',
+  'salem/osm-1535773974': 'Järfälla',
+  'salem/osm-397935526': 'Sundbyberg',
+  'sollentuna/tegelhagens-gronomrade-boulebana': 'Sundbyberg',
+};
+
+function movedLinks(page) {
+  if (page.kind === 'ort' || page.kind === 'lan') return '';
+  return Object.entries(previousMunicipalities).filter(([, old]) => old === page.name)
+    .map(([id]) => {
+      const anchor = courtAnchor(id);
+      const town = geo[id].kommun;
+      return '<p class="note" id="' + anchor + '">Kommunen har rättats. <a href="/boulebanor/' +
+        slugify(town) + '/#' + anchor + '">Visa banan i ' + escapeHtml(town) + '</a>.</p>';
+    }).join('\n');
+}
+
 function renderCourt(place, anchor) {
+  if (!mapped(place)) return renderReference(place, anchor);
   const rows = [['Koordinater', coord(place[1]) + ', ' + coord(place[2]), false]];
-  if (uncertain(place)) rows.push(['Obs', 'Kontrollera uppgifterna hos källan före besök.', false]);
+  if (uncertain(place)) rows.push(['Obs', place[8] ? 'Kontrollera uppgifterna hos källan före besök.' : 'Källsidan är borta. Kontrollera uppgifterna före besök.', false]);
   if (place[11]) rows.push(['Belysning', 'Belyst', false]);
   if (place[13]) rows.push(['Underlag', surfaceLabel(place[13]), false]);
   if (place[12] > 1) rows.push(['Antal banor', String(place[12]), false]);
@@ -232,7 +276,7 @@ function renderCourt(place, anchor) {
   const address = line.length ? '<p class="addr">' + escapeHtml(line.join(' · ')) + '</p>' : '';
   const href = '/?bana=' + encodeURIComponent(place[14]);
   // The local map uses the heading text for both the marker and its popup.
-  const note = kalmarMapPoint(place) ? '<small> · Ungefärligt läge enligt Kalmar kommun</small>' : '';
+  const note = place[10] ? '<small> · ' + escapeHtml(positionNote(place)) + (place[8] ? '' : '. Kontrollera uppgifterna') + '</small>' : '';
   return [
     '<li id="' + escapeHtml(anchor) + '" data-lat="' + place[1] + '" data-lng="' + place[2] + '">',
     '<h3>' + escapeHtml(courtName(place)) + note + '</h3>',
@@ -273,6 +317,9 @@ function renderPage(page, catalog) {
 
   const h1 = 'Boulebanor i ' + page.name;
   const sub = introFor(page);
+  const missing = page.places.length - page.mapped.length;
+  const listNote = missing ? 'I listan finns även ' + (missing === 1 ? 'en post som behöver' : missing + ' poster som behöver') +
+    ' kontrolleras. För dessa uppgifter visas ingen kartnål eller vägbeskrivning.' : 'Alla banor finns också på <a href="/#map">kartan</a>.';
   const courts = page.places.map((place) => renderCourt(place, anchors.get(place[14]))).join('\n');
   let extra = '';
   if (page.kind === 'lan') {
@@ -284,9 +331,9 @@ function renderPage(page, catalog) {
   }
 
   let nearby = [];
-  if (page.kind === 'lan') nearby = nearest(requireCentroid(page), catalog.lan, 4, page.slug);
-  else if (page.kind === 'ort') nearby = nearest(requireCentroid(page), catalog.orter.concat(catalog.kommuner.filter((item) => item.combined)), 4, page.slug);
-  else nearby = nearest(requireCentroid(page), catalog.kommuner, 4, page.slug);
+  if (page.kind === 'lan') nearby = nearest(centroid(page.places), catalog.lan, 4, page.slug);
+  else if (page.kind === 'ort') nearby = nearest(centroid(page.places), catalog.orter.concat(catalog.kommuner.filter((item) => item.combined)), 4, page.slug);
+  else nearby = nearest(centroid(page.places), catalog.kommuner, 4, page.slug);
   const nearHtml = nearby.length ? '<h2>Fler kartor i närheten</h2>\n<p class="near">' + linkPills(nearby) + '</p>' : '';
 
   return `<!doctype html>
@@ -328,7 +375,7 @@ ${PAGE_CSS}
 <link rel="stylesheet" href="/lib/local-map.css?v=b1">
 <script defer src="/lib/maplibre-gl.js"></script>
 <script defer src="/lib/court-map.js?v=b1"></script>
-<script defer src="/lib/local-map.js?v=b1"></script>
+<script defer src="/lib/local-map.js?v=${missing ? 'geo2' : 'b1'}"></script>
 </head>
 <body>
 <div class="wrap">
@@ -342,7 +389,7 @@ ${PAGE_CSS}
 ${sub ? '<p class="sub">' + escapeHtml(sub) + '</p>' : ''}
 <div class="explorer">
 <dialog open id="local-map" aria-label="Karta över banor i ${escapeHtml(page.name)}">
-<div class="map-bar"><strong>${sites(page.places.length)}</strong><button type="button" aria-expanded="false" aria-controls="map-view" hidden>Visa karta i helskärm</button></div>
+<div class="map-bar"><strong>${sites(page.mapped.length)}</strong><button type="button" aria-expanded="false" aria-controls="map-view" hidden>Visa karta i helskärm</button></div>
 <div id="map-view" hidden></div>
 <p role="status">Se banor och koordinater i listan nedan.</p>
 </dialog>
@@ -355,8 +402,8 @@ ${courts}
 </div>
 <div class="details">
 <p class="aeo">${escapeHtml(summary)}</p>
-<p class="note">Alla banor finns också på <a href="/#map">kartan</a>. Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
-${extra}
+<p class="note">${listNote} Om något inte stämmer kan du öppna banan och föreslå en ändring.</p>
+${movedLinks(page)}${extra}
 ${nearHtml}
 <h2>Vanliga frågor</h2>
 <div class="faq">
@@ -377,12 +424,6 @@ ${page.path === '/boulebanor/borgholm/' ? '<p class="note">Enligt <a href="https
 </body>
 </html>
 `;
-}
-
-function requireCentroid(page) {
-  const lat = page.places.reduce((sum, place) => sum + place[1], 0) / page.places.length;
-  const lng = page.places.reduce((sum, place) => sum + place[2], 0) / page.places.length;
-  return { lat, lng };
 }
 
 function allPages(catalog) {
@@ -414,32 +455,33 @@ function renderLlms(catalog) {
   const lines = [
     '# Boulebanor Sverige',
     '',
-    '> Karta och katalog över ' + catalog.total + ' platser för boule utomhus i Sverige. Platserna ligger i ' + catalog.kommunCount + ' kommuner och ' + catalog.lanCount + ' län.',
+    '> Karta och katalog över ' + catalog.mappedCount + ' platser för boule utomhus i Sverige. Platserna ligger i ' + catalog.kommunCount + ' kommuner och ' + catalog.lanCount + ' län.',
     '',
     'Startsidan är en interaktiv karta: ' + SITE + '/',
+    'Katalogen har ' + catalog.total + ' sökbara poster. Poster som behöver kontrolleras och saknar nål räknas inte som kartplatser.',
     'Där går det att söka på bana, ort eller adress. En plats kan ha flera banor. Kartan visar koordinater och källor samt adress, belysning och underlag när uppgifter finns. Kontrollera lokala villkor före besök. Uppgifterna kommer från kommuner och OpenStreetMap och kan vara ofullständiga.',
     '',
     '## Län',
     '',
   ];
   catalog.lan.forEach((lan) => {
-    lines.push('- [Boulebanor i ' + lan.name + '](' + SITE + lan.path + '): ' + sites(lan.places.length) + ' i ' + municipalities(lan.kommuner.length));
+    lines.push('- [Boulebanor i ' + lan.name + '](' + SITE + lan.path + '): ' + sites(lan.mapped.length) + ' i ' + municipalities(lan.kommuner.length));
   });
   lines.push('', '## Kommuner', '');
   catalog.kommuner.forEach((kommun) => {
-    lines.push('- [Boulebanor i ' + kommun.name + '](' + SITE + kommun.path + '): ' + sites(kommun.places.length) + ' i kommunen ' + kommun.name);
+    lines.push('- [Boulebanor i ' + kommun.name + '](' + SITE + kommun.path + '): ' + sites(kommun.mapped.length) + ' i kommunen ' + kommun.name);
   });
   if (catalog.orter.length) {
     lines.push('', '## Orter', '');
     catalog.orter.forEach((ort) => {
-      lines.push('- [Boulebanor i ' + ort.name + '](' + SITE + ort.path + '): ' + sites(ort.places.length) + ' i ' + ort.name + ', kommunen ' + ort.kommun);
+      lines.push('- [Boulebanor i ' + ort.name + '](' + SITE + ort.path + '): ' + sites(ort.mapped.length) + ' i ' + ort.name + ', kommunen ' + ort.kommun);
     });
   }
   lines.push(
     '',
     '## Karta',
     '',
-    '- [Karta över alla boulebanor](' + SITE + '/): alla ' + catalog.total + ' platser, sökbara på namn, ort och adress',
+    '- [Karta över boulebanor](' + SITE + '/): ' + catalog.mappedCount + ' platser, sökbara på namn, ort och adress',
     '',
     '## Guider',
     '',
@@ -452,14 +494,14 @@ function renderLlms(catalog) {
 
 function homeCopy(catalog) {
   return {
-    summary: catalog.total + ' platser · ' + catalog.kommunCount + ' kommuner',
-    paragraph: 'Karta över ' + catalog.total + ' platser för boule utomhus i Sverige. En plats kan ha flera banor. Kartan omfattar ' + catalog.kommunCount + ' kommuner och ' + catalog.lanCount + ' län. Välj ett län för att se kommunerna.',
-    description: 'Karta över ' + catalog.total + ' platser för boule utomhus i ' + catalog.kommunCount + ' kommuner. Sök på bana, ort eller adress.',
+    summary: catalog.mappedCount + ' platser · ' + catalog.kommunCount + ' kommuner',
+    paragraph: 'Karta över ' + catalog.mappedCount + ' platser för boule utomhus i Sverige. Du kan söka bland ' + catalog.total + ' poster. Poster utan säker kartpunkt visas bara i listor och sökresultat. En plats kan ha flera banor. Kartan omfattar ' + catalog.kommunCount + ' kommuner och ' + catalog.lanCount + ' län. Välj ett län för att se kommunerna.',
+    description: 'Karta över ' + catalog.mappedCount + ' platser för boule utomhus i ' + catalog.kommunCount + ' kommuner. Sök på bana, ort eller adress.',
   };
 }
 
 function lanBlock(catalog, copy) {
-  const links = catalog.lan.map((lan) => '      <a href="' + lan.path + '">' + escapeHtml(lan.name) + '<span>' + lan.places.length + '</span></a>').join('\n');
+  const links = catalog.lan.map((lan) => '      <a href="' + lan.path + '">' + escapeHtml(lan.name) + '<span>' + lan.mapped.length + '</span></a>').join('\n');
   return `<details id="kommuner">
   <summary><span class="k-dot" aria-hidden="true"></span>${escapeHtml(copy.summary)}</summary>
   <div class="k-panel">
@@ -526,7 +568,7 @@ function updateHome(catalog, copy) {
   html = html.replace(/<title>[^<]*<\/title>/, '<title>Hitta gratis boulebanor i Sverige på kartan</title>');
   html = html.replace(/(<meta property="og:title" content=")[^"]*(")/, '$1Hitta gratis boulebanor i Sverige på kartan$2');
   html = html.replace(/(<meta name="twitter:title" content=")[^"]*(")/, '$1Hitta gratis boulebanor i Sverige på kartan$2');
-  html = html.replace(/(<div id="count">)[\s\S]*?(<\/div>)/, (_, open, close) => open + catalog.total + ' platser' + close);
+  html = html.replace(/(<div id="count">)[\s\S]*?(<\/div>)/, (_, open, close) => open + catalog.mappedCount + ' platser' + close);
   fs.writeFileSync(file, html);
 }
 

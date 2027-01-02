@@ -127,12 +127,25 @@ def main():
     cache = json.load(open(CACHE, encoding='utf-8'))
     by_name, by_kod = kommun_index()
     transformer, tatorter = load_tatorter()
+    # Preserve checked DeSO 2025 assignments if an older reverse lookup disagrees.
+    deso = {
+        'danderyd/osm-1208446155': '0163', 'sollentuna/osm-174581234': '0163',
+        'sollentuna/osm-9609128794': '0163', 'sollentuna/tegelhagens-gronomrade-boulebana': '0163',
+        'salem/osm-1535773974': '0125', 'salem/osm-397935526': '0125',
+    }
     geo = {}
     problems = []
     changed_city = []
     for place in places:
         slug = place[14]
+        if place[1] is None or place[2] is None:
+            meta = by_name[place[5]]
+            geo[slug] = {'kommun': place[5], 'kommunKod': meta['kod'], 'lan': meta['lan'],
+                         'ort': '', 'tatortKod': ''}
+            continue
         row = cache.get(slug) or {}
+        if slug in deso:
+            row = {'ok': True, 'municipality': by_kod[deso[slug]]['namn']}
         if not row.get('ok'):
             problems.append(slug + ' saknar geokodning')
             continue

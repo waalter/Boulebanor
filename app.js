@@ -1,6 +1,9 @@
 (function(){
   // PLACES: [namn, lat, lng, adress, område, stad, verifierad, källa, källlänk, anteckning, ungefärligt, belyst, antal, underlag, slug]
   var P = window.PLACES || [];
+  // Keep all catalogue indices stable for search, links and correction forms.
+  function mapped(p){return Number.isFinite(p[1]) && Number.isFinite(p[2]) && p[7]!=='osm-history';}
+  var pointRows=P.map((p,i)=>i).filter(i=>mapped(P[i]));
   var townData = document.getElementById('court-towns');
   var towns = townData ? JSON.parse(townData.textContent) : {};
   function locationParts(p){
@@ -26,21 +29,32 @@
     var h='<div class="pop"><h3>'+esc(visningsnamn(p))+'</h3>';
     var addr=locationParts(p).join(', ');
     if(addr) h+='<div class="ln">📍 '+esc(addr)+'</div>';
-    var ex=[]; if(p[12]>1) ex.push(p[12]+' banor'); if(p[11]) ex.push('belyst'); if(p[13]) ex.push(p[13]);
-    if(ex.length) h+='<div class="ln">'+esc(ex.join(' · '))+'</div>';
-    var nt=anteckning(p[9]); if(nt && !/OSM|OSÄKER|osäker|kandidat|verifier|bekräft/i.test(nt)) h+='<div class="nt">'+esc(nt)+'</div>';
-    h+='<a class="dir" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination='+p[1]+','+p[2]+'">Vägbeskrivning</a><button class="fix" data-fix="'+i+'">Föreslå ändring</button></div>';
+    if(mapped(p)){
+      var ex=[]; if(p[12]>1) ex.push(p[12]+' banor'); if(p[11]) ex.push('belyst'); if(p[13]) ex.push(p[13]);
+      if(ex.length) h+='<div class="ln">'+esc(ex.join(' · '))+'</div>';
+      var nt=anteckning(p[9]);
+      if(p[10] && !nt.startsWith('Ungefärligt läge')) nt='Ungefärligt läge.';
+      if(nt && !/OSM|OSÄKER|osäker|kandidat|verifier|bekräft/i.test(nt)) h+='<div class="nt">'+esc(nt)+'</div>';
+      h+='<a class="dir" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination='+p[1]+','+p[2]+'">Vägbeskrivning</a>';
+    }else{
+      var malmo=p[5]==='Malmö';
+      var url=malmo?'https://stadsatlas.malmo.se/kartor/boule':p[8];
+      var action=p[7]==='club'?'Se Piteå Bouleklubbs sida':malmo?'Öppna Malmö stads karta':p[7]==='osm-history'?'Visa historik i OpenStreetMap':'Se Kalix kommuns lista';
+      h+='<div class="nt">'+esc(p[9])+'</div>';
+      if(/^https:\/\//.test(url)) h+='<a class="source" target="_blank" rel="noopener noreferrer" href="'+esc(url)+'">'+action+'</a>';
+    }
+    h+='<button class="fix" data-fix="'+i+'">Föreslå ändring</button></div>';
     return h;
   }
   const container = document.getElementById('map');
   let courtMap, map;
   try {
     courtMap = createCourtMap({
-      container, points: P.map(p => [p[2], p[1]]), initial: initialIndex,
-      title: i => visningsnamn(P[i]),
+      container, points: pointRows.map(i => [P[i][2], P[i][1]]), initial: pointRows.indexOf(initialIndex),
+      title: i => visningsnamn(P[pointRows[i]]),
       content(i) {
         const div = document.createElement('div');
-        div.innerHTML = popup(i);
+        div.innerHTML = popup(pointRows[i]);
         return div;
       }
     });
@@ -49,12 +63,16 @@
     // Even without WebGL, search and deep links should still open details.
     container.classList.add('no-webgl');
     container.textContent = 'Kartan kunde inte laddas. Sök efter en bana ovan.';
-    if (initialIndex >= 0) showDetails(initialIndex);
+
   }
+  const details = document.getElementById('unmapped');
   function showDetails(i) {
-    container.innerHTML = popup(i);
+    courtMap?.close();
+    details.querySelector('article').innerHTML=popup(i);
+    details.showModal();
   }
-  document.getElementById('count').textContent = P.length + ' platser';
+  if (initialIndex >= 0 && (!courtMap || !mapped(P[initialIndex]))) showDetails(initialIndex);
+  document.getElementById('count').textContent = pointRows.length + ' platser';
   window.__PINS = courtMap?.count ?? 0;
 
   // Sök
@@ -69,7 +87,7 @@
     res.innerHTML='';
   }
   function goTo(i){hide();q.blur();
-    if (courtMap) courtMap.select(i);
+    if (courtMap && mapped(P[i])) courtMap.select(pointRows.indexOf(i));
     else showDetails(i);
   }
   function render(local,places){
@@ -77,7 +95,8 @@
     if(places.length){h+='<div class="h">Platser</div>';places.forEach(function(pl,k){h+='<div class="r place" data-p="'+k+'"><b>'+esc(pl.name)+'</b><span>'+esc(pl.desc)+'</span></div>';});}
     if(local.length){h+='<div class="h">Boulebanor</div>';local.forEach(function(i){var p=P[i];
       var parts=locationParts(p);
-      if(p[10] && p[7]==='kommun' && ['kalmar/ango','kalmar/tvarskog'].includes(p[14])) parts.push('Ungefärligt läge');
+      if(!mapped(p)) parts.push('Behöver kontrolleras');
+      else if(p[10]) parts.push('Ungefärligt läge');
       h+='<div class="r" data-i="'+i+'"><b>'+esc(visningsnamn(p))+'</b><span>'+esc(parts.join(' · '))+'</span></div>';});}
     if(!h) h='<div class="r"><span>Inga träffar än…</span></div>';
     res.innerHTML=h;res.style.display='block';
@@ -120,7 +139,7 @@
 
   // Föreslå ändring
   var sheet=document.getElementById('sheet'),ff=document.getElementById('fform'),fwrap=document.getElementById('fwrap'),thanks=document.getElementById('thanks'),ferr=document.getElementById('ferr'),fsend=document.getElementById('fsend');
-  function openFix(i){var p=P[i]; ff.reset(); fsend.disabled=false; fsend.textContent='Skicka'; ff.bana_id.value=p[14]||''; ff.bana_namn.value=visningsnamn(p); ff.lat.value=p[1]; ff.lng.value=p[2];
+  function openFix(i){if(details.open) details.close();var p=P[i]; ff.reset(); fsend.disabled=false; fsend.textContent='Skicka'; ff.bana_id.value=p[14]||''; ff.bana_namn.value=visningsnamn(p); ff.lat.value=mapped(p)?p[1]:''; ff.lng.value=mapped(p)?p[2]:'';
     var visat=visningsnamn(p); document.getElementById('fname').textContent=visat+(p[5] && visat.indexOf(p[5])<0?' · '+p[5]:''); fwrap.style.display='block'; thanks.style.display='none'; ferr.style.display='none'; sheet.classList.add('open');}
   function closeFix(){sheet.classList.remove('open');}
   document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('button.fix'); if(b){e.preventDefault(); openFix(+b.dataset.fix);}});

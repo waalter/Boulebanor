@@ -189,8 +189,8 @@
     "tatortKod": "0180TC101"
   },
   "danderyd/osm-1208446155": {
-    "kommun": "Danderyd",
-    "kommunKod": "0162",
+    "kommun": "Sollentuna",
+    "kommunKod": "0163",
     "lan": "Stockholms län",
     "ort": "",
     "tatortKod": "0163TC103"
@@ -1522,15 +1522,15 @@
     "kommun": "Kalix",
     "kommunKod": "2514",
     "lan": "Norrbottens län",
-    "ort": "Kalix",
-    "tatortKod": "2514TC104"
+    "ort": "",
+    "tatortKod": ""
   },
   "kalix/korsnas-boulebanor": {
     "kommun": "Kalix",
     "kommunKod": "2514",
     "lan": "Norrbottens län",
-    "ort": "Kalix",
-    "tatortKod": "2514TC104"
+    "ort": "",
+    "tatortKod": ""
   },
   "kalix/osm-1340664869": {
     "kommun": "Kalix",
@@ -1564,8 +1564,8 @@
     "kommun": "Kalmar",
     "kommunKod": "0880",
     "lan": "Kalmar län",
-    "ort": "",
-    "tatortKod": ""
+    "ort": "Kalmar",
+    "tatortKod": "0880TC105"
   },
   "kalmar/bjursnas": {
     "kommun": "Kalmar",
@@ -1613,8 +1613,8 @@
     "kommun": "Kalmar",
     "kommunKod": "0880",
     "lan": "Kalmar län",
-    "ort": "",
-    "tatortKod": ""
+    "ort": "Kalmar",
+    "tatortKod": "0880TC105"
   },
   "kalmar/lindsdal": {
     "kommun": "Kalmar",
@@ -2397,15 +2397,15 @@
     "kommun": "Malmö",
     "kommunKod": "1280",
     "lan": "Skåne län",
-    "ort": "Malmö",
-    "tatortKod": "1280TC106"
+    "ort": "",
+    "tatortKod": ""
   },
   "malmo/hantverkarparken": {
     "kommun": "Malmö",
     "kommunKod": "1280",
     "lan": "Skåne län",
-    "ort": "Malmö",
-    "tatortKod": "1280TC106"
+    "ort": "",
+    "tatortKod": ""
   },
   "malmo/hermodsdalsparken": {
     "kommun": "Malmö",
@@ -2432,8 +2432,8 @@
     "kommun": "Malmö",
     "kommunKod": "1280",
     "lan": "Skåne län",
-    "ort": "Malmö",
-    "tatortKod": "1280TC106"
+    "ort": "",
+    "tatortKod": ""
   },
   "malmo/kastanjegardsparken": {
     "kommun": "Malmö",
@@ -2453,15 +2453,15 @@
     "kommun": "Malmö",
     "kommunKod": "1280",
     "lan": "Skåne län",
-    "ort": "Malmö",
-    "tatortKod": "1280TC106"
+    "ort": "Oxie",
+    "tatortKod": "1280TB107"
   },
   "malmo/kullavangen": {
     "kommun": "Malmö",
     "kommunKod": "1280",
     "lan": "Skåne län",
-    "ort": "Malmö",
-    "tatortKod": "1280TC106"
+    "ort": "",
+    "tatortKod": ""
   },
   "malmo/linneplatsen": {
     "kommun": "Malmö",
@@ -2600,8 +2600,8 @@
     "kommun": "Malmö",
     "kommunKod": "1280",
     "lan": "Skåne län",
-    "ort": "Malmö",
-    "tatortKod": "1280TC106"
+    "ort": "",
+    "tatortKod": ""
   },
   "malmo/pildammsparken": {
     "kommun": "Malmö",
@@ -2614,8 +2614,8 @@
     "kommun": "Malmö",
     "kommunKod": "1280",
     "lan": "Skåne län",
-    "ort": "",
-    "tatortKod": ""
+    "ort": "Malmö",
+    "tatortKod": "1280TC106"
   },
   "malmo/segevang": {
     "kommun": "Malmö",
@@ -2628,15 +2628,15 @@
     "kommun": "Malmö",
     "kommunKod": "1280",
     "lan": "Skåne län",
-    "ort": "Malmö",
-    "tatortKod": "1280TC106"
+    "ort": "",
+    "tatortKod": ""
   },
   "malmo/trollangen": {
     "kommun": "Malmö",
     "kommunKod": "1280",
     "lan": "Skåne län",
-    "ort": "Malmö",
-    "tatortKod": "1280TC106"
+    "ort": "",
+    "tatortKod": ""
   },
   "malmo/vastra-stadion-parken": {
     "kommun": "Malmö",
@@ -5120,8 +5120,8 @@
     "kommun": "Piteå",
     "kommunKod": "2581",
     "lan": "Norrbottens län",
-    "ort": "Piteå",
-    "tatortKod": "2581TC112"
+    "ort": "",
+    "tatortKod": ""
   },
   "pitea/osm-553340608": {
     "kommun": "Piteå",
@@ -5229,10 +5229,10 @@
     "tatortKod": "0180TC101"
   },
   "salem/osm-1535773974": {
-    "kommun": "Järfälla",
-    "kommunKod": "0123",
+    "kommun": "Ekerö",
+    "kommunKod": "0125",
     "lan": "Stockholms län",
-    "ort": "",
+    "ort": "Älvnäs",
     "tatortKod": "0125TB114"
   },
   "salem/osm-1550504072": {
@@ -5250,8 +5250,8 @@
     "tatortKod": "0180TC101"
   },
   "salem/osm-397935526": {
-    "kommun": "Sundbyberg",
-    "kommunKod": "0183",
+    "kommun": "Ekerö",
+    "kommunKod": "0125",
     "lan": "Stockholms län",
     "ort": "",
     "tatortKod": "0125TB104"
@@ -5474,8 +5474,8 @@
     "tatortKod": ""
   },
   "sollentuna/osm-174581234": {
-    "kommun": "Danderyd",
-    "kommunKod": "0162",
+    "kommun": "Sollentuna",
+    "kommunKod": "0163",
     "lan": "Stockholms län",
     "ort": "",
     "tatortKod": "0180TC101"
@@ -5572,15 +5572,15 @@
     "tatortKod": "0115TC108"
   },
   "sollentuna/osm-9609128794": {
-    "kommun": "Danderyd",
-    "kommunKod": "0162",
+    "kommun": "Sollentuna",
+    "kommunKod": "0163",
     "lan": "Stockholms län",
     "ort": "",
     "tatortKod": "0180TC101"
   },
   "sollentuna/tegelhagens-gronomrade-boulebana": {
-    "kommun": "Sundbyberg",
-    "kommunKod": "0183",
+    "kommun": "Sollentuna",
+    "kommunKod": "0163",
     "lan": "Stockholms län",
     "ort": "",
     "tatortKod": "0163TC103"

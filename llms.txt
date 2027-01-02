@@ -1,8 +1,9 @@
 # Boulebanor Sverige
 
-> Karta och katalog över 982 platser för boule utomhus i Sverige. Platserna ligger i 214 kommuner och 21 län.
+> Karta och katalog över 971 platser för boule utomhus i Sverige. Platserna ligger i 214 kommuner och 21 län.
 
 Startsidan är en interaktiv karta: https://boulebanor.se/
+Katalogen har 982 sökbara poster. Poster som behöver kontrolleras och saknar nål räknas inte som kartplatser.
 Där går det att söka på bana, ort eller adress. En plats kan ha flera banor. Kartan visar koordinater och källor samt adress, belysning och underlag när uppgifter finns. Kontrollera lokala villkor före besök. Uppgifterna kommer från kommuner och OpenStreetMap och kan vara ofullständiga.
 
 ## Län
@@ -16,11 +17,11 @@ Där går det att söka på bana, ort eller adress. En plats kan ha flera banor.
 - [Boulebanor i Jönköpings län](https://boulebanor.se/lan/jonkopings/): 31 platser i 10 kommuner
 - [Boulebanor i Kalmar län](https://boulebanor.se/lan/kalmar/): 42 platser i 9 kommuner
 - [Boulebanor i Kronobergs län](https://boulebanor.se/lan/kronobergs/): 12 platser i 6 kommuner
-- [Boulebanor i Norrbottens län](https://boulebanor.se/lan/norrbottens/): 20 platser i 6 kommuner
-- [Boulebanor i Skåne län](https://boulebanor.se/lan/skane/): 132 platser i 24 kommuner
+- [Boulebanor i Norrbottens län](https://boulebanor.se/lan/norrbottens/): 17 platser i 6 kommuner
+- [Boulebanor i Skåne län](https://boulebanor.se/lan/skane/): 125 platser i 24 kommuner
 - [Boulebanor i Stockholms län](https://boulebanor.se/lan/stockholms/): 238 platser i 25 kommuner
 - [Boulebanor i Södermanlands län](https://boulebanor.se/lan/sodermanlands/): 27 platser i 8 kommuner
-- [Boulebanor i Uppsala län](https://boulebanor.se/lan/uppsala/): 38 platser i 8 kommuner
+- [Boulebanor i Uppsala län](https://boulebanor.se/lan/uppsala/): 37 platser i 8 kommuner
 - [Boulebanor i Värmlands län](https://boulebanor.se/lan/varmlands/): 17 platser i 9 kommuner
 - [Boulebanor i Västerbottens län](https://boulebanor.se/lan/vasterbottens/): 28 platser i 8 kommuner
 - [Boulebanor i Västernorrlands län](https://boulebanor.se/lan/vasternorrlands/): 25 platser i 6 kommuner
@@ -47,9 +48,9 @@ Där går det att söka på bana, ort eller adress. En plats kan ha flera banor.
 - [Boulebanor i Boxholm](https://boulebanor.se/boulebanor/boxholm/): 1 plats i kommunen Boxholm
 - [Boulebanor i Bräcke](https://boulebanor.se/boulebanor/bracke/): 1 plats i kommunen Bräcke
 - [Boulebanor i Båstad](https://boulebanor.se/boulebanor/bastad/): 2 platser i kommunen Båstad
-- [Boulebanor i Danderyd](https://boulebanor.se/boulebanor/danderyd/): 7 platser i kommunen Danderyd
+- [Boulebanor i Danderyd](https://boulebanor.se/boulebanor/danderyd/): 4 platser i kommunen Danderyd
 - [Boulebanor i Degerfors](https://boulebanor.se/boulebanor/degerfors/): 2 platser i kommunen Degerfors
-- [Boulebanor i Ekerö](https://boulebanor.se/boulebanor/ekero/): 2 platser i kommunen Ekerö
+- [Boulebanor i Ekerö](https://boulebanor.se/boulebanor/ekero/): 4 platser i kommunen Ekerö
 - [Boulebanor i Eksjö](https://boulebanor.se/boulebanor/eksjo/): 1 plats i kommunen Eksjö
 - [Boulebanor i Emmaboda](https://boulebanor.se/boulebanor/emmaboda/): 2 platser i kommunen Emmaboda
 - [Boulebanor i Enköping](https://boulebanor.se/boulebanor/enkoping/): 7 platser i kommunen Enköping
@@ -92,9 +93,9 @@ Där går det att söka på bana, ort eller adress. En plats kan ha flera banor.
 - [Boulebanor i Hörby](https://boulebanor.se/boulebanor/horby/): 2 platser i kommunen Hörby
 - [Boulebanor i Höör](https://boulebanor.se/boulebanor/hoor/): 2 platser i kommunen Höör
 - [Boulebanor i Jokkmokk](https://boulebanor.se/boulebanor/jokkmokk/): 1 plats i kommunen Jokkmokk
-- [Boulebanor i Järfälla](https://boulebanor.se/boulebanor/jarfalla/): 9 platser i kommunen Järfälla
+- [Boulebanor i Järfälla](https://boulebanor.se/boulebanor/jarfalla/): 8 platser i kommunen Järfälla
 - [Boulebanor i Jönköping](https://boulebanor.se/boulebanor/jonkoping/): 18 platser i kommunen Jönköping
-- [Boulebanor i Kalix](https://boulebanor.se/boulebanor/kalix/): 6 platser i kommunen Kalix
+- [Boulebanor i Kalix](https://boulebanor.se/boulebanor/kalix/): 4 platser i kommunen Kalix
 - [Boulebanor i Kalmar](https://boulebanor.se/boulebanor/kalmar/): 22 platser i kommunen Kalmar
 - [Boulebanor i Karlsborg](https://boulebanor.se/boulebanor/karlsborg/): 1 plats i kommunen Karlsborg
 - [Boulebanor i Karlshamn](https://boulebanor.se/boulebanor/karlshamn/): 6 platser i kommunen Karlshamn
@@ -128,7 +129,7 @@ Där går det att söka på bana, ort eller adress. En plats kan ha flera banor.
 - [Boulebanor i Ludvika](https://boulebanor.se/boulebanor/ludvika/): 6 platser i kommunen Ludvika
 - [Boulebanor i Luleå](https://boulebanor.se/boulebanor/lulea/): 3 platser i kommunen Luleå
 - [Boulebanor i Lund](https://boulebanor.se/boulebanor/lund/): 12 platser i kommunen Lund
-- [Boulebanor i Malmö](https://boulebanor.se/boulebanor/malmo/): 50 platser i kommunen Malmö
+- [Boulebanor i Malmö](https://boulebanor.se/boulebanor/malmo/): 43 platser i kommunen Malmö
 - [Boulebanor i Malung-Sälen](https://boulebanor.se/boulebanor/malung-salen/): 1 plats i kommunen Malung-Sälen
 - [Boulebanor i Mariestad](https://boulebanor.se/boulebanor/mariestad/): 2 platser i kommunen Mariestad
 - [Boulebanor i Mark](https://boulebanor.se/boulebanor/mark/): 2 platser i kommunen Mark
@@ -154,7 +155,7 @@ Där går det att söka på bana, ort eller adress. En plats kan ha flera banor.
 - [Boulebanor i Orust](https://boulebanor.se/boulebanor/orust/): 2 platser i kommunen Orust
 - [Boulebanor i Ovanåker](https://boulebanor.se/boulebanor/ovanaker/): 1 plats i kommunen Ovanåker
 - [Boulebanor i Partille](https://boulebanor.se/boulebanor/partille/): 1 plats i kommunen Partille
-- [Boulebanor i Piteå](https://boulebanor.se/boulebanor/pitea/): 5 platser i kommunen Piteå
+- [Boulebanor i Piteå](https://boulebanor.se/boulebanor/pitea/): 4 platser i kommunen Piteå
 - [Boulebanor i Ragunda](https://boulebanor.se/boulebanor/ragunda/): 2 platser i kommunen Ragunda
 - [Boulebanor i Robertsfors](https://boulebanor.se/boulebanor/robertsfors/): 4 platser i kommunen Robertsfors
 - [Boulebanor i Ronneby](https://boulebanor.se/boulebanor/ronneby/): 1 plats i kommunen Ronneby
@@ -170,7 +171,7 @@ Där går det att söka på bana, ort eller adress. En plats kan ha flera banor.
 - [Boulebanor i Skövde](https://boulebanor.se/boulebanor/skovde/): 8 platser i kommunen Skövde
 - [Boulebanor i Smedjebacken](https://boulebanor.se/boulebanor/smedjebacken/): 4 platser i kommunen Smedjebacken
 - [Boulebanor i Sollefteå](https://boulebanor.se/boulebanor/solleftea/): 5 platser i kommunen Sollefteå
-- [Boulebanor i Sollentuna](https://boulebanor.se/boulebanor/sollentuna/): 4 platser i kommunen Sollentuna
+- [Boulebanor i Sollentuna](https://boulebanor.se/boulebanor/sollentuna/): 8 platser i kommunen Sollentuna
 - [Boulebanor i Solna](https://boulebanor.se/boulebanor/solna/): 11 platser i kommunen Solna
 - [Boulebanor i Sotenäs](https://boulebanor.se/boulebanor/sotenas/): 3 platser i kommunen Sotenäs
 - [Boulebanor i Staffanstorp](https://boulebanor.se/boulebanor/staffanstorp/): 5 platser i kommunen Staffanstorp
@@ -180,7 +181,7 @@ Där går det att söka på bana, ort eller adress. En plats kan ha flera banor.
 - [Boulebanor i Storuman](https://boulebanor.se/boulebanor/storuman/): 1 plats i kommunen Storuman
 - [Boulebanor i Strängnäs](https://boulebanor.se/boulebanor/strangnas/): 6 platser i kommunen Strängnäs
 - [Boulebanor i Strömstad](https://boulebanor.se/boulebanor/stromstad/): 2 platser i kommunen Strömstad
-- [Boulebanor i Sundbyberg](https://boulebanor.se/boulebanor/sundbyberg/): 4 platser i kommunen Sundbyberg
+- [Boulebanor i Sundbyberg](https://boulebanor.se/boulebanor/sundbyberg/): 2 platser i kommunen Sundbyberg
 - [Boulebanor i Sundsvall](https://boulebanor.se/boulebanor/sundsvall/): 9 platser i kommunen Sundsvall
 - [Boulebanor i Svalöv](https://boulebanor.se/boulebanor/svalov/): 6 platser i kommunen Svalöv
 - [Boulebanor i Svedala](https://boulebanor.se/boulebanor/svedala/): 1 plats i kommunen Svedala
@@ -209,7 +210,7 @@ Där går det att söka på bana, ort eller adress. En plats kan ha flera banor.
 - [Boulebanor i Umeå](https://boulebanor.se/boulebanor/umea/): 12 platser i kommunen Umeå
 - [Boulebanor i Upplands Väsby](https://boulebanor.se/boulebanor/upplands-vasby/): 3 platser i kommunen Upplands Väsby
 - [Boulebanor i Upplands-Bro](https://boulebanor.se/boulebanor/upplands-bro/): 8 platser i kommunen Upplands-Bro
-- [Boulebanor i Uppsala](https://boulebanor.se/boulebanor/uppsala/): 17 platser i kommunen Uppsala
+- [Boulebanor i Uppsala](https://boulebanor.se/boulebanor/uppsala/): 16 platser i kommunen Uppsala
 - [Boulebanor i Uppvidinge](https://boulebanor.se/boulebanor/uppvidinge/): 2 platser i kommunen Uppvidinge
 - [Boulebanor i Vaggeryd](https://boulebanor.se/boulebanor/vaggeryd/): 1 plats i kommunen Vaggeryd
 - [Boulebanor i Valdemarsvik](https://boulebanor.se/boulebanor/valdemarsvik/): 1 plats i kommunen Valdemarsvik
@@ -254,6 +255,7 @@ Där går det att söka på bana, ort eller adress. En plats kan ha flera banor.
 - [Boulebanor i Rydboholm](https://boulebanor.se/boulebanor/rydboholm/): 1 plats i Rydboholm, kommunen Borås
 - [Boulebanor i Tumba](https://boulebanor.se/boulebanor/tumba/): 1 plats i Tumba, kommunen Botkyrka
 - [Boulebanor i Stenhamra](https://boulebanor.se/boulebanor/stenhamra/): 1 plats i Stenhamra, kommunen Ekerö
+- [Boulebanor i Älvnäs](https://boulebanor.se/boulebanor/alvnas/): 1 plats i Älvnäs, kommunen Ekerö
 - [Boulebanor i Ingatorp](https://boulebanor.se/boulebanor/ingatorp/): 1 plats i Ingatorp, kommunen Eksjö
 - [Boulebanor i Fjärdhundra](https://boulebanor.se/boulebanor/fjardhundra/): 1 plats i Fjärdhundra, kommunen Enköping
 - [Boulebanor i Skiftinge](https://boulebanor.se/boulebanor/skiftinge/): 1 plats i Skiftinge, kommunen Eskilstuna
@@ -355,6 +357,7 @@ Där går det att söka på bana, ort eller adress. En plats kan ha flera banor.
 - [Boulebanor i Stångby](https://boulebanor.se/boulebanor/stangby/): 1 plats i Stångby, kommunen Lund
 - [Boulebanor i Södra Sandby](https://boulebanor.se/boulebanor/sodra-sandby/): 1 plats i Södra Sandby, kommunen Lund
 - [Boulebanor i Bunkeflostrand](https://boulebanor.se/boulebanor/bunkeflostrand/): 2 platser i Bunkeflostrand, kommunen Malmö
+- [Boulebanor i Oxie](https://boulebanor.se/boulebanor/oxie/): 1 plats i Oxie, kommunen Malmö
 - [Boulebanor i Kinna](https://boulebanor.se/boulebanor/kinna/): 2 platser i Kinna, kommunen Mark
 - [Boulebanor i Hogstad](https://boulebanor.se/boulebanor/hogstad/): 1 plats i Hogstad, kommunen Mjölby
 - [Boulebanor i Mantorp](https://boulebanor.se/boulebanor/mantorp/): 1 plats i Mantorp, kommunen Mjölby
@@ -448,7 +451,7 @@ Där går det att söka på bana, ort eller adress. En plats kan ha flera banor.
 
 ## Karta
 
-- [Karta över alla boulebanor](https://boulebanor.se/): alla 982 platser, sökbara på namn, ort och adress
+- [Karta över boulebanor](https://boulebanor.se/): 971 platser, sökbara på namn, ort och adress
 
 ## Guider
 
