@@ -7,7 +7,7 @@ const fs = require('fs');
 const path = require('path');
 const {
   SITE,
-  loadPlaces,
+  mapped, loadPlaces,
   slugify,
   escapeHtml,
   coord,
@@ -15,7 +15,7 @@ const {
   sourceLabel,
   safeHttpUrl,
 } = require('./site-data');
-const { courtName, courtLine } = require('./local-facts');
+const { courtName, courtLine, mapSource, positionNote } = require('./local-facts');
 const { loadCatalog, pageAnchor } = require('./places-geo');
 
 const root = path.join(__dirname, '..');
@@ -176,7 +176,7 @@ function checkHome(catalog) {
   [catalog.total, catalog.kommunCount, catalog.lanCount].forEach((value) => {
     if (!html.includes(String(value))) fail('Startsidan saknar talet ' + value);
   });
-  if (!html.includes('<div id="count">' + catalog.total + ' platser</div>')) fail('Räknaren på startsidan stämmer inte');
+  if (!html.includes('<div id="count">' + catalog.mappedCount + ' platser</div>')) fail('Räknaren på startsidan stämmer inte');
   if (!html.includes('href="/guide/valja-bouleklot/"')) fail('Startsidan länkar inte till klotguiden');
   catalog.lan.forEach((lan) => {
     if (!html.includes('href="' + lan.path + '"')) fail('Startsidan länkar inte till ' + lan.path);
@@ -223,7 +223,7 @@ function checkPage(page) {
     if (!title.startsWith('Boule ' + page.name + ' | ') || !/\bboulebanor\b/i.test(title)) {
       fail(label + ' saknar Boule + ortnamn eller boulebanor i titeln');
     }
-    const count = page.places.length + (page.places.length === 1 ? ' plats' : ' platser');
+    const count = page.mapped.length + (page.mapped.length === 1 ? ' plats' : ' platser');
     if (!title.includes(count) || !description.includes(count) || /\b1 platser\b/.test(title + ' ' + description)) {
       fail(label + ' har fel platsantal eller böjning i metadata');
     }
@@ -231,7 +231,7 @@ function checkPage(page) {
   const h1 = (html.match(/<h1>([^<]+)<\/h1>/) || [])[1] || '';
   const aeo = (html.match(/<p class="aeo">([^<]+)<\/p>/) || [])[1] || '';
   if (/[–—]/.test(title + h1 + description + aeo)) fail(label + ' innehåller tankstreck i titel, rubrik eller sammanfattning');
-  if (!description.includes(String(page.places.length))) fail(label + ' har ingen metabeskrivning med antal');
+  if (!description.includes(String(page.mapped.length))) fail(label + ' har ingen metabeskrivning med antal');
   if (page.combined && !html.includes('kommunen ' + page.name)) fail(label + ' täcker inte kommunen i texten');
 
   const anchors = anchorsFor(page.places);
@@ -239,7 +239,17 @@ function checkPage(page) {
   page.places.forEach((place) => {
     const anchor = anchors.get(place[14]);
     if (!stripped.includes('id="' + anchor + '"')) fail(label + ' saknar ' + place[14]);
-    if (!stripped.includes(coord(place[1]) + ', ' + coord(place[2]))) fail(label + ' saknar koordinater för ' + place[0]);
+    const card = stripped.split('<li id="' + anchor + '"')[1]?.split('</li>')[0] || '';
+    const url = safeHttpUrl(place[8]);
+    if (!card.includes('href="/?bana=' + encodeURIComponent(place[14]) + '"') ||
+        (url && !card.includes('href="' + escapeHtml(url) + '"'))) fail(label + ' fel källa eller direktlänk för ' + place[14]);
+    if (!mapped(place)) {
+      if (/data-lat|data-lng|Koordinater|Visa på kartan/.test(card) ||
+          !card.includes(escapeHtml(place[9])) || !card.includes('Behöver kontrolleras')) fail(label + ' fel kontrollpost ' + place[14]);
+      return;
+    }
+    if (place[10] && (!card.includes(escapeHtml(positionNote(place))) || !card.includes('<dd>Ungefärlig</dd>'))) fail(label + ' omärkt position ' + place[14]);
+    if (!card.includes(coord(place[1]) + ', ' + coord(place[2]))) fail(label + ' saknar koordinater för ' + place[0]);
     courtLine(place).forEach((part) => {
       if (!stripped.includes(escapeHtml(part))) fail(label + ' saknar adressdel för ' + place[0] + ': ' + part);
     });
@@ -247,7 +257,8 @@ function checkPage(page) {
     if (place[13] && !stripped.includes(escapeHtml(surfaceLabel(place[13])))) fail(label + ' saknar underlag för ' + place[0]);
     const sourceUrl = safeHttpUrl(place[8]);
     if (sourceUrl && !stripped.includes(escapeHtml(sourceUrl))) fail(label + ' saknar källa för ' + place[0]);
-    if (sourceLabel(place[7]) && !stripped.includes(escapeHtml(sourceLabel(place[7])))) fail(label + ' saknar källnamn för ' + place[0]);
+    const source = mapSource(place) || sourceLabel(place[7]);
+    if (source && !card.includes(escapeHtml(source))) fail(label + ' saknar källnamn för ' + place[0]);
     const href = '/?bana=' + encodeURIComponent(place[14]);
     if (!stripped.includes('href="' + escapeHtml(href) + '"')) fail(label + ' saknar kartlänk för ' + place[0]);
     if (!stripped.includes('<h3>' + escapeHtml(courtName(place)) + '</h3>') && !stripped.includes(escapeHtml(courtName(place)))) {
@@ -262,7 +273,7 @@ function checkPage(page) {
   const list = lists[0];
   if (!list || list.numberOfItems !== page.places.length) fail(label + ' ItemList har fel längd');
   const locations = typed.filter((node) => typesOf(node).includes('SportsActivityLocation'));
-  if (locations.length !== page.places.length) fail(label + ' har ' + locations.length + ' SportsActivityLocation');
+  if (locations.length !== page.mapped.length) fail(label + ' har ' + locations.length + ' SportsActivityLocation');
   const faq = typed.find((node) => typesOf(node).includes('FAQPage'));
   const questions = faq && faq.mainEntity || [];
   if (questions.length < 4) fail(label + ' FAQPage har för få frågor');
@@ -277,10 +288,19 @@ function checkPage(page) {
   if (!questions.some(q => q.name === 'Vilka boulebanor visas på kartan?' && q.acceptedAnswer.text.includes('utomhusbanor')) ||
       /Finns det inomhusbanor|Nej\. Katalogen|\b1 banor\b/i.test(html)) fail(label + ' missvisande urval eller böjning');
   const pins = [...stripped.matchAll(/<li id="[^"]+" data-lat="([^"]+)" data-lng="([^"]+)">[\s\S]*?href="\/\?bana=([^"]+)"/g)];
-  if (pins.length !== page.places.length) fail(label + ' fel antal kartnålar');
+  if (pins.length !== page.mapped.length) fail(label + ' fel antal kartnålar');
+  let pinIndex = 0;
   page.places.forEach((p, i) => {
-    const pin = pins[i];
     const item = list?.itemListElement[i]?.item;
+    if (!mapped(p)) {
+      if (item?.['@type'] !== 'Thing' || item.geo || item.name !== courtName(p) ||
+          item.description !== p[9] || item.subjectOf?.url !== p[8]) fail(label + ' fel kontrollpost i JSON-LD ' + p[14]);
+      return;
+    }
+    const pin = pins[pinIndex++];
+    const attributes = item?.additionalProperty || [];
+    if (safeHttpUrl(p[8]) && !attributes.some(x => x.name === 'Källa' && x.url === p[8])) fail(label + ' fel källänk i JSON-LD ' + p[14]);
+    if (!!p[10] !== attributes.some(x => x.name === 'Position' && x.value === 'Ungefärlig')) fail(label + ' fel position i JSON-LD ' + p[14]);
     const loc = geo[p[14]];
     if (!pin || +pin[1] !== p[1] || +pin[2] !== p[2] || pin[3] !== encodeURIComponent(p[14])) fail(label + ' fel kartnål ' + p[14]);
     if (item?.geo?.latitude !== p[1] || item?.geo?.longitude !== p[2] || item.name !== courtName(p) ||

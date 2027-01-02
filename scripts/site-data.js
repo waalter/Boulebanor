@@ -19,6 +19,11 @@ function loadPlaces(root) {
   return places;
 }
 
+// Keep historical references and entries without a reliable position searchable.
+function mapped(p) {
+  return Number.isFinite(p[1]) && Number.isFinite(p[2]) && p[7] !== 'osm-history';
+}
+
 function displayName(place) {
   const rawName = Array.isArray(place) ? place[0] : place;
   const cleaned = String(rawName || '')
@@ -81,6 +86,8 @@ function surfaceLabel(value) {
 function sourceLabel(value) {
   switch (value) {
     case 'kommun': return 'Kommun';
+    case 'club': return 'Piteå Bouleklubb';
+    case 'osm-history': return 'OpenStreetMap (historik)';
     case 'osm': return 'OpenStreetMap';
     case 'osm+kommun-match': return 'OpenStreetMap och kommun';
     default: return '';
@@ -171,6 +178,7 @@ function jsonLdScript(data) {
 module.exports = {
   SITE,
   MIN_PLACES,
+  mapped,
   loadPlaces,
   loadStats,
   slugify,
