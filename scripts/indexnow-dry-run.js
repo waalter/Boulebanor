@@ -41,7 +41,8 @@ function pageReader(root) {
       if (!css && !js) return tag;
       const src = (css || js)[1];
       // Data-bearing references stay significant, including their actual data.
-      if (src === 'places.js' || src === '/guide/valja-bouleklot/guide.js') return tag + digest(src);
+      if (/^places\.js(?:\?v=[\w.-]+)?$/.test(src)) return tag + digest('places.js');
+      if (src === '/guide/valja-bouleklot/guide.js') return tag + digest(src);
       const match = src.match(/^(\/?(?:[a-z0-9_-]+\/)*((?:court-map|local-map|maplibre-gl|app)\.(js|css)))(?:\?v=[\w.-]+)?$/);
       if (!match || match[3] !== (css ? 'css' : 'js')) return tag;
       const file = match[1].startsWith('/') ? match[1] : dir + match[1];
